@@ -1,0 +1,201 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Physics",
+ "slug": "physics",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Interaction of matter, space, and time",
+   "topics": [
+    {
+     "id": "sss_2/physics/1.1",
+     "name": "Position, Distance and Displacement: The Cartesian Coordinate System"
+    },
+    {
+     "id": "sss_2/physics/1.2",
+     "name": "Scalars and Vectors"
+    },
+    {
+     "id": "sss_2/physics/1.3",
+     "name": "Speed, Velocity, and Acceleration I"
+    },
+    {
+     "id": "sss_2/physics/1.4",
+     "name": "Speed, Velocity, and Acceleration II"
+    },
+    {
+     "id": "sss_2/physics/1.5",
+     "name": "Equation of Uniformly Accelerated Motion"
+    },
+    {
+     "id": "sss_2/physics/1.6",
+     "name": "Projectile Motion"
+    },
+    {
+     "id": "sss_2/physics/1.7",
+     "name": "Simple Harmonic Motion (SHM)"
+    },
+    {
+     "id": "sss_2/physics/1.8",
+     "name": "Laws of motion"
+    },
+    {
+     "id": "sss_2/physics/1.9",
+     "name": "Equilibrium of Forces I"
+    },
+    {
+     "id": "sss_2/physics/1.10",
+     "name": "Equilibrium of Forces II"
+    },
+    {
+     "id": "sss_2/physics/1.11",
+     "name": "Applications of Equilibrium of Forces in Everyday Life"
+    }
+   ]
+  },
+  {
+   "name": "Conservation principles",
+   "topics": [
+    {
+     "id": "sss_2/physics/2.1",
+     "name": "Mechanical energy I"
+    },
+    {
+     "id": "sss_2/physics/2.2",
+     "name": "Mechanical energy II"
+    },
+    {
+     "id": "sss_2/physics/2.3",
+     "name": "Heat Energy: Temperature and its measurement I"
+    },
+    {
+     "id": "sss_2/physics/2.4",
+     "name": "Heat Energy: Temperature and its measurement II"
+    },
+    {
+     "id": "sss_2/physics/2.5",
+     "name": "Heat Energy Measurements I"
+    },
+    {
+     "id": "sss_2/physics/2.6",
+     "name": "Heat Energy Measurements II"
+    },
+    {
+     "id": "sss_2/physics/2.7",
+     "name": "Gas Laws"
+    }
+   ]
+  },
+  {
+   "name": "Waves motion without material transfer",
+   "topics": [
+    {
+     "id": "sss_2/physics/3.1",
+     "name": "Production and Propagation of Waves"
+    },
+    {
+     "id": "sss_2/physics/3.2",
+     "name": "Types of Waves"
+    },
+    {
+     "id": "sss_2/physics/3.3",
+     "name": "Properties of Waves"
+    },
+    {
+     "id": "sss_2/physics/3.4",
+     "name": "Light waves II"
+    },
+    {
+     "id": "sss_2/physics/3.5",
+     "name": "The Human Eye"
+    },
+    {
+     "id": "sss_2/physics/3.6",
+     "name": "Sound waves"
+    },
+    {
+     "id": "sss_2/physics/3.7",
+     "name": "Electromagnetic waves"
+    }
+   ]
+  },
+  {
+   "name": "Wave motion without material transfer",
+   "topics": [
+    {
+     "id": "sss_2/physics/4.1",
+     "name": "Light waves I"
+    },
+    {
+     "id": "sss_2/physics/4.2",
+     "name": "Application of Sound Waves"
+    }
+   ]
+  },
+  {
+   "name": "Energy Quantization and Duality of Matter",
+   "topics": [
+    {
+     "id": "sss_2/physics/5.1",
+     "name": "Molecular Theory of Matter"
+    }
+   ]
+  },
+  {
+   "name": "Physics in Technology",
+   "topics": [
+    {
+     "id": "sss_2/physics/6.1",
+     "name": "Concept and properties of light I"
+    },
+    {
+     "id": "sss_2/physics/6.2",
+     "name": "Concept and properties of light II"
+    },
+    {
+     "id": "sss_2/physics/6.3",
+     "name": "Application of lenses and mirrors as optical instruments"
+    },
+    {
+     "id": "sss_2/physics/6.4",
+     "name": "Laboratory Use and Management"
+    },
+    {
+     "id": "sss_2/physics/6.5",
+     "name": "Software fundamentals and data analysis techniques"
+    }
+   ]
+  },
+  {
+   "name": "Physics in technology S",
+   "topics": [
+    {
+     "id": "sss_2/physics/7.1",
+     "name": "Musical instruments"
+    },
+    {
+     "id": "sss_2/physics/7.2",
+     "name": "Standard reference temperature"
+    }
+   ]
+  },
+  {
+   "name": "Physics in technology S S S 2",
+   "topics": [
+    {
+     "id": "sss_2/physics/8.1",
+     "name": "Concept of nuclear energy and its use for generation of electricity"
+    },
+    {
+     "id": "sss_2/physics/8.2",
+     "name": "Introduction to Internet and Intranet"
+    },
+    {
+     "id": "sss_2/physics/8.3",
+     "name": "Introduction to software simulations"
+    }
+   ]
+  }
+ ]
+}

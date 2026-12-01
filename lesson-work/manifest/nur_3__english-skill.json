@@ -1,0 +1,43 @@
+{
+ "cls": "nur_3",
+ "className": "Nursery 3",
+ "subject": "English Skill",
+ "slug": "english-skill",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Phonics and Reading",
+   "topics": [
+    {
+     "id": "nur_3/english-skill/1.1",
+     "name": "Consonant blends"
+    },
+    {
+     "id": "nur_3/english-skill/1.2",
+     "name": "Two-syllable words"
+    },
+    {
+     "id": "nur_3/english-skill/1.3",
+     "name": "Reading short sentences"
+    },
+    {
+     "id": "nur_3/english-skill/1.4",
+     "name": "Simple picture stories"
+    }
+   ]
+  },
+  {
+   "name": "Speaking",
+   "topics": [
+    {
+     "id": "nur_3/english-skill/2.1",
+     "name": "Retelling a story"
+    },
+    {
+     "id": "nur_3/english-skill/2.2",
+     "name": "Talking about my family and school"
+    }
+   ]
+  }
+ ]
+}

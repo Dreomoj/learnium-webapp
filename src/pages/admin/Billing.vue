@@ -1,5 +1,7 @@
 <script setup>
+import { snap } from '@/store/actions';
 import { ref, computed } from 'vue';
+import { useRouter } from 'vue-router';
 import { Check, Users, CircleDollarSign, TrendingUp, Receipt, Plus, Trash2 } from 'lucide-vue-next';
 import PageHeader from '@/components/PageHeader.vue';
 import Card from '@/components/Card.vue';
@@ -12,6 +14,7 @@ import { plans, tenants, invoices } from '@/data/mock';
 import { toast } from '@/store/toast';
 import { record } from '@/store/actions';
 
+const router = useRouter();
 const due = computed(() => tenants.filter((t) => t.status === 'Past due'));
 // plan editor
 const editing = ref(null); const isNew = ref(false);
@@ -21,13 +24,13 @@ function savePlan() {
   if (isNew.value) { p.id = p.name.toLowerCase().replace(/\W+/g, '-'); plans.push(p); } else Object.assign(plans.find((x) => x.id === p.id), p);
   record(isNew.value ? 'Created a plan' : 'Edited a plan', p.name, 'Platform'); toast(`${p.name} ${isNew.value ? 'created' : 'saved'}`); editing.value = null;
 }
-function removePlan() { const i = plans.findIndex((x) => x.id === editing.value.id); plans.splice(i, 1); record('Deleted a plan', editing.value.name, 'Platform'); toast('Plan removed'); editing.value = null; }
+function removePlan() { const i = plans.findIndex((x) => x.id === editing.value.id); const gone = plans[i]; plans.splice(i, 1); record('Deleted a plan', editing.value.name, 'Platform', () => plans.splice(i, 0, gone)); toast('Plan removed'); editing.value = null; }
 // invoice
 const inv = ref(null);
 function newInvoice() { inv.value = { tenant: tenants[0].name, amount: '', note: '' }; }
 function sendInvoice() { const n = 'INV-' + (500 + invoices.length); invoices.unshift({ id: n, date: 'Today', amount: '₦' + Number(inv.value.amount).toLocaleString(), status: 'Unpaid', method: 'Bank transfer' }); record('Issued a manual invoice', `${n} to ${inv.value.tenant}`, 'Platform'); toast(`${n} sent to ${inv.value.tenant}`); inv.value = null; }
 function remind(t) { record('Sent a payment reminder', t.name, 'Platform'); toast(`Reminder sent to ${t.name}`); }
-function markPaid(t) { t.status = 'Active'; t.last = 'Today'; t.mrr = t.mrr; record('Marked an account paid', t.name, 'Platform'); toast(`${t.name} is now active`); }
+function markPaid(t) { const undo = snap(t, 'status', 'last'); t.status = 'Active'; t.last = 'Today'; record('Marked an account paid', t.name, 'Platform', undo); toast(`${t.name} is now active`); }
 </script>
 <template>
   <div>
@@ -35,10 +38,10 @@ function markPaid(t) { t.status = 'Active'; t.last = 'Today'; t.mrr = t.mrr; rec
       <template #actions><Btn variant="light" @click="newInvoice">Issue invoice</Btn><Btn variant="dark" :icon="Plus" @click="editPlan(null)">New plan</Btn></template>
     </PageHeader>
     <div class="grid gap-4 px-5 sm:px-8 md:grid-cols-3">
-      <Stat title="Monthly revenue" value="₦2.8M" :icon="CircleDollarSign" tone="peach" delta="7%" /><Stat title="Trial to paid" value="24" sub="%" :icon="TrendingUp" tone="green" delta="3%" /><Stat title="Past due" :value="due.length" sub="accounts" :icon="Receipt" tone="red" :up="false" delta="1" />
-      <div class="col-span-full grid gap-4 md:grid-cols-2 xl:grid-cols-4"><article v-for="p in plans" :key="p.id" class="card flex flex-col p-5" :class="p.id === 'school' && 'ring-2 ring-brand/25'" :style="p.id === 'school' ? 'background:linear-gradient(180deg,rgba(214,200,250,.4),#fff 55%)' : ''"><div class="flex items-center justify-between"><h3 class="text-[17px] font-medium tracking-[-0.02em]">{{ p.name }}</h3><Pill v-if="p.id === 'school'" tone="blue">Most used</Pill></div><p class="mt-4 text-[30px] font-medium tracking-[-0.04em]">{{ p.price }}</p><p class="text-[13px] text-mute">{{ p.per }}</p><p class="mt-3 text-[13.5px] text-mute">{{ p.note }}</p><ul class="mt-4 flex-1 space-y-2 text-[13.5px]"><li v-for="f in p.features" :key="f" class="flex items-start gap-2"><Check :size="14" class="mt-0.5 shrink-0 text-ok" />{{ f }}</li></ul><div class="mt-5 flex items-center justify-between border-t border-line pt-4 text-[13px] text-mute"><span class="flex items-center gap-1.5"><Users :size="14" />{{ p.tenants }} tenants</span><button class="link" @click="editPlan(p)">Edit</button></div></article></div>
-      <Card class="col-span-full" title="Past due accounts" :icon="Receipt" tone="red" flush><div v-if="due.length" class="overflow-x-auto"><table class="tbl"><thead><tr><th>Tenant</th><th>Plan</th><th>Amount</th><th>Days late</th><th /></tr></thead><tbody><tr v-for="t in due" :key="t.id"><td class="font-medium">{{ t.name }}</td><td>{{ t.plan }}</td><td>{{ t.mrr }}</td><td class="text-bad">6</td><td class="text-right"><Btn variant="light" size="sm" @click="remind(t)">Send reminder</Btn><Btn variant="ghost" size="sm" @click="markPaid(t)">Mark paid</Btn></td></tr></tbody></table></div><p v-else class="py-4 text-[14px] text-mute">Nobody is past due. Nice.</p></Card>
-      <Card class="col-span-full" title="Recent invoices" :icon="Receipt" tone="peach" flush><div class="overflow-x-auto"><table class="tbl"><thead><tr><th>Invoice</th><th>Date</th><th>Amount</th><th>Method</th><th>Status</th></tr></thead><tbody><tr v-for="i in invoices" :key="i.id"><td class="font-medium">{{ i.id }}</td><td class="text-mute">{{ i.date }}</td><td>{{ i.amount }}</td><td class="text-mute">{{ i.method }}</td><td><Pill :tone="i.status === 'Paid' ? 'ok' : 'warn'" dot>{{ i.status }}</Pill></td></tr></tbody></table></div></Card>
+      <Stat to="/admin/tenants" title="Monthly revenue" value="₦2.8M" :icon="CircleDollarSign" tone="peach" delta="7%" /><Stat title="Trial to paid" value="24" sub="%" :icon="TrendingUp" tone="green" delta="3%" /><Stat to="/admin/tenants" title="Past due" :value="due.length" sub="accounts" :icon="Receipt" tone="red" :up="false" delta="1" />
+      <div class="col-span-full grid gap-4 md:grid-cols-2 xl:grid-cols-4"><article v-for="p in plans" :key="p.id" class="card flex cursor-pointer flex-col p-5 transition hover:shadow-float" tabindex="0" @click="editPlan(p)" @keydown.enter="editPlan(p)" :class="p.id === 'school' && 'ring-2 ring-brand/25'" :style="p.id === 'school' ? 'background:linear-gradient(180deg,rgba(214,200,250,.4),#fff 55%)' : ''"><div class="flex items-center justify-between"><h3 class="text-[17px] font-medium tracking-[-0.02em]">{{ p.name }}</h3><Pill v-if="p.id === 'school'" tone="blue">Most used</Pill></div><p class="mt-4 text-[30px] font-medium tracking-[-0.04em]">{{ p.price }}</p><p class="text-[13px] text-mute">{{ p.per }}</p><p class="mt-3 text-[13.5px] text-mute">{{ p.note }}</p><ul class="mt-4 flex-1 space-y-2 text-[13.5px]"><li v-for="f in p.features" :key="f" class="flex items-start gap-2"><Check :size="14" class="mt-0.5 shrink-0 text-ok" />{{ f }}</li></ul><div class="mt-5 flex items-center justify-between border-t border-line pt-4 text-[13px] text-mute"><span class="flex items-center gap-1.5"><Users :size="14" />{{ p.tenants }} tenants</span><span class="link">Edit</span></div></article></div>
+      <Card class="col-span-full" title="Past due accounts" :icon="Receipt" tone="red" flush><div v-if="due.length" class="overflow-x-auto"><table class="tbl"><thead><tr><th>Tenant</th><th>Plan</th><th>Amount</th><th>Days late</th><th /></tr></thead><tbody><tr v-for="t in due" :key="t.id" class="row-link" tabindex="0" @click="router.push(`/admin/tenants/${t.id}`)"><td class="font-medium">{{ t.name }}</td><td>{{ t.plan }}</td><td>{{ t.mrr }}</td><td class="text-bad">6</td><td class="text-right" @click.stop><Btn variant="light" size="sm" @click="remind(t)">Send reminder</Btn><Btn variant="ghost" size="sm" @click="markPaid(t)">Mark paid</Btn></td></tr></tbody></table></div><p v-else class="py-4 text-[14px] text-mute">Nobody is past due. Nice.</p></Card>
+      <Card class="col-span-full" title="Recent invoices" :icon="Receipt" tone="peach" flush><div class="overflow-x-auto"><table class="tbl"><thead><tr><th>Invoice</th><th>Tenant</th><th>Date</th><th>Amount</th><th>Method</th><th>Status</th></tr></thead><tbody><tr v-for="i in invoices" :key="i.id" class="row-link" tabindex="0" @click="router.push(`/admin/billing/invoices/${i.id}`)" @keydown.enter="router.push(`/admin/billing/invoices/${i.id}`)"><td class="font-medium">{{ i.id }}</td><td>{{ i.tenant || 'Greenfield Academy' }}</td><td class="text-mute">{{ i.date }}</td><td>{{ i.amount }}</td><td class="text-mute">{{ i.method }}</td><td><Pill :tone="i.status === 'Paid' ? 'ok' : 'warn'" dot>{{ i.status }}</Pill></td></tr></tbody></table></div></Card>
     </div>
 
     <Modal v-if="editing" :title="isNew ? 'New plan' : `Edit ${editing.name}`" sub="Changes apply to new subscriptions." @close="editing = null" width="520px">

@@ -1,0 +1,108 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Christian Religious Studies",
+ "slug": "christian-religious-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "God's Love and Human Dignity",
+   "topics": [
+    {
+     "id": "sss_1/christian-religious-studies/1.1",
+     "name": "God's Love for Humanity"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/1.2",
+     "name": "Love for one another"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/1.3",
+     "name": "Sonship"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/1.4",
+     "name": "Rights and responsibilities of family members"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/1.5",
+     "name": "Prayer"
+    }
+   ]
+  },
+  {
+   "name": "Faith and Life",
+   "topics": [
+    {
+     "id": "sss_1/christian-religious-studies/2.1",
+     "name": "Jesus the Lamb, the Door and the Good Shepherd"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/2.2",
+     "name": "Jesus the Light of the World"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/2.3",
+     "name": "Jesus the True Vine, the Living Bread and the Living Water"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/2.4",
+     "name": "The Resurrection"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/2.5",
+     "name": "Second coming of Jesus Christ"
+    }
+   ]
+  },
+  {
+   "name": "The Holy Spirit and the Reformed Life",
+   "topics": [
+    {
+     "id": "sss_1/christian-religious-studies/3.1",
+     "name": "The Fruit of the Spirit"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/3.2",
+     "name": "Spiritual Gifts and Talents"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/3.3",
+     "name": "Impartiality"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/3.4",
+     "name": "Forgiveness"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/3.5",
+     "name": "Christian Giving"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/3.6",
+     "name": "Faith and Works"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/3.7",
+     "name": "Justification by faith"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/3.8",
+     "name": "Humility"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/3.9",
+     "name": "New Life in Christ"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/3.10",
+     "name": "Living a life of witnessing for Christ"
+    },
+    {
+     "id": "sss_1/christian-religious-studies/3.11",
+     "name": "Persecution"
+    }
+   ]
+  }
+ ]
+}

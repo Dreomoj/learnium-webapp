@@ -1,0 +1,100 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Digital Technologies",
+ "slug": "digital-technologies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Web Development and Management",
+   "topics": [
+    {
+     "id": "sss_2/digital-technologies/1.1",
+     "name": "Website Development Technologies II (JavaScript)"
+    },
+    {
+     "id": "sss_2/digital-technologies/1.2",
+     "name": "Content Management System (CMS)"
+    }
+   ]
+  },
+  {
+   "name": "Web Development and Management SS II",
+   "topics": [
+    {
+     "id": "sss_2/digital-technologies/2.1",
+     "name": "Creative Credit and Copyright"
+    }
+   ]
+  },
+  {
+   "name": "Emerging Technologies SS II",
+   "topics": [
+    {
+     "id": "sss_2/digital-technologies/3.1",
+     "name": "Fundamentals of Physical Computing"
+    },
+    {
+     "id": "sss_2/digital-technologies/3.2",
+     "name": "Physical Computing and Automation"
+    },
+    {
+     "id": "sss_2/digital-technologies/3.3",
+     "name": "Robot Design II (Line - Following Robot)"
+    },
+    {
+     "id": "sss_2/digital-technologies/3.4",
+     "name": "Artificial Intelligence (Natural Language Processing)"
+    }
+   ]
+  },
+  {
+   "name": "Data Science SS II",
+   "topics": [
+    {
+     "id": "sss_2/digital-technologies/4.1",
+     "name": "Basics of Python Programming (II)"
+    },
+    {
+     "id": "sss_2/digital-technologies/4.2",
+     "name": "Introduction to DBMS (II)"
+    },
+    {
+     "id": "sss_2/digital-technologies/4.3",
+     "name": "Data Visualisation"
+    }
+   ]
+  },
+  {
+   "name": "Communication Systems SS II",
+   "topics": [
+    {
+     "id": "sss_2/digital-technologies/5.1",
+     "name": "Online Communication and Collaboration"
+    },
+    {
+     "id": "sss_2/digital-technologies/5.2",
+     "name": "Computer Networks II"
+    }
+   ]
+  },
+  {
+   "name": "Online Safety SS II",
+   "topics": [
+    {
+     "id": "sss_2/digital-technologies/6.1",
+     "name": "Cyber Crime and Security Measures"
+    }
+   ]
+  },
+  {
+   "name": "Digital Entrepreneurship SS II",
+   "topics": [
+    {
+     "id": "sss_2/digital-technologies/7.1",
+     "name": "Digital Campaign Planning and Ethical Marketing"
+    }
+   ]
+  }
+ ]
+}

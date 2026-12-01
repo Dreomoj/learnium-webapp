@@ -1,0 +1,58 @@
+{
+ "cls": "pry_5",
+ "className": "Primary 5",
+ "subject": "Islamic Studies",
+ "slug": "islamic-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Qurán and Tajwid",
+   "topics": [
+    {
+     "id": "pry_5/islamic-studies/1.1",
+     "name": "Recitation of selected suwar: سورة القارع سورة العاديا سورة الزلزلة سورة البينة سورة"
+    }
+   ]
+  },
+  {
+   "name": "Hadith",
+   "topics": [
+    {
+     "id": "pry_5/islamic-studies/2.1",
+     "name": "Hadith: 4, 5, and 6 of An - Nawawi"
+    }
+   ]
+  },
+  {
+   "name": "Fiqh",
+   "topics": [
+    {
+     "id": "pry_5/islamic-studies/3.1",
+     "name": "Rules in observing Sawm (fasting)"
+    },
+    {
+     "id": "pry_5/islamic-studies/3.2",
+     "name": "Ibadat (worship)"
+    }
+   ]
+  },
+  {
+   "name": "Sirah",
+   "topics": [
+    {
+     "id": "pry_5/islamic-studies/4.1",
+     "name": "History of Some Prominent Figures in Islam"
+    }
+   ]
+  },
+  {
+   "name": "Tahdhib",
+   "topics": [
+    {
+     "id": "pry_5/islamic-studies/5.1",
+     "name": "Application of moral values in daily life activities"
+    }
+   ]
+  }
+ ]
+}

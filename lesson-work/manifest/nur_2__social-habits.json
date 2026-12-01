@@ -1,0 +1,35 @@
+{
+ "cls": "nur_2",
+ "className": "Nursery 2",
+ "subject": "Social Habits",
+ "slug": "social-habits",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Myself and Others",
+   "topics": [
+    {
+     "id": "nur_2/social-habits/1.1",
+     "name": "Members of my family"
+    },
+    {
+     "id": "nur_2/social-habits/1.2",
+     "name": "My school and my teacher"
+    },
+    {
+     "id": "nur_2/social-habits/1.3",
+     "name": "Obeying rules"
+    }
+   ]
+  },
+  {
+   "name": "My Community",
+   "topics": [
+    {
+     "id": "nur_2/social-habits/2.1",
+     "name": "People who help us"
+    }
+   ]
+  }
+ ]
+}

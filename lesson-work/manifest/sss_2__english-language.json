@@ -1,0 +1,156 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "English Language",
+ "slug": "english-language",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Vocabulary development",
+   "topics": [
+    {
+     "id": "sss_2/english-language/1.1",
+     "name": "Registers"
+    },
+    {
+     "id": "sss_2/english-language/1.2",
+     "name": "Register of the Capital Market"
+    },
+    {
+     "id": "sss_2/english-language/1.3",
+     "name": "Lexical Relations"
+    },
+    {
+     "id": "sss_2/english-language/1.4",
+     "name": "Hypernyms, Hyponyms, Homonyms and Homophones"
+    },
+    {
+     "id": "sss_2/english-language/1.5",
+     "name": "Phrasal Verbs"
+    }
+   ]
+  },
+  {
+   "name": "Th eme: Vocabulary development",
+   "topics": [
+    {
+     "id": "sss_2/english-language/2.1",
+     "name": "Idiomatic Expressi ons"
+    }
+   ]
+  },
+  {
+   "name": "Listening and speaking",
+   "topics": [
+    {
+     "id": "sss_2/english-language/3.1",
+     "name": "Listening for Main Ideas in Persuasi ve Speeches and Debates"
+    },
+    {
+     "id": "sss_2/english-language/3.2",
+     "name": "Stress Placement"
+    },
+    {
+     "id": "sss_2/english-language/3.3",
+     "name": "Stress Placement in Multisyllabic Words"
+    },
+    {
+     "id": "sss_2/english-language/3.4",
+     "name": "Paraphrasing Main Ideas"
+    }
+   ]
+  },
+  {
+   "name": "Reading",
+   "topics": [
+    {
+     "id": "sss_2/english-language/4.1",
+     "name": "Reading: Poetry"
+    },
+    {
+     "id": "sss_2/english-language/4.2",
+     "name": "Critical and Analytical Reading: Reading News Articles"
+    },
+    {
+     "id": "sss_2/english-language/4.3",
+     "name": "Figures of Speech"
+    }
+   ]
+  },
+  {
+   "name": "The me: Reading",
+   "topics": [
+    {
+     "id": "sss_2/english-language/5.1",
+     "name": "Reading for Denotative and Connotative Meanings"
+    }
+   ]
+  },
+  {
+   "name": "Grammatical accuracy",
+   "topics": [
+    {
+     "id": "sss_2/english-language/6.1",
+     "name": "Relative and Demonstrative Pronouns"
+    },
+    {
+     "id": "sss_2/english-language/6.2",
+     "name": "Dynamic Verbs, Stative Verbs and Present Progressive Tense"
+    },
+    {
+     "id": "sss_2/english-language/6.3",
+     "name": "Ordering of Adjectives in Complex Noun Phrases"
+    },
+    {
+     "id": "sss_2/english-language/6.4",
+     "name": "Inflectional and Derivational Prefixes"
+    },
+    {
+     "id": "sss_2/english-language/6.5",
+     "name": "Structure of a Noun Phrase"
+    },
+    {
+     "id": "sss_2/english-language/6.6",
+     "name": "Functions of Noun Phrases"
+    },
+    {
+     "id": "sss_2/english-language/6.7",
+     "name": "Subject - Verb Agreement (Concord)"
+    },
+    {
+     "id": "sss_2/english-language/6.8",
+     "name": "Forms and Functions of Tense"
+    },
+    {
+     "id": "sss_2/english-language/6.9",
+     "name": "Sentence Types According to Structure"
+    },
+    {
+     "id": "sss_2/english-language/6.10",
+     "name": "Tense Sequence"
+    }
+   ]
+  },
+  {
+   "name": "Writing",
+   "topics": [
+    {
+     "id": "sss_2/english-language/7.1",
+     "name": "Formal Letter Writing"
+    },
+    {
+     "id": "sss_2/english-language/7.2",
+     "name": "Descriptive Essay Writing"
+    },
+    {
+     "id": "sss_2/english-language/7.3",
+     "name": "Minutes Writing"
+    },
+    {
+     "id": "sss_2/english-language/7.4",
+     "name": "Speech Writing"
+    }
+   ]
+  }
+ ]
+}

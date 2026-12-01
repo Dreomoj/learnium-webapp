@@ -1,0 +1,170 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "Business Studies",
+ "slug": "business-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Fundamental business concepts, principles and practices",
+   "topics": [
+    {
+     "id": "jss_1/business-studies/1.1",
+     "name": "Introduction to Business Studies"
+    },
+    {
+     "id": "jss_1/business-studies/1.2",
+     "name": "Digital Technologies in Business"
+    },
+    {
+     "id": "jss_1/business-studies/1.3",
+     "name": "Introduction to Commerce"
+    },
+    {
+     "id": "jss_1/business-studies/1.4",
+     "name": "Concept of Money"
+    },
+    {
+     "id": "jss_1/business-studies/1.5",
+     "name": "Cashless Economy"
+    },
+    {
+     "id": "jss_1/business-studies/1.6",
+     "name": "Digital Currency"
+    },
+    {
+     "id": "jss_1/business-studies/1.7",
+     "name": "Concept of Saving"
+    },
+    {
+     "id": "jss_1/business-studies/1.8",
+     "name": "Savings Plan"
+    },
+    {
+     "id": "jss_1/business-studies/1.9",
+     "name": "Concept of Credit"
+    },
+    {
+     "id": "jss_1/business-studies/1.10",
+     "name": "Becoming an Informed Consumer of Financial Services"
+    }
+   ]
+  },
+  {
+   "name": "Ethical values and social responsibilities in business practices",
+   "topics": [
+    {
+     "id": "jss_1/business-studies/2.1",
+     "name": "Ethics in Business"
+    },
+    {
+     "id": "jss_1/business-studies/2.2",
+     "name": "Right Attitude to Work"
+    },
+    {
+     "id": "jss_1/business-studies/2.3",
+     "name": "Honesty in Business"
+    },
+    {
+     "id": "jss_1/business-studies/2.4",
+     "name": "Ethics in Sourcing and Using Chemicals"
+    }
+   ]
+  },
+  {
+   "name": "Principles and Practices of Marketing",
+   "topics": [
+    {
+     "id": "jss_1/business-studies/3.1",
+     "name": "Introduction to Marketing"
+    },
+    {
+     "id": "jss_1/business-studies/3.2",
+     "name": "Marketing Mix"
+    }
+   ]
+  },
+  {
+   "name": "Effective Office practice and procedure",
+   "topics": [
+    {
+     "id": "jss_1/business-studies/4.1",
+     "name": "The Office"
+    },
+    {
+     "id": "jss_1/business-studies/4.2",
+     "name": "Office Staff"
+    },
+    {
+     "id": "jss_1/business-studies/4.3",
+     "name": "Office Equipment"
+    }
+   ]
+  },
+  {
+   "name": "Principles and Practices of Book-keeping",
+   "topics": [
+    {
+     "id": "jss_1/business-studies/5.1",
+     "name": "Book- keeping"
+    },
+    {
+     "id": "jss_1/business-studies/5.2",
+     "name": "Source Documents"
+    },
+    {
+     "id": "jss_1/business-studies/5.3",
+     "name": "Journals"
+    },
+    {
+     "id": "jss_1/business-studies/5.4",
+     "name": "Double Entry Book- keeping"
+    },
+    {
+     "id": "jss_1/business-studies/5.5",
+     "name": "Digital Technologies in the Financial Industry"
+    }
+   ]
+  },
+  {
+   "name": "History and Concept of Taxation",
+   "topics": [
+    {
+     "id": "jss_1/business-studies/6.1",
+     "name": "History of Taxation in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Concept of Taxation",
+   "topics": [
+    {
+     "id": "jss_1/business-studies/7.1",
+     "name": "Taxes in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Taxation Ecosystem",
+   "topics": [
+    {
+     "id": "jss_1/business-studies/8.1",
+     "name": "Voluntary Tax Compliance"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurial skills for starting and growing a business",
+   "topics": [
+    {
+     "id": "jss_1/business-studies/9.1",
+     "name": "Entrepreneurship"
+    },
+    {
+     "id": "jss_1/business-studies/9.2",
+     "name": "Generating and Selecting Business Ideas"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "cls": "pry_3",
+ "className": "Primary 3",
+ "subject": "Cultural and Creative Arts (CCA)",
+ "slug": "cultural-and-creative-arts-cca",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Arts and Crafts",
+   "topics": [
+    {
+     "id": "pry_3/cultural-and-creative-arts-cca/1.1",
+     "name": "Introduction to Nature drawing"
+    },
+    {
+     "id": "pry_3/cultural-and-creative-arts-cca/1.2",
+     "name": "Use of Lines in Designs"
+    }
+   ]
+  },
+  {
+   "name": "Customs and Traditions",
+   "topics": [
+    {
+     "id": "pry_3/cultural-and-creative-arts-cca/2.1",
+     "name": "Traditional Fabrics and Dresses"
+    },
+    {
+     "id": "pry_3/cultural-and-creative-arts-cca/2.2",
+     "name": "Traditional Fashion Accessories"
+    }
+   ]
+  }
+ ]
+}

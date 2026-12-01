@@ -1,0 +1,55 @@
+{
+ "cls": "jss_3",
+ "className": "JSS 3",
+ "subject": "Pre-vocational Studies",
+ "slug": "pre-vocational-studies",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Agriculture",
+   "topics": [
+    {
+     "id": "jss_3/pre-vocational-studies/1.1",
+     "name": "Records and Book Keeping"
+    },
+    {
+     "id": "jss_3/pre-vocational-studies/1.2",
+     "name": "Agriculture in Stock Exchange"
+    },
+    {
+     "id": "jss_3/pre-vocational-studies/1.3",
+     "name": "Export Promotion in Agriculture"
+    }
+   ]
+  },
+  {
+   "name": "Home Economics",
+   "topics": [
+    {
+     "id": "jss_3/pre-vocational-studies/2.1",
+     "name": "Consumer Challenges"
+    },
+    {
+     "id": "jss_3/pre-vocational-studies/2.2",
+     "name": "Child Development"
+    },
+    {
+     "id": "jss_3/pre-vocational-studies/2.3",
+     "name": "Textiles: types, properties"
+    },
+    {
+     "id": "jss_3/pre-vocational-studies/2.4",
+     "name": "Sewing Machine"
+    },
+    {
+     "id": "jss_3/pre-vocational-studies/2.5",
+     "name": "Food Hygiene meaning"
+    },
+    {
+     "id": "jss_3/pre-vocational-studies/2.6",
+     "name": "Responsible Food Management. 1. state"
+    }
+   ]
+  }
+ ]
+}

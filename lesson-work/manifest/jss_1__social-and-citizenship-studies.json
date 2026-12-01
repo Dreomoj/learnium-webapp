@@ -1,0 +1,146 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "Social and Citizenship Studies",
+ "slug": "social-and-citizenship-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Civic Responsibilities and Social Justice",
+   "topics": [
+    {
+     "id": "jss_1/social-and-citizenship-studies/1.1",
+     "name": "Social Conflict"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/1.2",
+     "name": "Peaceful Living in our Society"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/1.3",
+     "name": "Common Crimes and Insecurity"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/1.4",
+     "name": "Conflict in Our Society"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/1.5",
+     "name": "Peace Education"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/1.6",
+     "name": "Conflict Prevention and Resolution"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/1.7",
+     "name": "Citizenship"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/1.8",
+     "name": "Rights and Duties of Citizens"
+    }
+   ]
+  },
+  {
+   "name": "Culture and Identity",
+   "topics": [
+    {
+     "id": "jss_1/social-and-citizenship-studies/2.1",
+     "name": "Family as a Primary Social Group"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/2.2",
+     "name": "Culture"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/2.3",
+     "name": "Socialization"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/2.4",
+     "name": "Harmful Traditional Practices"
+    }
+   ]
+  },
+  {
+   "name": "Environment and Sustainability",
+   "topics": [
+    {
+     "id": "jss_1/social-and-citizenship-studies/3.1",
+     "name": "Climate Change"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/3.2",
+     "name": "Disaster Risk Reduction"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/3.3",
+     "name": "Disaster Risk and Forecasting of Hazard: Early Warning Signs"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/3.4",
+     "name": "Environment al Protection"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/3.5",
+     "name": "Response to Epidemics"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/3.6",
+     "name": "Promoting Safety in Our Community"
+    }
+   ]
+  },
+  {
+   "name": "Digital Economy and Financial Literacy",
+   "topics": [
+    {
+     "id": "jss_1/social-and-citizenship-studies/4.1",
+     "name": "Digital Technologies"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/4.2",
+     "name": "Cyber and Digital Security"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/4.3",
+     "name": "Benefits of Money"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/4.4",
+     "name": "Ideals and Standards Regarding Money"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/4.5",
+     "name": "Illegal Means of Acquiring Money"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/4.6",
+     "name": "Financial Risks and Rewards"
+    }
+   ]
+  },
+  {
+   "name": "Globalization and International Relations",
+   "topics": [
+    {
+     "id": "jss_1/social-and-citizenship-studies/5.1",
+     "name": "Migration, Smuggling of Migrants and Irregular Migration"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/5.2",
+     "name": "Human Trafficking I"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/5.3",
+     "name": "Human Trafficking II"
+    },
+    {
+     "id": "jss_1/social-and-citizenship-studies/5.4",
+     "name": "International relations"
+    }
+   ]
+  }
+ ]
+}

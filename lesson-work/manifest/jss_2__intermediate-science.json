@@ -1,0 +1,207 @@
+{
+ "cls": "jss_2",
+ "className": "JSS 2",
+ "subject": "Intermediate Science",
+ "slug": "intermediate-science",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Our Environment",
+   "topics": [
+    {
+     "id": "jss_2/intermediate-science/1.1",
+     "name": "Environmental Hazards and Degradation Processes: Drought"
+    },
+    {
+     "id": "jss_2/intermediate-science/1.2",
+     "name": "Environmental Hazards and Degradation Processes: Deforestation"
+    },
+    {
+     "id": "jss_2/intermediate-science/1.3",
+     "name": "Environmental Hazards and Degradation Processes: Oil Spillage"
+    }
+   ]
+  },
+  {
+   "name": "Living and Non - living Matter",
+   "topics": [
+    {
+     "id": "jss_2/intermediate-science/2.1",
+     "name": "Living Things: Habitat"
+    },
+    {
+     "id": "jss_2/intermediate-science/2.2",
+     "name": "Living Things: Relationships Between Organisms in the Same Habitat"
+    },
+    {
+     "id": "jss_2/intermediate-science/2.3",
+     "name": "Living Things: Uniqueness of Humans"
+    },
+    {
+     "id": "jss_2/intermediate-science/2.4",
+     "name": "Living Things: Growth and Developmental Changes"
+    },
+    {
+     "id": "jss_2/intermediate-science/2.5",
+     "name": "Living Things: Growth and Developmental stages of Animals"
+    },
+    {
+     "id": "jss_2/intermediate-science/2.6",
+     "name": "Resources from Living Matter: Plant - Based Resources"
+    },
+    {
+     "id": "jss_2/intermediate-science/2.7",
+     "name": "Resources from Living Matter: Animal Resources"
+    },
+    {
+     "id": "jss_2/intermediate-science/2.8",
+     "name": "Non - living Things: Chemicals"
+    },
+    {
+     "id": "jss_2/intermediate-science/2.9",
+     "name": "Non - living Things: Resources from non - living matter"
+    }
+   ]
+  },
+  {
+   "name": "T heme: Living and Non - living Matter",
+   "topics": [
+    {
+     "id": "jss_2/intermediate-science/3.1",
+     "name": "Living Things: Growth and Developmental Stages of Plants"
+    }
+   ]
+  },
+  {
+   "name": "Energy",
+   "topics": [
+    {
+     "id": "jss_2/intermediate-science/4.1",
+     "name": "Types of Energy: Potential Energy"
+    },
+    {
+     "id": "jss_2/intermediate-science/4.2",
+     "name": "Types of Energy: Kinetic Energy"
+    },
+    {
+     "id": "jss_2/intermediate-science/4.3",
+     "name": "Types of Energy: Thermal Energy"
+    },
+    {
+     "id": "jss_2/intermediate-science/4.4",
+     "name": "Work, Energy and Power"
+    }
+   ]
+  },
+  {
+   "name": "Science, Technology and Development",
+   "topics": [
+    {
+     "id": "jss_2/intermediate-science/5.1",
+     "name": "Crude oil and P etrochemicals"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.2",
+     "name": "Refining Crude Oil"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.3",
+     "name": "Technology Materials"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.4",
+     "name": "Geometric Construction: Circles"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.5",
+     "name": "Geometric Construction: Triangles"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.6",
+     "name": "Geometric Construction: Polygons"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.7",
+     "name": "Geometric Construction: Plane Figures"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.8",
+     "name": "Geometric Construction Project: Construction of Mobile Phone Stand"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.9",
+     "name": "Tools and Machines: Woodwork Tools"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.10",
+     "name": "Tools and machines: Woodwork Machines"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.11",
+     "name": "Tools and machines: Metalwork Machines"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.12",
+     "name": "Tools and machines: Belt and Chain Drives"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.13",
+     "name": "Woodwork Tools and machines: Belt and Chain Drives Project"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.14",
+     "name": "Work Tools and machines: Hydraulic and Pneumatic Machines"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.15",
+     "name": "Work Tools and machines: Hydraulics and Pneumatics Project"
+    },
+    {
+     "id": "jss_2/intermediate-science/5.16",
+     "name": "Wood work Tools and Machines: Gears"
+    }
+   ]
+  },
+  {
+   "name": "Basics of Drone Technology",
+   "topics": [
+    {
+     "id": "jss_2/intermediate-science/6.1",
+     "name": "Usage and application of Drones"
+    },
+    {
+     "id": "jss_2/intermediate-science/6.2",
+     "name": "Drone components and parts"
+    },
+    {
+     "id": "jss_2/intermediate-science/6.3",
+     "name": "Drone operations"
+    },
+    {
+     "id": "jss_2/intermediate-science/6.4",
+     "name": "Drone design, construction and assembly"
+    },
+    {
+     "id": "jss_2/intermediate-science/6.5",
+     "name": "Drone Basics and Pilot Safety"
+    },
+    {
+     "id": "jss_2/intermediate-science/6.6",
+     "name": "Future of Drone"
+    },
+    {
+     "id": "jss_2/intermediate-science/6.7",
+     "name": "Drone P rogramming"
+    },
+    {
+     "id": "jss_2/intermediate-science/6.8",
+     "name": "Drones and Meteorology"
+    },
+    {
+     "id": "jss_2/intermediate-science/6.9",
+     "name": "Drone Navigation and Control"
+    }
+   ]
+  }
+ ]
+}

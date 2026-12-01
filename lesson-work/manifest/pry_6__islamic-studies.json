@@ -1,0 +1,71 @@
+{
+ "cls": "pry_6",
+ "className": "Primary 6",
+ "subject": "Islamic Studies",
+ "slug": "islamic-studies",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Quran and Quránic Text",
+   "topics": [
+    {
+     "id": "pry_6/islamic-studies/1.1",
+     "name": "1 Arabic tevt of the avaat of Suratul Nur"
+    }
+   ]
+  },
+  {
+   "name": "Qur'An and Qur'Anic Text",
+   "topics": [
+    {
+     "id": "pry_6/islamic-studies/2.1",
+     "name": "Revision of memorization of the text"
+    }
+   ]
+  },
+  {
+   "name": "Hadith",
+   "topics": [
+    {
+     "id": "pry_6/islamic-studies/3.1",
+     "name": "Of AnTO: containing"
+    }
+   ]
+  },
+  {
+   "name": "Fiqh",
+   "topics": [
+    {
+     "id": "pry_6/islamic-studies/4.1",
+     "name": "Faraid, Sunnan and 2 The Sunnan of Ghusul"
+    }
+   ]
+  },
+  {
+   "name": "Fioh",
+   "topics": [
+    {
+     "id": "pry_6/islamic-studies/5.1",
+     "name": "Salatul Janazah and Suiud AsSahwi"
+    }
+   ]
+  },
+  {
+   "name": "Sirah",
+   "topics": [
+    {
+     "id": "pry_6/islamic-studies/6.1",
+     "name": "Hijrah Calendar and its importance"
+    },
+    {
+     "id": "pry_6/islamic-studies/6.2",
+     "name": "The history of some famous"
+    },
+    {
+     "id": "pry_6/islamic-studies/6.3",
+     "name": "The history of some famous Nigerian Muslims"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "cls": "pry_2",
+ "className": "Primary 2",
+ "subject": "Nigerian History",
+ "slug": "nigerian-history",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Origins and Peopling",
+   "topics": [
+    {
+     "id": "pry_2/nigerian-history/1.1",
+     "name": "Indigenous People of the State"
+    },
+    {
+     "id": "pry_2/nigerian-history/1.2",
+     "name": "Nigerian Peoples"
+    }
+   ]
+  },
+  {
+   "name": "Geography and Environment",
+   "topics": [
+    {
+     "id": "pry_2/nigerian-history/2.1",
+     "name": "Major Towns in the State"
+    }
+   ]
+  },
+  {
+   "name": "Political Developments in Nigeria",
+   "topics": [
+    {
+     "id": "pry_2/nigerian-history/3.1",
+     "name": "Heroes and Heroines in the State"
+    },
+    {
+     "id": "pry_2/nigerian-history/3.2",
+     "name": "History of the State"
+    },
+    {
+     "id": "pry_2/nigerian-history/3.3",
+     "name": "Major Traditional Rulers in the State"
+    }
+   ]
+  }
+ ]
+}

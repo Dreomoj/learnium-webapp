@@ -1,0 +1,123 @@
+{
+ "cls": "jss_2",
+ "className": "JSS 2",
+ "subject": "Cultural and Creative Arts (CCA)",
+ "slug": "cultural-and-creative-arts-cca",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Arts, Culture, and History",
+   "topics": [
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/1.1",
+     "name": "Principles of Design"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/1.2",
+     "name": "Motif"
+    }
+   ]
+  },
+  {
+   "name": "Visual Arts and Design",
+   "topics": [
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/2.1",
+     "name": "Improvisation"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/2.2",
+     "name": "Colour"
+    }
+   ]
+  },
+  {
+   "name": "Performing Arts: Music, Drama, and Dance",
+   "topics": [
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.1",
+     "name": "Costume and Make - up"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.2",
+     "name": "Early Forms of Music"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.3",
+     "name": "Drama Production"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.4",
+     "name": "Stage"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.5",
+     "name": "Rudiments of Music"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.6",
+     "name": "Musical Stu Instruments"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.7",
+     "name": "Dance: Western/ Foreign Dance"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.8",
+     "name": "Choral singing"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.9",
+     "name": "Playwrights"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.10",
+     "name": "Western Music/Musici ans"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/3.11",
+     "name": "Craft Making"
+    }
+   ]
+  },
+  {
+   "name": "The me: Performing Arts: Music, Drama, and Dance",
+   "topics": [
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/4.1",
+     "name": "Theatre"
+    }
+   ]
+  },
+  {
+   "name": "Craftsmanship and Creative Expression",
+   "topics": [
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/5.1",
+     "name": "Crocheting"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/5.2",
+     "name": "Bead Stu Making"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/5.3",
+     "name": "Career Opportunities in Art Field"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurship and Career Development in Arts",
+   "topics": [
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/6.1",
+     "name": "Dance as a Career"
+    },
+    {
+     "id": "jss_2/cultural-and-creative-arts-cca/6.2",
+     "name": "Tourism"
+    }
+   ]
+  }
+ ]
+}

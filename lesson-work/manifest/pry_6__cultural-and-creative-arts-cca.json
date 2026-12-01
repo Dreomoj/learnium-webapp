@@ -1,0 +1,47 @@
+{
+ "cls": "pry_6",
+ "className": "Primary 6",
+ "subject": "Cultural and Creative Arts (CCA)",
+ "slug": "cultural-and-creative-arts-cca",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Arts and Crafts",
+   "topics": [
+    {
+     "id": "pry_6/cultural-and-creative-arts-cca/1.1",
+     "name": "Introduction to life Drawing"
+    },
+    {
+     "id": "pry_6/cultural-and-creative-arts-cca/1.2",
+     "name": "Fabric Decoration by Tie and Dye"
+    }
+   ]
+  },
+  {
+   "name": "Performing Arts & Entertainment",
+   "topics": [
+    {
+     "id": "pry_6/cultural-and-creative-arts-cca/2.1",
+     "name": "Rhythmic Patterns"
+    },
+    {
+     "id": "pry_6/cultural-and-creative-arts-cca/2.2",
+     "name": "Choral Singing"
+    },
+    {
+     "id": "pry_6/cultural-and-creative-arts-cca/2.3",
+     "name": "Theatrical elements"
+    },
+    {
+     "id": "pry_6/cultural-and-creative-arts-cca/2.4",
+     "name": "Casting and rehearsal 1"
+    },
+    {
+     "id": "pry_6/cultural-and-creative-arts-cca/2.5",
+     "name": "Forms of dance"
+    }
+   ]
+  }
+ ]
+}

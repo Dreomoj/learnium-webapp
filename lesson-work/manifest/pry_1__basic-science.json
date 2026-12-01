@@ -1,0 +1,73 @@
+{
+ "cls": "pry_1",
+ "className": "Primary 1",
+ "subject": "Basic Science",
+ "slug": "basic-science",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Our Environment",
+   "topics": [
+    {
+     "id": "pry_1/basic-science/1.1",
+     "name": "Exploring Our Environment"
+    },
+    {
+     "id": "pry_1/basic-science/1.2",
+     "name": "Explore other Parts of the Surrounding: Roads"
+    },
+    {
+     "id": "pry_1/basic-science/1.3",
+     "name": "Exploring other parts of the surroundings: Air, soil and water"
+    },
+    {
+     "id": "pry_1/basic-science/1.4",
+     "name": "Colour Identification"
+    },
+    {
+     "id": "pry_1/basic-science/1.5",
+     "name": "Shapes"
+    }
+   ]
+  },
+  {
+   "name": "Living and Non-living Matter",
+   "topics": [
+    {
+     "id": "pry_1/basic-science/2.1",
+     "name": "Living Things"
+    },
+    {
+     "id": "pry_1/basic-science/2.2",
+     "name": "Non-Living Things"
+    }
+   ]
+  },
+  {
+   "name": "Energy",
+   "topics": [
+    {
+     "id": "pry_1/basic-science/3.1",
+     "name": "Energy"
+    }
+   ]
+  },
+  {
+   "name": "Science, Technology and Development",
+   "topics": [
+    {
+     "id": "pry_1/basic-science/4.1",
+     "name": "Technology"
+    },
+    {
+     "id": "pry_1/basic-science/4.2",
+     "name": "Measuring Things"
+    },
+    {
+     "id": "pry_1/basic-science/4.3",
+     "name": "Simple Machines"
+    }
+   ]
+  }
+ ]
+}

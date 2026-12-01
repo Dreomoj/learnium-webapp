@@ -1,0 +1,43 @@
+{
+ "cls": "nur_3",
+ "className": "Nursery 3",
+ "subject": "Social Habits",
+ "slug": "social-habits",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "My Community",
+   "topics": [
+    {
+     "id": "nur_3/social-habits/1.1",
+     "name": "My home and neighbourhood"
+    },
+    {
+     "id": "nur_3/social-habits/1.2",
+     "name": "Community helpers and their work"
+    },
+    {
+     "id": "nur_3/social-habits/1.3",
+     "name": "Nigerian flag and national symbols"
+    }
+   ]
+  },
+  {
+   "name": "Values",
+   "topics": [
+    {
+     "id": "nur_3/social-habits/2.1",
+     "name": "Honesty"
+    },
+    {
+     "id": "nur_3/social-habits/2.2",
+     "name": "Respect for elders"
+    },
+    {
+     "id": "nur_3/social-habits/2.3",
+     "name": "Caring for others"
+    }
+   ]
+  }
+ ]
+}

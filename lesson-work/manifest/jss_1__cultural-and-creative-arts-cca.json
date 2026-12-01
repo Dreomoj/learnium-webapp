@@ -1,0 +1,139 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "Cultural and Creative Arts (CCA)",
+ "slug": "cultural-and-creative-arts-cca",
+ "source": "revised",
+ "themes": [
+  {
+   "name": ") Arts, Culture and History",
+   "topics": [
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/1.1",
+     "name": "Introduction to Art"
+    }
+   ]
+  },
+  {
+   "name": "Visual Arts and Design",
+   "topics": [
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/2.1",
+     "name": "Art Tools and Equipment"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/2.2",
+     "name": "Drawing"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/2.3",
+     "name": "Textile Design (Tie and Dye)"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/2.4",
+     "name": "Modeling"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/2.5",
+     "name": "Carving"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/2.6",
+     "name": "Clay"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/2.7",
+     "name": "Mosaic"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/2.8",
+     "name": "Beading"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/2.9",
+     "name": "OBJECTIVES KNOWLEDGE AND COMPETENCIES SKILLS AND VALUES Wood Carving"
+    }
+   ]
+  },
+  {
+   "name": "Performing Arts: Music, Drama, and Dance",
+   "topics": [
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/3.1",
+     "name": "Drama"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/3.2",
+     "name": "Music"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/3.3",
+     "name": "Fundamentals of Music"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/3.4",
+     "name": "Rudiments of Music"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/3.5",
+     "name": "Playing Musical Instruments"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/3.6",
+     "name": "Dance"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/3.7",
+     "name": "Introduction to Choreography"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/3.8",
+     "name": "Music Icons in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Craftsmanship and Creative Expression",
+   "topics": [
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/4.1",
+     "name": "Craft"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/4.2",
+     "name": "Weaving"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/4.3",
+     "name": "Collage"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurship and Career Development in Arts",
+   "topics": [
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/5.1",
+     "name": "Apprenticeship and Career Opportunities in Creative and Design Arts"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/5.2",
+     "name": "Art Professionals"
+    }
+   ]
+  },
+  {
+   "name": "Culture and Traditions",
+   "topics": [
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/6.1",
+     "name": "Culture"
+    },
+    {
+     "id": "jss_1/cultural-and-creative-arts-cca/6.2",
+     "name": "Cultural Values in a Child"
+    }
+   ]
+  }
+ ]
+}

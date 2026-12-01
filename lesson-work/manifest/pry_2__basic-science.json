@@ -1,0 +1,77 @@
+{
+ "cls": "pry_2",
+ "className": "Primary 2",
+ "subject": "Basic Science",
+ "slug": "basic-science",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Our Environment",
+   "topics": [
+    {
+     "id": "pry_2/basic-science/1.1",
+     "name": "Exploring your Environment: The senses I"
+    },
+    {
+     "id": "pry_2/basic-science/1.2",
+     "name": "Exploring your Environment: The senses II"
+    },
+    {
+     "id": "pry_2/basic-science/1.3",
+     "name": "Exploring Other Parts of the Surrounding: Soil"
+    },
+    {
+     "id": "pry_2/basic-science/1.4",
+     "name": "Exploring Other Parts of the Surrounding: Floating and Sinking"
+    },
+    {
+     "id": "pry_2/basic-science/1.5",
+     "name": "Measurement of Length and Mass"
+    },
+    {
+     "id": "pry_2/basic-science/1.6",
+     "name": "Measurement of Time"
+    },
+    {
+     "id": "pry_2/basic-science/1.7",
+     "name": "Colours"
+    }
+   ]
+  },
+  {
+   "name": "Living and Non-living Matter",
+   "topics": [
+    {
+     "id": "pry_2/basic-science/2.1",
+     "name": "Plants"
+    },
+    {
+     "id": "pry_2/basic-science/2.2",
+     "name": "Animals"
+    }
+   ]
+  },
+  {
+   "name": "Energy",
+   "topics": [
+    {
+     "id": "pry_2/basic-science/3.1",
+     "name": "Forms of Energy: Sound"
+    }
+   ]
+  },
+  {
+   "name": "Science, Technology and Development",
+   "topics": [
+    {
+     "id": "pry_2/basic-science/4.1",
+     "name": "Simple Technology"
+    },
+    {
+     "id": "pry_2/basic-science/4.2",
+     "name": "Developed Technology"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "cls": "jss_2",
+ "className": "JSS 2",
+ "subject": "Social and Citizenship Studies",
+ "slug": "social-and-citizenship-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Civic Responsibilities and Social Justice",
+   "topics": [
+    {
+     "id": "jss_2/social-and-citizenship-studies/1.1",
+     "name": "Positive Group Behaviour"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/1.2",
+     "name": "Prevention and Control of Crime"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/1.3",
+     "name": "Nigeria as a Federation"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/1.4",
+     "name": "Democracy"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/1.5",
+     "name": "Election and Voter Responsibilitie s"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/1.6",
+     "name": "Electoral Malpractic e"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/1.7",
+     "name": "Culture and Identity"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/1.8",
+     "name": "Focal Competence"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/1.9",
+     "name": "TOPIC"
+    }
+   ]
+  },
+  {
+   "name": "Culture and Identity",
+   "topics": [
+    {
+     "id": "jss_2/social-and-citizenship-studies/2.1",
+     "name": "Marriage"
+    }
+   ]
+  },
+  {
+   "name": "Life Skills for Social and Healthy Living",
+   "topics": [
+    {
+     "id": "jss_2/social-and-citizenship-studies/3.1",
+     "name": "Drug Abuse and Harmful Substances"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/3.2",
+     "name": "Dangers of Drug Trafficking"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/3.3",
+     "name": "Career shoul Opportunities in Health Care"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/3.4",
+     "name": "Young Health Ambassador"
+    }
+   ]
+  },
+  {
+   "name": "Environment and Sustainability",
+   "topics": [
+    {
+     "id": "jss_2/social-and-citizenship-studies/4.1",
+     "name": "Climate Change Mitigation"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/4.2",
+     "name": "Climate Action and Promoting to: Sustainability"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/4.3",
+     "name": "Waste Management"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/4.4",
+     "name": "Mine Risk Reductio n"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/4.5",
+     "name": "Emergency Management"
+    }
+   ]
+  },
+  {
+   "name": "Digital Economy and Financial Literacy",
+   "topics": [
+    {
+     "id": "jss_2/social-and-citizenship-studies/5.1",
+     "name": "Financial Instruments"
+    }
+   ]
+  },
+  {
+   "name": "Globalisation and International Relations",
+   "topics": [
+    {
+     "id": "jss_2/social-and-citizenship-studies/6.1",
+     "name": "Human Rights Issues in Trafficking in Persons ( TIP)"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/6.2",
+     "name": "Globalisation and International Relations"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/6.3",
+     "name": "Focal Competence"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/6.4",
+     "name": "TOPIC"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/6.5",
+     "name": "National Agency for the Prohibition of Trafficking in Persons (NAPTIP)"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/6.6",
+     "name": "Roles of Law Enforcement and Protection Agencies in Protecting the Rights of Victims"
+    },
+    {
+     "id": "jss_2/social-and-citizenship-studies/6.7",
+     "name": "International Relations"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "cls": "pry_4",
+ "className": "Primary 4",
+ "subject": "English Studies",
+ "slug": "english-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Topics",
+   "topics": [
+    {
+     "id": "pry_4/english-studies/1.1",
+     "name": "Conversations/ dialogues using appropriate modal auxiliaries"
+    }
+   ]
+  },
+  {
+   "name": "Listening and Speaking",
+   "topics": [
+    {
+     "id": "pry_4/english-studies/2.1",
+     "name": "Dialogue using tag questions"
+    },
+    {
+     "id": "pry_4/english-studies/2.2",
+     "name": "Oral Composition: Descriptive and Narrative Composition on various topics"
+    },
+    {
+     "id": "pry_4/english-studies/2.3",
+     "name": "Aural Discrimination in Vowels and Consonants"
+    },
+    {
+     "id": "pry_4/english-studies/2.4",
+     "name": "Introduction to Stress"
+    },
+    {
+     "id": "pry_4/english-studies/2.5",
+     "name": "Introduction to Intonation"
+    },
+    {
+     "id": "pry_4/english-studies/2.6",
+     "name": "Songs and Poems"
+    }
+   ]
+  },
+  {
+   "name": "Grammatical Accuracy",
+   "topics": [
+    {
+     "id": "pry_4/english-studies/3.1",
+     "name": "Using past, present and future tenses"
+    },
+    {
+     "id": "pry_4/english-studies/3.2",
+     "name": "Nouns and pronouns"
+    },
+    {
+     "id": "pry_4/english-studies/3.3",
+     "name": "Adjectives and Adverbs"
+    },
+    {
+     "id": "pry_4/english-studies/3.4",
+     "name": "Sense Relations: synonyms antonyms homonyms and hyponyms"
+    },
+    {
+     "id": "pry_4/english-studies/3.5",
+     "name": "Vocabulary associated with various fields or contexts such as family, school,"
+    }
+   ]
+  },
+  {
+   "name": "Reading",
+   "topics": [
+    {
+     "id": "pry_4/english-studies/4.1",
+     "name": "Reading poems, short stories and plays"
+    },
+    {
+     "id": "pry_4/english-studies/4.2",
+     "name": "Comprehension: Reading passages and us ing contextual clues to get meanings of words"
+    },
+    {
+     "id": "pry_4/english-studies/4.3",
+     "name": "Comprehension"
+    },
+    {
+     "id": "pry_4/english-studies/4.4",
+     "name": "Reading to identify main and supporting ideas"
+    }
+   ]
+  },
+  {
+   "name": "Writing",
+   "topics": [
+    {
+     "id": "pry_4/english-studies/5.1",
+     "name": "Narrative and Descriptive Composition"
+    }
+   ]
+  }
+ ]
+}

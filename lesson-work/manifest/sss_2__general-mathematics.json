@@ -1,0 +1,120 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "General Mathematics",
+ "slug": "general-mathematics",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Number and Numeration",
+   "topics": [
+    {
+     "id": "sss_2/general-mathematics/1.1",
+     "name": "Sequence and Series"
+    },
+    {
+     "id": "sss_2/general-mathematics/1.2",
+     "name": "Approximation"
+    },
+    {
+     "id": "sss_2/general-mathematics/1.3",
+     "name": "Surds"
+    },
+    {
+     "id": "sss_2/general-mathematics/1.4",
+     "name": "L ogarithms"
+    }
+   ]
+  },
+  {
+   "name": "Algebraic Processes",
+   "topics": [
+    {
+     "id": "sss_2/general-mathematics/2.1",
+     "name": "Quadratic Equations"
+    },
+    {
+     "id": "sss_2/general-mathematics/2.2",
+     "name": "Algebraic Fractions"
+    },
+    {
+     "id": "sss_2/general-mathematics/2.3",
+     "name": "Simultaneous Linear and Quadratic Equations"
+    },
+    {
+     "id": "sss_2/general-mathematics/2.4",
+     "name": "Linear Inequalities"
+    },
+    {
+     "id": "sss_2/general-mathematics/2.5",
+     "name": "Logic"
+    }
+   ]
+  },
+  {
+   "name": "Trigonometry",
+   "topics": [
+    {
+     "id": "sss_2/general-mathematics/3.1",
+     "name": "Bearings"
+    }
+   ]
+  },
+  {
+   "name": "Geometry",
+   "topics": [
+    {
+     "id": "sss_2/general-mathematics/4.1",
+     "name": "Proof of Some Basic Theorems"
+    },
+    {
+     "id": "sss_2/general-mathematics/4.2",
+     "name": "Gradient of a Curve"
+    },
+    {
+     "id": "sss_2/general-mathematics/4.3",
+     "name": "Construction"
+    }
+   ]
+  },
+  {
+   "name": "Th eme: Geometry",
+   "topics": [
+    {
+     "id": "sss_2/general-mathematics/5.1",
+     "name": "Chord Properties"
+    }
+   ]
+  },
+  {
+   "name": "Probability",
+   "topics": [
+    {
+     "id": "sss_2/general-mathematics/6.1",
+     "name": "Probability"
+    }
+   ]
+  },
+  {
+   "name": "Statistics",
+   "topics": [
+    {
+     "id": "sss_2/general-mathematics/7.1",
+     "name": "Measures of Central Tendency"
+    },
+    {
+     "id": "sss_2/general-mathematics/7.2",
+     "name": "Measures of Dispersion"
+    },
+    {
+     "id": "sss_2/general-mathematics/7.3",
+     "name": "Histogram of Grouped Data"
+    },
+    {
+     "id": "sss_2/general-mathematics/7.4",
+     "name": "Cumulative Frequency Graph (Ogive)"
+    }
+   ]
+  }
+ ]
+}

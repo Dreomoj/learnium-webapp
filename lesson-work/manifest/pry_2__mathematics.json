@@ -1,0 +1,90 @@
+{
+ "cls": "pry_2",
+ "className": "Primary 2",
+ "subject": "Mathematics",
+ "slug": "mathematics",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Number and Numeration",
+   "topics": [
+    {
+     "id": "pry_2/mathematics/1.1",
+     "name": "Whole Numbers"
+    },
+    {
+     "id": "pry_2/mathematics/1.2",
+     "name": "Fractions"
+    }
+   ]
+  },
+  {
+   "name": "Basic Operations",
+   "topics": [
+    {
+     "id": "pry_2/mathematics/2.1",
+     "name": "Addition"
+    },
+    {
+     "id": "pry_2/mathematics/2.2",
+     "name": "Subtraction"
+    },
+    {
+     "id": "pry_2/mathematics/2.3",
+     "name": "Multiplication"
+    }
+   ]
+  },
+  {
+   "name": "Algebraic Processes",
+   "topics": [
+    {
+     "id": "pry_2/mathematics/3.1",
+     "name": "Open Sentences"
+    }
+   ]
+  },
+  {
+   "name": "Mensuration and Geometry",
+   "topics": [
+    {
+     "id": "pry_2/mathematics/4.1",
+     "name": "Money"
+    },
+    {
+     "id": "pry_2/mathematics/4.2",
+     "name": "Length"
+    },
+    {
+     "id": "pry_2/mathematics/4.3",
+     "name": "Time"
+    },
+    {
+     "id": "pry_2/mathematics/4.4",
+     "name": "Weight"
+    },
+    {
+     "id": "pry_2/mathematics/4.5",
+     "name": "Capacity"
+    },
+    {
+     "id": "pry_2/mathematics/4.6",
+     "name": "Area"
+    },
+    {
+     "id": "pry_2/mathematics/4.7",
+     "name": "Two Dimensional shapes"
+    }
+   ]
+  },
+  {
+   "name": "Everyday Statistics",
+   "topics": [
+    {
+     "id": "pry_2/mathematics/5.1",
+     "name": "Data Collection and presentation"
+    }
+   ]
+  }
+ ]
+}

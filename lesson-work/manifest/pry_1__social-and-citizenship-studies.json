@@ -1,0 +1,102 @@
+{
+ "cls": "pry_1",
+ "className": "Primary 1",
+ "subject": "Social and Citizenship Studies",
+ "slug": "social-and-citizenship-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Civic Responsibilities and Social Justice",
+   "topics": [
+    {
+     "id": "pry_1/social-and-citizenship-studies/1.1",
+     "name": "Leadership"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/1.2",
+     "name": "Leadership at home"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/1.3",
+     "name": "Community Mobilisation"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/1.4",
+     "name": "Civic Responsibilities"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/1.5",
+     "name": "National Identity and Symbols"
+    }
+   ]
+  },
+  {
+   "name": "Culture and Identity",
+   "topics": [
+    {
+     "id": "pry_1/social-and-citizenship-studies/2.1",
+     "name": "People, places and objects to respect"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/2.2",
+     "name": "Marriage"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/2.3",
+     "name": "Responsible parenting"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/2.4",
+     "name": "Roles of Members of the Family"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/2.5",
+     "name": "Culture"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/2.6",
+     "name": "Introduction to Nigeria"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/2.7",
+     "name": "Attitude and Values"
+    }
+   ]
+  },
+  {
+   "name": "Life Skills for Social and Healthy Living",
+   "topics": [
+    {
+     "id": "pry_1/social-and-citizenship-studies/3.1",
+     "name": "Finding Help in Danger"
+    }
+   ]
+  },
+  {
+   "name": "Environment and Sustainability",
+   "topics": [
+    {
+     "id": "pry_1/social-and-citizenship-studies/4.1",
+     "name": "Secure Environment"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/4.2",
+     "name": "Climate change and the environment"
+    },
+    {
+     "id": "pry_1/social-and-citizenship-studies/4.3",
+     "name": "Local wildlife and conservation"
+    }
+   ]
+  },
+  {
+   "name": "Digital Economy and Financial Literacy",
+   "topics": [
+    {
+     "id": "pry_1/social-and-citizenship-studies/5.1",
+     "name": "Money"
+    }
+   ]
+  }
+ ]
+}

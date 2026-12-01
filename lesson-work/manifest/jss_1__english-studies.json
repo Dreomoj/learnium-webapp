@@ -1,0 +1,103 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "English Studies",
+ "slug": "english-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "English Studies Listening and Speaking",
+   "topics": [
+    {
+     "id": "jss_1/english-studies/1.1",
+     "name": "Oral Comprehension"
+    }
+   ]
+  },
+  {
+   "name": "Listening and Speaking",
+   "topics": [
+    {
+     "id": "jss_1/english-studies/2.1",
+     "name": "Conversation on Various Issues"
+    },
+    {
+     "id": "jss_1/english-studies/2.2",
+     "name": "Speech Sounds shou (Vowels and Consonants) 1. Identify and classify Engl"
+    },
+    {
+     "id": "jss_1/english-studies/2.3",
+     "name": "2. Produce correct speech sounds"
+    }
+   ]
+  },
+  {
+   "name": "Reading",
+   "topics": [
+    {
+     "id": "jss_1/english-studies/3.1",
+     "name": "Reading Short passages with fluency"
+    },
+    {
+     "id": "jss_1/english-studies/3.2",
+     "name": "Reading passages for meaning"
+    },
+    {
+     "id": "jss_1/english-studies/3.3",
+     "name": "Reading Passages to Answer Literal, Inferential and Critical Questions"
+    },
+    {
+     "id": "jss_1/english-studies/3.4",
+     "name": "Reading for Summary"
+    }
+   ]
+  },
+  {
+   "name": "Grammatical Accuracy",
+   "topics": [
+    {
+     "id": "jss_1/english-studies/4.1",
+     "name": "Parts of speech: Nouns, Verbs and Adjectives"
+    },
+    {
+     "id": "jss_1/english-studies/4.2",
+     "name": "Parts of speech: Adverbs, Conjunctions, Prepositions a nd Interjections"
+    },
+    {
+     "id": "jss_1/english-studies/4.3",
+     "name": "Subject - Verb Agreement"
+    },
+    {
+     "id": "jss_1/english-studies/4.4",
+     "name": "Use of Prefixes, Suffixes and Compounds"
+    }
+   ]
+  },
+  {
+   "name": "Writing",
+   "topics": [
+    {
+     "id": "jss_1/english-studies/5.1",
+     "name": "Introduction to Creative writing"
+    }
+   ]
+  },
+  {
+   "name": "Literature",
+   "topics": [
+    {
+     "id": "jss_1/english-studies/6.1",
+     "name": "Introduction to Literature"
+    },
+    {
+     "id": "jss_1/english-studies/6.2",
+     "name": "Folktales"
+    },
+    {
+     "id": "jss_1/english-studies/6.3",
+     "name": "Myths and Legends"
+    }
+   ]
+  }
+ ]
+}

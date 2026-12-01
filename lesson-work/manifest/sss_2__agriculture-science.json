@@ -1,0 +1,147 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Agriculture Science",
+ "slug": "agriculture-science",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Fundamentals of Agriculture",
+   "topics": [
+    {
+     "id": "sss_2/agriculture-science/1.1",
+     "name": "Soil formation to: and profile description"
+    },
+    {
+     "id": "sss_2/agriculture-science/1.2",
+     "name": "Types, composition and propert ies of soil"
+    },
+    {
+     "id": "sss_2/agriculture-science/1.3",
+     "name": "Rock formation"
+    },
+    {
+     "id": "sss_2/agriculture-science/1.4",
+     "name": "Fertilizer technology"
+    },
+    {
+     "id": "sss_2/agriculture-science/1.5",
+     "name": "Farm survey and planning"
+    }
+   ]
+  },
+  {
+   "name": "Agricultural management",
+   "topics": [
+    {
+     "id": "sss_2/agriculture-science/2.1",
+     "name": "Nursery establishme nt"
+    },
+    {
+     "id": "sss_2/agriculture-science/2.2",
+     "name": "Weed management"
+    },
+    {
+     "id": "sss_2/agriculture-science/2.3",
+     "name": "Agricultur al pollution"
+    },
+    {
+     "id": "sss_2/agriculture-science/2.4",
+     "name": "Plant nutrients to: and nutrient cycling"
+    },
+    {
+     "id": "sss_2/agriculture-science/2.5",
+     "name": "Classification of selected crops"
+    },
+    {
+     "id": "sss_2/agriculture-science/2.6",
+     "name": "Cultivation of selected crops"
+    },
+    {
+     "id": "sss_2/agriculture-science/2.7",
+     "name": "Factors Affecting Crop Production"
+    },
+    {
+     "id": "sss_2/agriculture-science/2.8",
+     "name": "Pasture and forage crops"
+    },
+    {
+     "id": "sss_2/agriculture-science/2.9",
+     "name": "Crop diseases"
+    },
+    {
+     "id": "sss_2/agriculture-science/2.10",
+     "name": "Crop pests"
+    }
+   ]
+  },
+  {
+   "name": "Simple tools and farm machinery",
+   "topics": [
+    {
+     "id": "sss_2/agriculture-science/3.1",
+     "name": "Irrigation system"
+    },
+    {
+     "id": "sss_2/agriculture-science/3.2",
+     "name": "Drainage system"
+    },
+    {
+     "id": "sss_2/agriculture-science/3.3",
+     "name": "Farm machinery and implements"
+    },
+    {
+     "id": "sss_2/agriculture-science/3.4",
+     "name": "Maintenanc e practice and measures"
+    },
+    {
+     "id": "sss_2/agriculture-science/3.5",
+     "name": "Problems of agricultural mechanization"
+    },
+    {
+     "id": "sss_2/agriculture-science/3.6",
+     "name": "Sources of farm power"
+    }
+   ]
+  },
+  {
+   "name": "Agricultural value chain",
+   "topics": [
+    {
+     "id": "sss_2/agriculture-science/4.1",
+     "name": "Cla ssificatio n of Farm Animals"
+    }
+   ]
+  },
+  {
+   "name": "Agricultural value chain S S",
+   "topics": [
+    {
+     "id": "sss_2/agriculture-science/5.1",
+     "name": "Anatomy and physiology of farm animals"
+    },
+    {
+     "id": "sss_2/agriculture-science/5.2",
+     "name": "Animal Stud reproduction"
+    },
+    {
+     "id": "sss_2/agriculture-science/5.3",
+     "name": "Livestock management"
+    },
+    {
+     "id": "sss_2/agriculture-science/5.4",
+     "name": "Animal nutrition"
+    }
+   ]
+  },
+  {
+   "name": "Agricultural entrepreneurship S S 2",
+   "topics": [
+    {
+     "id": "sss_2/agriculture-science/6.1",
+     "name": "Entrepre neu rship in agriculture"
+    }
+   ]
+  }
+ ]
+}

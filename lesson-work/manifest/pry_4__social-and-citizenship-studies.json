@@ -1,0 +1,165 @@
+{
+ "cls": "pry_4",
+ "className": "Primary 4",
+ "subject": "Social and Citizenship Studies",
+ "slug": "social-and-citizenship-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Topics",
+   "topics": [
+    {
+     "id": "pry_4/social-and-citizenship-studies/1.1",
+     "name": "Leadership"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/1.2",
+     "name": "Followership"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/1.3",
+     "name": "National Values"
+    }
+   ]
+  },
+  {
+   "name": "Civic Responsibilities and Social Justice",
+   "topics": [
+    {
+     "id": "pry_4/social-and-citizenship-studies/2.1",
+     "name": "Civic Activities"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/2.2",
+     "name": "Civic Activity (Volunteerism)"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/2.3",
+     "name": "Community Mobilization"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/2.4",
+     "name": "Nation"
+    }
+   ]
+  },
+  {
+   "name": "Culture and Identity",
+   "topics": [
+    {
+     "id": "pry_4/social-and-citizenship-studies/3.1",
+     "name": "Healthy Family Relationships"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/3.2",
+     "name": "Effects of Family/ personal values and norms on relationships"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/3.3",
+     "name": "People's Beliefs and Traditions"
+    }
+   ]
+  },
+  {
+   "name": "Governance",
+   "topics": [
+    {
+     "id": "pry_4/social-and-citizenship-studies/4.1",
+     "name": "Meaning and importance of Good Governance"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/4.2",
+     "name": "Types of Government"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/4.3",
+     "name": "Electoral Process"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/4.4",
+     "name": "Components of the Electoral Process"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/4.5",
+     "name": "Party System"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/4.6",
+     "name": "Political Parties and Pressure Groups"
+    }
+   ]
+  },
+  {
+   "name": "Life Skill for Social and Healthy Living",
+   "topics": [
+    {
+     "id": "pry_4/social-and-citizenship-studies/5.1",
+     "name": "Peer behaviours that influence decision Making"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/5.2",
+     "name": "Responding to Different Forms of Accident"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/5.3",
+     "name": "Finding Help: Protection and Right to Protection"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/5.4",
+     "name": "Important Phone Numbers and Their Uses"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/5.5",
+     "name": "Characteristics of Drug Abusers, their Treatment and Rehabilitation"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/5.6",
+     "name": "Prevention of Drug Abuse - Life Coping Skills"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/5.7",
+     "name": "Neighborhood security"
+    }
+   ]
+  },
+  {
+   "name": "Digital Economy and Financial Literacy",
+   "topics": [
+    {
+     "id": "pry_4/social-and-citizenship-studies/6.1",
+     "name": "The Value of Denominations of Money"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/6.2",
+     "name": "Introduction to Financial System"
+    }
+   ]
+  },
+  {
+   "name": "Globalization and International Relations",
+   "topics": [
+    {
+     "id": "pry_4/social-and-citizenship-studies/7.1",
+     "name": "Historical Background of Trafficking in Persons"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/7.2",
+     "name": "Causes and Purpose of Trafficking in Person s"
+    },
+    {
+     "id": "pry_4/social-and-citizenship-studies/7.3",
+     "name": "Elements of Trafficking in Persons"
+    }
+   ]
+  },
+  {
+   "name": "Globalization and International Relations Primar y 4",
+   "topics": [
+    {
+     "id": "pry_4/social-and-citizenship-studies/8.1",
+     "name": "Consequences of Trafficking in Persons"
+    }
+   ]
+  }
+ ]
+}

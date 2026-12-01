@@ -1,0 +1,96 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Economics",
+ "slug": "economics",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Basic Principles of Economics",
+   "topics": [
+    {
+     "id": "sss_1/economics/1.1",
+     "name": "Concepts of Economics"
+    },
+    {
+     "id": "sss_1/economics/1.2",
+     "name": "Basic Economic Problems"
+    },
+    {
+     "id": "sss_1/economics/1.3",
+     "name": "Economic systems"
+    },
+    {
+     "id": "sss_1/economics/1.4",
+     "name": "Basic Economic Tools"
+    }
+   ]
+  },
+  {
+   "name": "Business Organization",
+   "topics": [
+    {
+     "id": "sss_1/economics/2.1",
+     "name": "Money"
+    },
+    {
+     "id": "sss_1/economics/2.2",
+     "name": "Savings"
+    },
+    {
+     "id": "sss_1/economics/2.3",
+     "name": "Business Organization"
+    },
+    {
+     "id": "sss_1/economics/2.4",
+     "name": "Population I"
+    },
+    {
+     "id": "sss_1/economics/2.5",
+     "name": "2. explain the"
+    },
+    {
+     "id": "sss_1/economics/2.6",
+     "name": "3. state the merits and"
+    },
+    {
+     "id": "sss_1/economics/2.7",
+     "name": "4. identify the factors"
+    },
+    {
+     "id": "sss_1/economics/2.8",
+     "name": "Population II"
+    },
+    {
+     "id": "sss_1/economics/2.9",
+     "name": "Structure of Nigerian Economy"
+    },
+    {
+     "id": "sss_1/economics/2.10",
+     "name": "Agriculture"
+    },
+    {
+     "id": "sss_1/economics/2.11",
+     "name": "Theory of Production"
+    },
+    {
+     "id": "sss_1/economics/2.12",
+     "name": "Theory of demand and Supply"
+    },
+    {
+     "id": "sss_1/economics/2.13",
+     "name": "Distributive trade"
+    }
+   ]
+  },
+  {
+   "name": "Introduction to the use of ICT",
+   "topics": [
+    {
+     "id": "sss_1/economics/3.1",
+     "name": "Introduction to the use of Information and communication Technology (ICT)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "Islamic Studies",
+ "slug": "islamic-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Hadith JSS One",
+   "topics": [
+    {
+     "id": "jss_1/islamic-studies/1.1",
+     "name": "Hadith Studies: Hadith NO 11,12, 13, 14 and 15 of Annawawi"
+    }
+   ]
+  }
+ ]
+}

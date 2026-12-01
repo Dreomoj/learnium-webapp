@@ -1,0 +1,66 @@
+{
+ "cls": "jss_2",
+ "className": "JSS 2",
+ "subject": "Islamic Studies",
+ "slug": "islamic-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Topics",
+   "topics": [
+    {
+     "id": "jss_2/islamic-studies/1.1",
+     "name": "Qur ' an: Recitation and Memorisation of suwar al - Tatfif to Abasa"
+    }
+   ]
+  },
+  {
+   "name": "Hadith",
+   "topics": [
+    {
+     "id": "jss_2/islamic-studies/2.1",
+     "name": "Hadith Studies: Hadith NO 16, 17 18 19 and 20 of Annawawi"
+    }
+   ]
+  },
+  {
+   "name": "Fiqh",
+   "topics": [
+    {
+     "id": "jss_2/islamic-studies/3.1",
+     "name": "Supererogat ory Prayers (Nawafil)"
+    }
+   ]
+  },
+  {
+   "name": "Tauhid",
+   "topics": [
+    {
+     "id": "jss_2/islamic-studies/4.1",
+     "name": "Pillars of Islam"
+    },
+    {
+     "id": "jss_2/islamic-studies/4.2",
+     "name": "Articles of faith (Iman)"
+    }
+   ]
+  },
+  {
+   "name": "Tah dhib",
+   "topics": [
+    {
+     "id": "jss_2/islamic-studies/5.1",
+     "name": "Healthy Social Relationships in Islam"
+    },
+    {
+     "id": "jss_2/islamic-studies/5.2",
+     "name": "Virtuous Conduct: Justice, Equality, and Compassion"
+    },
+    {
+     "id": "jss_2/islamic-studies/5.3",
+     "name": "Is lam and Ideal Culture"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Digital Technologies",
+ "slug": "digital-technologies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Web Development and Management",
+   "topics": [
+    {
+     "id": "sss_1/digital-technologies/1.1",
+     "name": "Web Development"
+    },
+    {
+     "id": "sss_1/digital-technologies/1.2",
+     "name": "Website Design"
+    },
+    {
+     "id": "sss_1/digital-technologies/1.3",
+     "name": "Website Development technologies I (Cascading Style Sheet)"
+    }
+   ]
+  },
+  {
+   "name": "Digital Entrepreneurship",
+   "topics": [
+    {
+     "id": "sss_1/digital-technologies/2.1",
+     "name": "Introduction to Digital Marketing and Branding"
+    },
+    {
+     "id": "sss_1/digital-technologies/2.2",
+     "name": "Digital Storytelling & Presentation"
+    }
+   ]
+  },
+  {
+   "name": "Emerging Technologies",
+   "topics": [
+    {
+     "id": "sss_1/digital-technologies/3.1",
+     "name": "Computational Thinking (CT) for Automation"
+    },
+    {
+     "id": "sss_1/digital-technologies/3.2",
+     "name": "Robot Design I ( Obstacle - Avoidance Robot)"
+    },
+    {
+     "id": "sss_1/digital-technologies/3.3",
+     "name": "Artificial Intelligence (AI) and Image Recognition"
+    },
+    {
+     "id": "sss_1/digital-technologies/3.4",
+     "name": "Types of Data"
+    }
+   ]
+  },
+  {
+   "name": "Data Science",
+   "topics": [
+    {
+     "id": "sss_1/digital-technologies/4.1",
+     "name": "Basic Statistical Measures and their Graphical Representati ons"
+    },
+    {
+     "id": "sss_1/digital-technologies/4.2",
+     "name": "Introduction to Database Management System (I)"
+    }
+   ]
+  },
+  {
+   "name": "T heme: Data Science",
+   "topics": [
+    {
+     "id": "sss_1/digital-technologies/5.1",
+     "name": "Basics of Python Programming (I)"
+    }
+   ]
+  },
+  {
+   "name": "Communication Systems",
+   "topics": [
+    {
+     "id": "sss_1/digital-technologies/6.1",
+     "name": "Computer Networks I"
+    }
+   ]
+  },
+  {
+   "name": "Online Safety",
+   "topics": [
+    {
+     "id": "sss_1/digital-technologies/7.1",
+     "name": "Cyber Threat, Safety and Security Measures"
+    },
+    {
+     "id": "sss_1/digital-technologies/7.2",
+     "name": "Digital Citizenship"
+    },
+    {
+     "id": "sss_1/digital-technologies/7.3",
+     "name": "Social Media Networking"
+    },
+    {
+     "id": "sss_1/digital-technologies/7.4",
+     "name": "Cyberspace Relationship and Communication"
+    }
+   ]
+  }
+ ]
+}

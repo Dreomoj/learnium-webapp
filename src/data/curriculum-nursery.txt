@@ -1,0 +1,24 @@
+D|nur_1|English Skill|0|Listening and Speaking::Greetings and polite words;Naming familiar objects;Following simple instructions;Songs and action rhymes ## Letter Recognition::Letters A to M, sounds and shapes;Letters N to Z, sounds and shapes;Matching letters
+D|nur_1|Writing Skill|0|Pre-Writing::Holding a pencil;Lines and curves;Patterns ## Letters::Tracing letters;Writing my first name
+D|nur_1|Mathematics Skill|0|Number Work::Counting 1 to 10;Recognising numbers 1 to 10;Matching numbers to objects ## Shapes and Size::Circle, square, triangle;Big and small;Long and short
+D|nur_1|Science|0|Living Things::My five senses;Parts of the body;Common animals;Common plants ## Our World::Day and night;Water around us
+D|nur_1|Social Habits|0|Myself and Others::My name and my family;Good manners: please, thank you, sorry;Sharing and taking turns
+D|nur_1|Health Habits|0|Personal Hygiene::Washing hands;Brushing teeth;Bathing and clean clothes
+D|nur_1|Cultural and Creative Arts|0|Art and Craft::Colours;Finger painting;Clay and playdough ## Music and Movement::Clapping and rhythm;Action songs
+D|nur_1|Rhymes and Poems|0|Rhymes::Nursery rhymes with actions;Counting rhymes;Animal rhymes
+D|nur_2|English Skill|0|Listening and Speaking::Describing pictures;Telling a short story;Asking and answering questions ## Phonics and Reading::Letter sounds a to z;Three-letter words;Blending sounds;Simple sight words
+D|nur_2|Writing Skill|0|Letters::Writing capital letters;Writing small letters;Writing three-letter words ## Numbers::Writing numbers 1 to 10
+D|nur_2|Mathematics Skill|0|Number Work::Counting 1 to 20;Writing numbers 1 to 20;More and less;Ordinal numbers (1st to 5th) ## Shapes and Measures::Rectangle and oval;Heavy and light;Simple patterns
+D|nur_2|Science|0|Living Things::Pets and farm animals;Parts of a plant;Fruits and vegetables ## Our World::Weather: sunny, rainy, windy;Things that float and sink
+D|nur_2|Social Habits|0|Myself and Others::Members of my family;My school and my teacher;Obeying rules ## My Community::People who help us
+D|nur_2|Health Habits|0|Personal Hygiene::Handwashing steps;Using the toilet properly;Clean food and clean water ## Safety::Road safety basics;Safe and unsafe things
+D|nur_2|Cultural and Creative Arts|0|Art and Craft::Drawing with crayons;Paper tearing and pasting;Printing with leaves ## Music and Movement::Simple Nigerian songs;Free dance
+D|nur_2|Rhymes and Poems|0|Rhymes::Rhymes about my body;Rhymes about colours;Short poems
+D|nur_3|English Skill|0|Phonics and Reading::Consonant blends;Two-syllable words;Reading short sentences;Simple picture stories ## Speaking::Retelling a story;Talking about my family and school
+D|nur_3|Writing Skill|0|Writing::Letters on lines;Writing words from dictation;Copying a short sentence;Writing numbers 1 to 20
+D|nur_3|Mathematics Skill|0|Number Work::Counting 1 to 50;Number before and after;Simple addition with objects;Simple subtraction with objects ## Shapes and Measures::Sorting by colour, shape and size;Days of the week;Money: naira coins and notes
+D|nur_3|Science|0|Living Things::Animal homes and food;How plants grow;Healthy foods ## Our World::Seasons in Nigeria;Soil, water and air;Sources of light
+D|nur_3|Social Habits|0|My Community::My home and neighbourhood;Community helpers and their work;Nigerian flag and national symbols ## Values::Honesty;Respect for elders;Caring for others
+D|nur_3|Health Habits|0|Health::Balanced meals;Healthy sleep and exercise;Illness and when to tell an adult ## Safety::Road and traffic signs;Stranger awareness and body safety;Fire and electricity safety
+D|nur_3|Cultural and Creative Arts|0|Art and Craft::Drawing people and animals;Collage;Modelling with clay ## Culture::Traditional dress and food;Nigerian folk dances;Role play and drama
+D|nur_3|Rhymes and Poems|0|Poems::Reciting short poems;Rhymes about our country;Memorising a poem

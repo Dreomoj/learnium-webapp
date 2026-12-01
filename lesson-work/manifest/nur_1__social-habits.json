@@ -1,0 +1,26 @@
+{
+ "cls": "nur_1",
+ "className": "Nursery 1",
+ "subject": "Social Habits",
+ "slug": "social-habits",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Myself and Others",
+   "topics": [
+    {
+     "id": "nur_1/social-habits/1.1",
+     "name": "My name and my family"
+    },
+    {
+     "id": "nur_1/social-habits/1.2",
+     "name": "Good manners: please, thank you, sorry"
+    },
+    {
+     "id": "nur_1/social-habits/1.3",
+     "name": "Sharing and taking turns"
+    }
+   ]
+  }
+ ]
+}

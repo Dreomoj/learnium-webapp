@@ -146,9 +146,11 @@ const _plans = [
   { id: 'custom', name: 'Custom', price: 'Talk to us', per: '', note: 'Networks and funders', features: ['SSO', 'Custom domain', 'Funder reporting', 'Priority support'], tenants: 3 },
 ];
 const _invoices = [
-  { id: 'INV-0412', date: '1 Nov 2026', amount: '₦220,800', status: 'Paid', method: 'Bank transfer' },
-  { id: 'INV-0377', date: '1 Oct 2026', amount: '₦214,800', status: 'Paid', method: 'Card' },
-  { id: 'INV-0341', date: '1 Sep 2026', amount: '₦198,000', status: 'Paid', method: 'Bank transfer' },
+  { id: 'INV-0412', tenant: 'Greenfield Academy', date: '1 Nov 2026', due: '8 Nov 2026', amount: '₦220,800', status: 'Paid', method: 'Bank transfer', lines: '184 learners × ₦1,200' },
+  { id: 'INV-0377', tenant: 'Greenfield Academy', date: '1 Oct 2026', due: '8 Oct 2026', amount: '₦214,800', status: 'Paid', method: 'Card', lines: '179 learners × ₦1,200' },
+  { id: 'INV-0341', tenant: 'Greenfield Academy', date: '1 Sep 2026', due: '8 Sep 2026', amount: '₦198,000', status: 'Paid', method: 'Bank transfer', lines: '165 learners × ₦1,200' },
+  { id: 'INV-0431', tenant: 'Bright Futures Centre', date: '1 Nov 2026', due: '8 Nov 2026', amount: '₦69,600', status: 'Unpaid', method: 'Card', lines: '58 learners × ₦1,200' },
+  { id: 'INV-0432', tenant: 'Hope Special School', date: '1 Nov 2026', due: '8 Nov 2026', amount: '₦115,200', status: 'Paid', method: 'Bank transfer', lines: '96 learners × ₦1,200' },
 ];
 
 const _audit = [
@@ -169,15 +171,15 @@ const _tenants = [
   { id: 'tn6', name: 'Kings College Annex', slug: 'kings', city: 'Enugu', plan: 'School', status: 'Suspended', learners: 40, seats: 60, active: 0, last: '3 weeks ago', mrr: '₦0', tone: 'blue' },
 ];
 const _waitlist = [
-  { id: 'w1', name: 'Mrs. Aisha Garba', email: 'aisha@sunrise.edu.ng', who: 'School', country: 'Nigeria', lang: 'Hausa', src: 'Website modal', when: 'Today' },
+  { id: 'w1', name: 'Mrs. Aisha Garba', email: 'aisha@sunrise.edu.ng', who: 'School', country: 'Nigeria', lang: 'Hausa', src: 'Website modal', when: 'Today', size: '420 learners', status: 'New', note: '' },
   { id: 'w2', name: 'Emeka Okeke', email: 'emeka.okeke@gmail.com', who: 'Family', country: 'Nigeria', lang: 'Igbo', src: 'Website modal', when: 'Today' },
   { id: 'w3', name: 'Kofi Mensah', email: 'kofi@deafcentre.gh', who: 'School', country: 'Ghana', lang: 'English', src: 'Demo call', when: 'Yesterday' },
   { id: 'w4', name: 'Folake Ajayi', email: 'folake.ajayi@gmail.com', who: 'Family', country: 'Nigeria', lang: 'Yoruba', src: 'Website modal', when: 'Yesterday' },
   { id: 'w5', name: 'Grace Eze', email: 'grace@hopeacademy.ng', who: 'School', country: 'Nigeria', lang: 'English', src: 'LinkedIn', when: 'Mon' },
 ];
 const _reviewQueue = [
-  { id: 'r1', sign: 'Thank you', lesson: 'Greetings', signer: 'Chinedu A. (deaf signer)', flags: 4, status: 'Flagged', note: 'Hand shape unclear at the end.', tone: 'peach' },
-  { id: 'r2', sign: 'Sister', lesson: 'Family', signer: 'Chinedu A. (deaf signer)', flags: 0, status: 'In review', note: 'New recording, v2.', tone: 'violet' },
+  { id: 'r1', sign: 'Thank you', lesson: 'Greetings', contentId: 'lb1', signer: 'Chinedu A. (deaf signer)', flags: 4, status: 'Flagged', note: 'Hand shape unclear at the end.', tone: 'peach' },
+  { id: 'r2', sign: 'Sister', lesson: 'Family', contentId: 'lb2', signer: 'Chinedu A. (deaf signer)', flags: 0, status: 'In review', note: 'New recording, v2.', tone: 'violet' },
   { id: 'r3', sign: 'Hospital', lesson: 'Places', signer: 'Amina S. (deaf signer)', flags: 0, status: 'In review', note: 'Proposed by Hope Special School.', tone: 'pink' },
   { id: 'r4', sign: 'Water', lesson: 'Food and drink', signer: 'Amina S. (deaf signer)', flags: 2, status: 'Flagged', note: 'Regional variant, check with reviewers.', tone: 'sky' },
 ];
@@ -200,9 +202,11 @@ export const systemStatus = [
   { name: 'Payments', state: 'Operational', ms: '99.9%' },
 ];
 const _supportTickets = [
-  { id: 'tk1', tenant: 'Bright Futures Centre', subject: 'Payment failed twice', role: 'School admin', when: '1 h ago', state: 'Open' },
-  { id: 'tk2', tenant: 'Hope Special School', subject: 'Learners cannot join live class', role: 'Teacher', when: '3 h ago', state: 'Open' },
-  { id: 'tk3', tenant: 'Unity Primary', subject: 'How do I import learners?', role: 'School admin', when: 'Yesterday', state: 'Waiting' },
+  { id: 'tk1', tenant: 'Bright Futures Centre', subject: 'Payment failed twice', role: 'School admin', from: 'Mrs. Bola Ade', email: 'bola@brightfutures.ng', when: '1 h ago', state: 'Open', priority: 'High', category: 'Billing', assignee: 'Ola Martins', page: '/school/billing', device: 'Chrome 130 on Windows', messages: [{ me: false, who: 'Mrs. Bola Ade', t: 'Our card was declined twice this week but the bank says nothing is wrong. Learners are being locked out of live classes.', when: '1 h ago' }], notes: [], activity: [{ who: 'System', text: 'Ticket created from the billing page', when: '1 h ago' }], fixes: [] },
+  { id: 'tk2', tenant: 'Hope Special School', subject: 'Learners cannot join live class', role: 'Teacher', from: 'Mr. Segun Ola', email: 'segun@hope.edu.ng', when: '3 h ago', state: 'Open', priority: 'Urgent', category: 'Live class', assignee: 'Dami Jones', page: '/live/s2', device: 'Safari on iPad, 3G network', messages: [{ me: false, who: 'Mr. Segun Ola', t: 'Half my class sees a spinning wheel when they press Join. It worked last week.', when: '3 h ago' }, { me: true, who: 'Ola Martins', t: 'Thanks Segun, looking into it now. Are they on school wifi or mobile data?', when: '2 h ago' }], notes: [{ who: 'Ola Martins', text: 'Translation service is degraded, may be related.', when: '2 h ago' }], activity: [{ who: 'System', text: 'Ticket created from the live room', when: '3 h ago' }, { who: 'Ola Martins', text: 'Replied to the school', when: '2 h ago' }], fixes: [] },
+  { id: 'tk3', tenant: 'Unity Primary', subject: 'How do I import learners?', role: 'School admin', from: 'Mrs. Ify Obi', email: 'ify@unity.edu.ng', when: 'Yesterday', state: 'Waiting', priority: 'Low', category: 'Import', assignee: 'Ola Martins', page: '/school/people', device: 'Chrome 129 on Android', messages: [{ me: false, who: 'Mrs. Ify Obi', t: 'We have 30 learners on paper. Is there a template?', when: 'Yesterday' }, { me: true, who: 'Ola Martins', t: 'Yes. Open People, choose Import CSV, then Get template. Send it back when you are done and I will check it.', when: 'Yesterday' }], notes: [], activity: [{ who: 'System', text: 'Ticket created from People', when: 'Yesterday' }, { who: 'Ola Martins', text: 'Replied to the school', when: 'Yesterday' }], fixes: [] },
+  { id: 'tk4', tenant: 'Kings College Annex', subject: 'Teacher locked out after 5 attempts', role: 'Teacher', from: 'Mr. Chuka Eze', email: 'chuka@kings.edu.ng', when: '2 days ago', state: 'Open', priority: 'Medium', category: 'Account', assignee: 'Unassigned', page: '/login', device: 'Firefox on Windows', messages: [{ me: false, who: 'Mr. Chuka Eze', t: 'I forgot my password and now my account is locked. I have a class at 9.', when: '2 days ago' }], notes: [], activity: [{ who: 'System', text: 'Ticket created from the sign-in page', when: '2 days ago' }], fixes: [] },
+  { id: 'tk5', tenant: 'Greenfield Academy', subject: 'Guardian cannot see her child\'s progress', role: 'Guardian', from: 'Ngozi Okafor', email: 'ngozi.okafor@gmail.com', when: 'Last week', state: 'Resolved', priority: 'Medium', category: 'Account', assignee: 'Ola Martins', page: '/app/family', device: 'Safari on iPhone', messages: [{ me: false, who: 'Ngozi Okafor', t: 'Only one of my children shows up.', when: 'Last week' }, { me: true, who: 'Ola Martins', t: 'Linked Chidi to your account. Please refresh and check.', when: 'Last week' }], notes: [], activity: [{ who: 'Ola Martins', text: 'Resolved: linked second child', when: 'Last week' }], fixes: ['Linked guardian to second learner'], resolution: 'Linked the second child to the guardian account.' },
 ];
 const _users = [
   { id: 'x1', name: 'Funke Bello', email: 'head@greenfield.learniumai.com', tenants: 'Greenfield Academy', role: 'School admin', last: 'Today', status: 'Active' },
@@ -237,6 +241,7 @@ export const announcements = reactive(_announcements);
 export const library = reactive(_library);
 export const plans = reactive(_plans);
 export const invoices = reactive(_invoices);
+_audit.forEach((x) => { x.tenant ||= 'Greenfield Academy'; });
 export const audit = reactive(_audit);
 export const tenants = reactive(_tenants);
 export const waitlist = reactive(_waitlist);
@@ -246,3 +251,67 @@ export const supportTickets = reactive(_supportTickets);
 export const users = reactive(_users);
 export const children = reactive(_children);
 export const lessons = reactive(_lessons);
+
+// ---- Content library workflow (shared by Content, ContentDetail and Review) ----
+// status: Draft -> In review -> Published, or Changes requested / Archived
+const mkSigns = (words, ok = 'Approved') => words.map((w, i) => ({ id: 's' + i + w, word: w, clip: ok !== 'Pending', signer: ['Chinedu A.', 'Amina S.'][i % 2], ok }));
+const ago = (n) => (n === 0 ? 'Today' : n === 1 ? 'Yesterday' : `${n} days ago`);
+const _content = [
+  { id: 'lb1', title: 'Greetings', level: 'Basic', category: 'Everyday', description: 'Hello, goodbye and polite words for daily use.', status: 'Published', tone: 'peach', v: 3, owner: 'Chinedu A.', updated: ago(9), nslReviewed: true, signs: mkSigns(['Hello', 'Goodbye', 'Please', 'Thank you', 'Sorry', 'Welcome', 'Good morning', 'Good night']), comments: [], history: [{ v: 3, by: 'Chinedu A.', when: ago(9), action: 'Published', note: 'Re-recorded Thank you' }, { v: 2, by: 'Amina S.', when: ago(30), action: 'Published', note: 'Added Welcome' }, { v: 1, by: 'Chinedu A.', when: ago(70), action: 'Published', note: 'First version' }] },
+  { id: 'lb2', title: 'Family', level: 'Basic', category: 'People', description: 'Words for close family members.', status: 'Published', tone: 'violet', v: 3, owner: 'Amina S.', updated: ago(14), nslReviewed: true, signs: mkSigns(['Mother', 'Father', 'Sister', 'Brother', 'Baby', 'Grandmother', 'Grandfather', 'Aunt', 'Uncle', 'Cousin']), comments: [], history: [{ v: 3, by: 'Amina S.', when: ago(14), action: 'Published', note: 'New recording for Sister' }, { v: 2, by: 'Chinedu A.', when: ago(40), action: 'Published', note: 'Added extended family' }, { v: 1, by: 'Amina S.', when: ago(80), action: 'Published', note: 'First version' }] },
+  { id: 'lb3', title: 'Numbers 1 to 10', level: 'Basic', category: 'Numbers', description: 'Counting from one to ten.', status: 'Published', tone: 'sky', v: 3, owner: 'Chinedu A.', updated: ago(21), nslReviewed: true, signs: mkSigns(['One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten']), comments: [], history: [{ v: 3, by: 'Chinedu A.', when: ago(21), action: 'Published', note: 'Clearer framing' }, { v: 1, by: 'Chinedu A.', when: ago(90), action: 'Published', note: 'First version' }] },
+  { id: 'lb6', title: 'Questions', level: 'Intermediate', category: 'Conversation', description: 'Asking who, what, where, when and why.', status: 'Published', tone: 'violet', v: 3, owner: 'Amina S.', updated: ago(18), nslReviewed: true, signs: mkSigns(['Who', 'What', 'Where', 'When', 'Why', 'How', 'Which', 'How many', 'How much', 'Can you', 'Do you', 'Is it']), comments: [], history: [{ v: 3, by: 'Amina S.', when: ago(18), action: 'Published', note: 'Fixed facial grammar on Why' }, { v: 1, by: 'Amina S.', when: ago(75), action: 'Published', note: 'First version' }] },
+  { id: 'l4', title: 'Numbers 11 to 20', level: 'Basic', category: 'Numbers', description: 'Counting from eleven to twenty.', status: 'In review', tone: 'sky', v: 1, owner: 'Chinedu A.', updated: ago(1), nslReviewed: false, signs: mkSigns(['Eleven', 'Twelve', 'Thirteen', 'Fourteen', 'Fifteen', 'Sixteen', 'Seventeen', 'Eighteen']), comments: [], history: [{ v: 1, by: 'Chinedu A.', when: ago(1), action: 'Submitted for review', note: 'Ready for NSL review' }] },
+  { id: 'l5', title: 'Food and drink', level: 'Basic', category: 'Everyday', description: 'Common foods and drinks.', status: 'Changes requested', tone: 'peach', v: 1, owner: 'Amina S.', updated: ago(2), nslReviewed: false, signs: [...mkSigns(['Water', 'Rice', 'Bread']), { id: 'sHungry', word: 'Hungry', clip: true, signer: 'Amina S.', ok: 'Flagged' }, { id: 'sTea', word: 'Tea', clip: false, signer: '', ok: 'Pending' }], comments: [{ id: 'cm1', by: 'Dami J.', when: ago(2), text: 'Hungry has a regional variant. Please re-record with the standard NSL sign and add Tea.' }], history: [{ v: 1, by: 'Dami J.', when: ago(2), action: 'Changes requested', note: 'Re-record Hungry, add Tea' }, { v: 1, by: 'Amina S.', when: ago(4), action: 'Submitted for review', note: '' }] },
+  { id: 'l6', title: 'School', level: 'Basic', category: 'Places', description: 'Words used in school.', status: 'Draft', tone: 'blue', v: 1, owner: 'Chinedu A.', updated: ago(3), nslReviewed: false, signs: [...mkSigns(['Teacher', 'Book']), ...mkSigns(['Class', 'Learn'], 'Pending')], comments: [], history: [{ v: 1, by: 'Chinedu A.', when: ago(3), action: 'Created', note: 'Draft started' }] },
+  { id: 'lb7', title: 'Feelings', level: 'Intermediate', category: 'Conversation', description: 'Describing how you feel.', status: 'Draft', tone: 'pink', v: 1, owner: 'Amina S.', updated: ago(6), nslReviewed: false, signs: mkSigns(['Happy', 'Sad', 'Tired', 'Angry'], 'Pending'), comments: [], history: [{ v: 1, by: 'Amina S.', when: ago(6), action: 'Created', note: 'Draft started' }] },
+  { id: 'lb8', title: 'Old greetings (2024)', level: 'Basic', category: 'Everyday', description: 'Replaced by Greetings.', status: 'Archived', tone: 'peach', v: 2, owner: 'Chinedu A.', updated: ago(120), nslReviewed: true, signs: mkSigns(['Hello', 'Goodbye']), comments: [], history: [{ v: 2, by: 'Dami J.', when: ago(120), action: 'Archived', note: 'Replaced by Greetings v1' }] },
+];
+export const contentItems = reactive(_content);
+export const contentCategories = ['Everyday', 'People', 'Numbers', 'Places', 'Conversation', 'Stories'];
+
+// ---- Platform directory: classes, teachers and learners for tenants other than Greenfield ----
+const _extraClasses = [
+  { id: 'xk1', tid: 'tn2', name: 'Hope Blue', level: 'Basic', teacher: 'Segun Ola', learners: 32, progress: 81, active: 30, term: 'Term 1', tone: 'blue' },
+  { id: 'xk2', tid: 'tn2', name: 'Hope Gold', level: 'Basic', teacher: 'Kemi Adisa', learners: 34, progress: 74, active: 31, term: 'Term 1', tone: 'peach' },
+  { id: 'xk3', tid: 'tn2', name: 'Hope Signing Club', level: 'Intermediate', teacher: 'Segun Ola', learners: 30, progress: 88, active: 29, term: 'Term 1', tone: 'violet' },
+  { id: 'xk4', tid: 'tn3', name: 'Primary 3 A', level: 'Basic', teacher: 'Ify Obi', learners: 12, progress: 44, active: 7, term: 'Term 1', tone: 'pink' },
+  { id: 'xk5', tid: 'tn3', name: 'Primary 4 B', level: 'Basic', teacher: 'Daniel Eke', learners: 10, progress: 52, active: 8, term: 'Term 1', tone: 'sky' },
+  { id: 'xk6', tid: 'tn4', name: 'Year 7', level: 'Basic', teacher: 'Tayo Ajayi', learners: 30, progress: 31, active: 10, term: 'Term 1', tone: 'pink' },
+  { id: 'xk7', tid: 'tn4', name: 'Year 8', level: 'Basic', teacher: 'Nkechi Obi', learners: 28, progress: 42, active: 11, term: 'Term 1', tone: 'blue' },
+  { id: 'xk8', tid: 'tn5', name: 'Beginners 1', level: 'Basic', teacher: 'Amina Yusuf', learners: 50, progress: 79, active: 41, term: 'Term 1', tone: 'sky' },
+  { id: 'xk9', tid: 'tn5', name: 'Beginners 2', level: 'Basic', teacher: 'Amina Yusuf', learners: 45, progress: 83, active: 40, term: 'Term 1', tone: 'peach' },
+  { id: 'xk10', tid: 'tn5', name: 'Advanced', level: 'Expert', teacher: 'Joy Okoro', learners: 45, progress: 90, active: 44, term: 'Term 1', tone: 'violet' },
+  { id: 'xk11', tid: 'tn6', name: 'JSS 1', level: 'Basic', teacher: 'Chuka Eze', learners: 40, progress: 18, active: 0, term: 'Term 1', tone: 'blue' },
+];
+const _extraTeachers = [
+  ['xt1', 'tn2', 'Segun Ola', 'segun@hope.edu.ng', 'Today'], ['xt2', 'tn2', 'Kemi Adisa', 'kemi@hope.edu.ng', 'Today'],
+  ['xt3', 'tn3', 'Ify Obi', 'ify@unity.edu.ng', 'Yesterday'], ['xt4', 'tn3', 'Daniel Eke', 'daniel@unity.edu.ng', 'Today'],
+  ['xt5', 'tn4', 'Tayo Ajayi', 'tayo@brightfutures.ng', '6 days ago'], ['xt6', 'tn4', 'Nkechi Obi', 'nkechi@brightfutures.ng', '4 days ago'],
+  ['xt7', 'tn5', 'Amina Yusuf', 'amina@soundofhands.org', 'Today'], ['xt8', 'tn5', 'Joy Okoro', 'joy@soundofhands.org', 'Today'],
+  ['xt9', 'tn6', 'Chuka Eze', 'chuka@kings.edu.ng', '3 weeks ago'],
+].map(([id, tid, name, email, last]) => ({ id, tid, name, email, classes: 0, status: 'Active', last }));
+const _extraLearners = [
+  ['xl1', 'tn5', 'Chioma Eze', 'Advanced', 28, 96, 98, 'Today', 'Obi Eze'], ['xl2', 'tn5', 'Yakubu Lawal', 'Advanced', 21, 93, 95, 'Today', 'Hadiza Lawal'],
+  ['xl3', 'tn2', 'Adaobi Nnadi', 'Hope Signing Club', 19, 91, 94, 'Today', 'Ike Nnadi'], ['xl4', 'tn2', 'Tolu Bankole', 'Hope Blue', 14, 85, 90, 'Yesterday', 'Sade Bankole'],
+  ['xl5', 'tn5', 'Ruth Akpan', 'Beginners 2', 17, 84, 92, 'Today', 'Idara Akpan'], ['xl6', 'tn3', 'Femi Salau', 'Primary 4 B', 6, 55, 71, 'Yesterday', 'Ayo Salau'],
+  ['xl7', 'tn4', 'Zara Idris', 'Year 8', 1, 38, 64, '5 days ago', 'Maryam Idris'], ['xl8', 'tn6', 'Obinna Ugo', 'JSS 1', 0, 16, 55, '3 weeks ago', 'Chike Ugo'],
+].map(([id, tid, name, klass, streak, pct, accuracy, last, guardian]) => ({ id, tid, name, klass, extra: [], grade: '', streak, pct, accuracy, last, status: pct < 40 ? 'Needs attention' : 'On track', guardian }));
+export const extraClasses = reactive(_extraClasses);
+export const extraTeachers = reactive(_extraTeachers);
+export const extraLearners = reactive(_extraLearners);
+// Greenfield learners can be in more than one class
+learners.forEach((l) => { l.extra ||= []; l.tid = 'tn1'; });
+classes.forEach((c) => { c.tid = 'tn1'; c.coTeachers ||= []; });
+teachers.forEach((t) => { t.tid = 'tn1'; });
+extraClasses.forEach((c) => { c.coTeachers ||= []; });
+
+// Make the Users directory look like a real platform
+const tName = (id) => _tenants.find((t) => t.id === id).name;
+[['x6', 'Adaeze Nwosu', 'adaeze@greenfield.learniumai.com', 'Greenfield Academy', 'Teacher', 'Yesterday', 'Active'], ['x7', 'Ibrahim Danjuma', 'ibrahim@greenfield.learniumai.com', 'Greenfield Academy', 'Teacher', '—', 'Invited'],
+  ['x8', 'Aisha Bello', 'aisha.bello@gmail.com', 'Greenfield Academy', 'Guardian', 'Today', 'Active'], ['x9', 'Obi Eze', 'obi.eze@gmail.com', 'Greenfield Academy', 'Guardian', '2 days ago', 'Active'], ['x10', 'Yusuf Bala', 'yusuf.bala@gmail.com', 'Greenfield Academy', 'Guardian', 'Yesterday', 'Active'],
+].forEach(([id, name, email, tenants, role, last, status]) => users.push({ id, name, email, tenants, role, last, status }));
+_extraTeachers.forEach((t) => users.push({ id: 'u' + t.id, name: t.name, email: t.email, tenants: tName(t.tid), role: 'Teacher', last: t.last, status: t.last === '3 weeks ago' ? 'Locked' : 'Active', tid: t.tid }));
+[['Ife Balogun', 'u6'], ['Zainab Bello', 'u2'], ['Amara Okafor', 'u0'], ['Emeka Eze', 'u3']].forEach(([name, lid], i) => { const l = learners.find((x) => x.id === lid); users.push({ id: 'xlu' + i, name, email: `${name.toLowerCase().replace(/\W+/g, '.')}@greenfield.learniumai.com`, tenants: 'Greenfield Academy', role: 'Learner', last: l.last, status: 'Active', learnerId: lid }); });
+_extraLearners.forEach((l, i) => users.push({ id: 'xle' + i, name: l.name, email: `${l.name.toLowerCase().replace(/\W+/g, '.')}@learner.learniumai.com`, tenants: tName(l.tid), role: 'Learner', last: l.last, status: 'Active', learnerId: l.id, tid: l.tid }));
+users.forEach((u) => { if (!u.tid) u.tid = tenants.find((t) => u.tenants.split(', ').includes(t.name))?.id || null; });

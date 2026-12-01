@@ -1,0 +1,39 @@
+{
+ "cls": "nur_2",
+ "className": "Nursery 2",
+ "subject": "Cultural and Creative Arts",
+ "slug": "cultural-and-creative-arts",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Art and Craft",
+   "topics": [
+    {
+     "id": "nur_2/cultural-and-creative-arts/1.1",
+     "name": "Drawing with crayons"
+    },
+    {
+     "id": "nur_2/cultural-and-creative-arts/1.2",
+     "name": "Paper tearing and pasting"
+    },
+    {
+     "id": "nur_2/cultural-and-creative-arts/1.3",
+     "name": "Printing with leaves"
+    }
+   ]
+  },
+  {
+   "name": "Music and Movement",
+   "topics": [
+    {
+     "id": "nur_2/cultural-and-creative-arts/2.1",
+     "name": "Simple Nigerian songs"
+    },
+    {
+     "id": "nur_2/cultural-and-creative-arts/2.2",
+     "name": "Free dance"
+    }
+   ]
+  }
+ ]
+}

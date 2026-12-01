@@ -1,0 +1,72 @@
+{
+ "cls": "pry_3",
+ "className": "Primary 3",
+ "subject": "National Values",
+ "slug": "national-values",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Civic Education",
+   "topics": [
+    {
+     "id": "pry_3/national-values/1.1",
+     "name": "Civic Education components of Civic listing"
+    },
+    {
+     "id": "pry_3/national-values/1.2",
+     "name": "National Identity Accepting"
+    },
+    {
+     "id": "pry_3/national-values/1.3",
+     "name": "National Symbols. People/leaders"
+    }
+   ]
+  },
+  {
+   "name": "Social Studies",
+   "topics": [
+    {
+     "id": "pry_3/national-values/2.1",
+     "name": "The Nuclear and Extended Families"
+    },
+    {
+     "id": "pry_3/national-values/2.2",
+     "name": "Types of Marriages in our Community"
+    },
+    {
+     "id": "pry_3/national-values/2.3",
+     "name": "Mention the obiects used in contracting marriage"
+    },
+    {
+     "id": "pry_3/national-values/2.4",
+     "name": "Common Drugs"
+    },
+    {
+     "id": "pry_3/national-values/2.5",
+     "name": "Ways of Identifying Someone"
+    },
+    {
+     "id": "pry_3/national-values/2.6",
+     "name": "Ways of preventing common"
+    },
+    {
+     "id": "pry_3/national-values/2.7",
+     "name": "Causes of Road Accidents"
+    },
+    {
+     "id": "pry_3/national-values/2.8",
+     "name": "Giving First Aid Treatment to Road Accident"
+    }
+   ]
+  },
+  {
+   "name": "Security Education",
+   "topics": [
+    {
+     "id": "pry_3/national-values/3.1",
+     "name": "Identification of security agencies and their"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "cls": "pry_6",
+ "className": "Primary 6",
+ "subject": "Basic Science and Technology",
+ "slug": "basic-science-and-technology",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Basic Science",
+   "topics": [
+    {
+     "id": "pry_6/basic-science-and-technology/1.1",
+     "name": "The Solar System"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/1.2",
+     "name": "The Earth and Its movements"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/1.3",
+     "name": "Changes in Our Climate Sun"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/1.4",
+     "name": "FOrce"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/1.5",
+     "name": "The Human Body system"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/1.6",
+     "name": "Nigeria and their sources"
+    }
+   ]
+  },
+  {
+   "name": "Basic Technology",
+   "topics": [
+    {
+     "id": "pry_6/basic-science-and-technology/2.1",
+     "name": "Primary and Secondary Colours"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/2.2",
+     "name": "Use of Drawing Instruments"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/2.3",
+     "name": "Maintenance and Safetv on Our Roads"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/2.4",
+     "name": "Simple Machines (i) Levers"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/2.5",
+     "name": "Inclined Plane"
+    }
+   ]
+  },
+  {
+   "name": "Physical and Health Education",
+   "topics": [
+    {
+     "id": "pry_6/basic-science-and-technology/3.1",
+     "name": "Physical Fitness and Body Conditioning"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/3.2",
+     "name": "Ball Games"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/3.3",
+     "name": "Indigenous Games"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/3.4",
+     "name": "Personal and Environment 1. explain"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/3.5",
+     "name": "Use of Medicine"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/3.6",
+     "name": "Effects of Drug Abuse"
+    }
+   ]
+  },
+  {
+   "name": "Information Technology",
+   "topics": [
+    {
+     "id": "pry_6/basic-science-and-technology/4.1",
+     "name": "Learnina Word Processing"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/4.2",
+     "name": "Drawing with the Computer"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/4.3",
+     "name": "Precautions"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/4.4",
+     "name": "Classification Uses"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/4.5",
+     "name": "Multimedia (MMS) e.g SMS, pictures, voice/ video"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/4.6",
+     "name": "Internet II google, yahoo, etc.)"
+    },
+    {
+     "id": "pry_6/basic-science-and-technology/4.7",
+     "name": "IT and the Societv"
+    }
+   ]
+  }
+ ]
+}

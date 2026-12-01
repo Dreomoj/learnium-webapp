@@ -1,0 +1,136 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Further Mathematics",
+ "slug": "further-mathematics",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Further Mathematics",
+   "topics": [
+    {
+     "id": "sss_1/further-mathematics/1.1",
+     "name": "Indices"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.2",
+     "name": "Logarithm"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.3",
+     "name": "Surds"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.4",
+     "name": "Trigonometry"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.5",
+     "name": "Sets"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.6",
+     "name": "Binary Operations"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.7",
+     "name": "Logic"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.8",
+     "name": "involving up to three simple propositions"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.9",
+     "name": " Determine compound statement is a ion  Establish equivalence between two compound"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.10",
+     "name": "given argument using truth tables and na valid argument and a sound argument"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.11",
+     "name": "Sequence & Series"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.12",
+     "name": "Functions"
+    },
+    {
+     "id": "sss_1/further-mathematics/1.13",
+     "name": "Inequalities"
+    }
+   ]
+  },
+  {
+   "name": "Pure Mathematics",
+   "topics": [
+    {
+     "id": "sss_1/further-mathematics/2.1",
+     "name": "Equations"
+    },
+    {
+     "id": "sss_1/further-mathematics/2.2",
+     "name": "Binomial expansion"
+    }
+   ]
+  },
+  {
+   "name": "Operations Research",
+   "topics": [
+    {
+     "id": "sss_1/further-mathematics/3.1",
+     "name": "Introduction to Operation research I"
+    }
+   ]
+  },
+  {
+   "name": "Operation Research",
+   "topics": [
+    {
+     "id": "sss_1/further-mathematics/4.1",
+     "name": "Introduction to Problem – Solving and Algorithms"
+    }
+   ]
+  },
+  {
+   "name": "Statistics",
+   "topics": [
+    {
+     "id": "sss_1/further-mathematics/5.1",
+     "name": "Statistics I (Data presentation and summarization)"
+    },
+    {
+     "id": "sss_1/further-mathematics/5.2",
+     "name": "Statistics II (Measure of Central Tendency)"
+    },
+    {
+     "id": "sss_1/further-mathematics/5.3",
+     "name": "Statistics III (Measure of Dispersion)"
+    }
+   ]
+  },
+  {
+   "name": "Mechanics",
+   "topics": [
+    {
+     "id": "sss_1/further-mathematics/6.1",
+     "name": "Vectors"
+    },
+    {
+     "id": "sss_1/further-mathematics/6.2",
+     "name": "Kinematics"
+    }
+   ]
+  },
+  {
+   "name": "Mathematical Computation",
+   "topics": [
+    {
+     "id": "sss_1/further-mathematics/7.1",
+     "name": "Flowcharts"
+    }
+   ]
+  }
+ ]
+}

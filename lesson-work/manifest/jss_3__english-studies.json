@@ -1,0 +1,104 @@
+{
+ "cls": "jss_3",
+ "className": "JSS 3",
+ "subject": "English Studies",
+ "slug": "english-studies",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Reading",
+   "topics": [
+    {
+     "id": "jss_3/english-studies/1.1",
+     "name": "Reading for Critical"
+    },
+    {
+     "id": "jss_3/english-studies/1.2",
+     "name": "Reading for Speed"
+    },
+    {
+     "id": "jss_3/english-studies/1.3",
+     "name": "Reading for Summary"
+    }
+   ]
+  },
+  {
+   "name": "Writing",
+   "topics": [
+    {
+     "id": "jss_3/english-studies/2.1",
+     "name": "Revisions: Various types"
+    },
+    {
+     "id": "jss_3/english-studies/2.2",
+     "name": "Summary Writing magazine"
+    }
+   ]
+  },
+  {
+   "name": "Listening and Speaking",
+   "topics": [
+    {
+     "id": "jss_3/english-studies/3.1",
+     "name": "Speeches (Phonemes)"
+    },
+    {
+     "id": "jss_3/english-studies/3.2",
+     "name": "Speeches: Intonation, Stress"
+    }
+   ]
+  },
+  {
+   "name": "Grammatical Accuracy",
+   "topics": [
+    {
+     "id": "jss_3/english-studies/4.1",
+     "name": "Adverbials and Tenses Frequency e.g. often"
+    },
+    {
+     "id": "jss_3/english-studies/4.2",
+     "name": "Adverbs, Conjunctions"
+    },
+    {
+     "id": "jss_3/english-studies/4.3",
+     "name": "Active and Passive Verbs verbs in given"
+    },
+    {
+     "id": "jss_3/english-studies/4.4",
+     "name": "Modal Forms"
+    }
+   ]
+  },
+  {
+   "name": "Literature",
+   "topics": [
+    {
+     "id": "jss_3/english-studies/5.1",
+     "name": "Non-African Folktales"
+    },
+    {
+     "id": "jss_3/english-studies/5.2",
+     "name": "Revision: Poetry"
+    }
+   ]
+  },
+  {
+   "name": "of a",
+   "topics": [
+    {
+     "id": "jss_3/english-studies/6.1",
+     "name": "Lessons from Myths/ Legends"
+    }
+   ]
+  },
+  {
+   "name": "Discuss the story line recommended texts. 1. correctly read a",
+   "topics": [
+    {
+     "id": "jss_3/english-studies/7.1",
+     "name": "Revision: Drama Theme"
+    }
+   ]
+  }
+ ]
+}

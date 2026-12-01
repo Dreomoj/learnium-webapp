@@ -1,0 +1,57 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Technical Drawing",
+ "slug": "technical-drawing",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Geometric Construction",
+   "topics": [
+    {
+     "id": "sss_2/technical-drawing/1.1",
+     "name": "Orthographic Projection"
+    }
+   ]
+  },
+  {
+   "name": "Pictorial Drawing",
+   "topics": [
+    {
+     "id": "sss_2/technical-drawing/2.1",
+     "name": "Pictorial drawing"
+    }
+   ]
+  },
+  {
+   "name": "Building and Engineering Drawing",
+   "topics": [
+    {
+     "id": "sss_2/technical-drawing/3.1",
+     "name": "Mechanical engineering drawing 2"
+    },
+    {
+     "id": "sss_2/technical-drawing/3.2",
+     "name": "Mechanical engineering drawing 3"
+    },
+    {
+     "id": "sss_2/technical-drawing/3.3",
+     "name": "Mechanical engineering drawing 4"
+    },
+    {
+     "id": "sss_2/technical-drawing/3.4",
+     "name": "Basic tools of Computer Assisted Drawings (CAD) softwares"
+    }
+   ]
+  },
+  {
+   "name": "Building and Engineering Drawing. S S S 2",
+   "topics": [
+    {
+     "id": "sss_2/technical-drawing/4.1",
+     "name": "Introduction to building drawing"
+    }
+   ]
+  }
+ ]
+}

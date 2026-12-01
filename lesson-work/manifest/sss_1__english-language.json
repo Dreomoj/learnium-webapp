@@ -1,0 +1,203 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "English Language",
+ "slug": "english-language",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Listening and speaking",
+   "topics": [
+    {
+     "id": "sss_1/english-language/1.1",
+     "name": "Debate"
+    },
+    {
+     "id": "sss_1/english-language/1.2",
+     "name": "Monophthongs"
+    },
+    {
+     "id": "sss_1/english-language/1.3",
+     "name": "Diphthongs"
+    },
+    {
+     "id": "sss_1/english-language/1.4",
+     "name": "Consonants"
+    },
+    {
+     "id": "sss_1/english-language/1.5",
+     "name": "Consonant Clusters"
+    },
+    {
+     "id": "sss_1/english-language/1.6",
+     "name": "Semi-vowels"
+    },
+    {
+     "id": "sss_1/english-language/1.7",
+     "name": "Stress in Two - syllable Words"
+    },
+    {
+     "id": "sss_1/english-language/1.8",
+     "name": "Stress in Three-syllable Words"
+    },
+    {
+     "id": "sss_1/english-language/1.9",
+     "name": "Stress in Four- Syllable Words"
+    },
+    {
+     "id": "sss_1/english-language/1.10",
+     "name": "Stress in Connected Speech"
+    },
+    {
+     "id": "sss_1/english-language/1.11",
+     "name": "Intonation"
+    }
+   ]
+  },
+  {
+   "name": "Vocabulary Development",
+   "topics": [
+    {
+     "id": "sss_1/english-language/2.1",
+     "name": "Registers"
+    },
+    {
+     "id": "sss_1/english-language/2.2",
+     "name": "Registers (Houses and homes, Family Relations, Medicine, Banking,"
+    },
+    {
+     "id": "sss_1/english-language/2.3",
+     "name": "Law)"
+    },
+    {
+     "id": "sss_1/english-language/2.4",
+     "name": "Register: Entrepreneurs hip"
+    },
+    {
+     "id": "sss_1/english-language/2.5",
+     "name": "Capital Market"
+    },
+    {
+     "id": "sss_1/english-language/2.6",
+     "name": "Registers (Journalism, Advertising, Publishing)"
+    },
+    {
+     "id": "sss_1/english-language/2.7",
+     "name": "Antonyms and Synonyms"
+    }
+   ]
+  },
+  {
+   "name": "Theme Vocabulary Development",
+   "topics": [
+    {
+     "id": "sss_1/english-language/3.1",
+     "name": "Affixation"
+    }
+   ]
+  },
+  {
+   "name": "Grammatical Accuracy",
+   "topics": [
+    {
+     "id": "sss_1/english-language/4.1",
+     "name": "Collocation"
+    },
+    {
+     "id": "sss_1/english-language/4.2",
+     "name": "Use of dictionary"
+    },
+    {
+     "id": "sss_1/english-language/4.3",
+     "name": "Commonly Misspelt Words"
+    },
+    {
+     "id": "sss_1/english-language/4.4",
+     "name": "Idiomatic Expressions"
+    },
+    {
+     "id": "sss_1/english-language/4.5",
+     "name": "Phrasal verbs"
+    },
+    {
+     "id": "sss_1/english-language/4.6",
+     "name": "Adjuncts (adverbs)"
+    },
+    {
+     "id": "sss_1/english-language/4.7",
+     "name": "Complex Sentence"
+    },
+    {
+     "id": "sss_1/english-language/4.8",
+     "name": "Nominalization"
+    },
+    {
+     "id": "sss_1/english-language/4.9",
+     "name": "Phrase, Clause and Sentence"
+    },
+    {
+     "id": "sss_1/english-language/4.10",
+     "name": "Nouns Phrase"
+    }
+   ]
+  },
+  {
+   "name": "Reading",
+   "topics": [
+    {
+     "id": "sss_1/english-language/5.1",
+     "name": "Comprehensio n: Reading to Identify the writer's mood, tone and purpose and the"
+    },
+    {
+     "id": "sss_1/english-language/5.2",
+     "name": "Reading for summary"
+    },
+    {
+     "id": "sss_1/english-language/5.3",
+     "name": "Comprehensio n: Cyber Security/Onlin e Safety"
+    }
+   ]
+  },
+  {
+   "name": "Writing",
+   "topics": [
+    {
+     "id": "sss_1/english-language/6.1",
+     "name": "Digital Communicatio n (email)"
+    },
+    {
+     "id": "sss_1/english-language/6.2",
+     "name": "Digital Communicatio n (communicatio non the social media)"
+    },
+    {
+     "id": "sss_1/english-language/6.3",
+     "name": "Cohesion and Coherence in Writing"
+    },
+    {
+     "id": "sss_1/english-language/6.4",
+     "name": "Narrative Composition"
+    },
+    {
+     "id": "sss_1/english-language/6.5",
+     "name": "Descriptive Essay"
+    },
+    {
+     "id": "sss_1/english-language/6.6",
+     "name": "Expository Essay"
+    },
+    {
+     "id": "sss_1/english-language/6.7",
+     "name": "Speech Writing"
+    },
+    {
+     "id": "sss_1/english-language/6.8",
+     "name": "Formal Letter Writing"
+    },
+    {
+     "id": "sss_1/english-language/6.9",
+     "name": "Informal Letter Writing"
+    }
+   ]
+  }
+ ]
+}

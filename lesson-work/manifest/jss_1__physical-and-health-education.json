@@ -1,0 +1,114 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "Physical and Health Education",
+ "slug": "physical-and-health-education",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Health and wellness",
+   "topics": [
+    {
+     "id": "jss_1/physical-and-health-education/1.1",
+     "name": "Health promotion"
+    },
+    {
+     "id": "jss_1/physical-and-health-education/1.2",
+     "name": "Personal Health"
+    },
+    {
+     "id": "jss_1/physical-and-health-education/1.3",
+     "name": "School and Community Health"
+    },
+    {
+     "id": "jss_1/physical-and-health-education/1.4",
+     "name": "Pathogens, diseases and prevention"
+    },
+    {
+     "id": "jss_1/physical-and-health-education/1.5",
+     "name": "Posture and postural defects"
+    }
+   ]
+  },
+  {
+   "name": "Motor skills development",
+   "topics": [
+    {
+     "id": "jss_1/physical-and-health-education/2.1",
+     "name": "Physical Fitness"
+    },
+    {
+     "id": "jss_1/physical-and-health-education/2.2",
+     "name": "Body Conditioning"
+    }
+   ]
+  },
+  {
+   "name": "Nutrition education",
+   "topics": [
+    {
+     "id": "jss_1/physical-and-health-education/3.1",
+     "name": "Food and nutrition in Health"
+    }
+   ]
+  },
+  {
+   "name": "Martial arts",
+   "topics": [
+    {
+     "id": "jss_1/physical-and-health-education/4.1",
+     "name": "Contact sports"
+    }
+   ]
+  },
+  {
+   "name": "Artistic and aquatic sports",
+   "topics": [
+    {
+     "id": "jss_1/physical-and-health-education/5.1",
+     "name": "Non- contact sports"
+    }
+   ]
+  },
+  {
+   "name": "Athletics",
+   "topics": [
+    {
+     "id": "jss_1/physical-and-health-education/6.1",
+     "name": "High jump"
+    },
+    {
+     "id": "jss_1/physical-and-health-education/6.2",
+     "name": "Field events"
+    }
+   ]
+  },
+  {
+   "name": "Team sports",
+   "topics": [
+    {
+     "id": "jss_1/physical-and-health-education/7.1",
+     "name": "Soccer"
+    }
+   ]
+  },
+  {
+   "name": "Safety and emergency preparedness",
+   "topics": [
+    {
+     "id": "jss_1/physical-and-health-education/8.1",
+     "name": "Disaster and risk management"
+    }
+   ]
+  },
+  {
+   "name": "Recreation",
+   "topics": [
+    {
+     "id": "jss_1/physical-and-health-education/9.1",
+     "name": "Recreation, Leisure and Dance activities"
+    }
+   ]
+  }
+ ]
+}

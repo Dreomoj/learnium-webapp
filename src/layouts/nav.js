@@ -1,4 +1,4 @@
-import { LayoutGrid, BookOpen, ClipboardCheck, TrendingUp, Video, MessageSquare, Users, Settings, Languages, School, FolderOpen, FileBarChart, CreditCard, ScrollText, Building2, ListChecks, ShieldCheck, Activity, LifeBuoy, UserCog, Inbox, Sparkles, Heart, UsersRound, Receipt, Flag } from 'lucide-vue-next';
+import { LayoutGrid, BookOpen, ClipboardCheck, TrendingUp, Video, MessageSquare, Users, Settings, Languages, School, FolderOpen, FileBarChart, CreditCard, ScrollText, Building2, ListChecks, ShieldCheck, Activity, LifeBuoy, UserCog, Inbox, Sparkles, Heart, UsersRound, Receipt, Flag, Trophy, BookOpenCheck } from 'lucide-vue-next';
 
 export const navs = {
   learner: [
@@ -26,6 +26,7 @@ export const navs = {
     { to: '/school/classes', label: 'Classes', icon: School },
     { to: '/school/live', label: 'Live classes', icon: Video, badge: 1 },
     { to: '/school/assignments', label: 'Assignments', icon: ClipboardCheck },
+    { to: '/school/curriculum', label: 'Curriculum', icon: BookOpenCheck },
     { to: '/school/library', label: 'Library', icon: FolderOpen },
     { to: '/school/reports', label: 'Reports', icon: FileBarChart },
     { to: '/school/messages', label: 'Messages', icon: MessageSquare, badge: 2 },
@@ -37,6 +38,7 @@ export const navs = {
     { to: '/school/people', label: 'People', icon: Users },
     { to: '/school/live', label: 'Live classes', icon: Video, badge: 1 },
     { to: '/school/assignments', label: 'Assignments', icon: ClipboardCheck },
+    { to: '/school/curriculum', label: 'Curriculum', icon: BookOpenCheck },
     { to: '/school/library', label: 'Library', icon: FolderOpen },
     { to: '/school/reports', label: 'Reports', icon: FileBarChart },
     { to: '/school/messages', label: 'Messages', icon: MessageSquare, badge: 2 },
@@ -47,9 +49,11 @@ export const navs = {
   superadmin: [
     { to: '/admin', label: 'Dashboard', icon: LayoutGrid, end: true },
     { to: '/admin/tenants', label: 'Tenants', icon: Building2 },
+    { to: '/admin/performance', label: 'Performance', icon: Trophy },
     { to: '/admin/waitlist', label: 'Waitlist', icon: ListChecks, badge: 5 },
     { to: '/admin/users', label: 'Users', icon: UsersRound },
     { to: '/admin/billing', label: 'Plans and billing', icon: Receipt },
+    { to: '/admin/curriculum', label: 'Curriculum', icon: BookOpenCheck },
     { to: '/admin/content', label: 'Content library', icon: FolderOpen },
     { to: '/admin/review', label: 'Review queue', icon: Flag, badge: 4 },
     { to: '/admin/support', label: 'Support', icon: LifeBuoy, badge: 3 },

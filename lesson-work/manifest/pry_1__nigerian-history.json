@@ -1,0 +1,53 @@
+{
+ "cls": "pry_1",
+ "className": "Primary 1",
+ "subject": "Nigerian History",
+ "slug": "nigerian-history",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Concept of History",
+   "topics": [
+    {
+     "id": "pry_1/nigerian-history/1.1",
+     "name": "Meaning and Importance of History"
+    }
+   ]
+  },
+  {
+   "name": "Origins and Peopling",
+   "topics": [
+    {
+     "id": "pry_1/nigerian-history/2.1",
+     "name": "Peoples and Places in the Community"
+    }
+   ]
+  },
+  {
+   "name": "Heroes and Heroines in Nigeria",
+   "topics": [
+    {
+     "id": "pry_1/nigerian-history/3.1",
+     "name": "Heroes and Heroines in the Community"
+    }
+   ]
+  },
+  {
+   "name": "Political Development",
+   "topics": [
+    {
+     "id": "pry_1/nigerian-history/4.1",
+     "name": "Traditional Rulers"
+    },
+    {
+     "id": "pry_1/nigerian-history/4.2",
+     "name": "Traditional Title Holders"
+    },
+    {
+     "id": "pry_1/nigerian-history/4.3",
+     "name": "The Local Government Chairperson"
+    }
+   ]
+  }
+ ]
+}

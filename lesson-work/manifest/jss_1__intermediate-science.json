@@ -1,0 +1,101 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "Intermediate Science",
+ "slug": "intermediate-science",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Our Environment",
+   "topics": [
+    {
+     "id": "jss_1/intermediate-science/1.1",
+     "name": "Environmental Degradation: Erosion"
+    },
+    {
+     "id": "jss_1/intermediate-science/1.2",
+     "name": "Environmental Degradation: Flooding"
+    },
+    {
+     "id": "jss_1/intermediate-science/1.3",
+     "name": "Environmental Degradation: Bush Burning"
+    }
+   ]
+  },
+  {
+   "name": "Living and Non-Living Matter",
+   "topics": [
+    {
+     "id": "jss_1/intermediate-science/2.1",
+     "name": "Matter-Basic Concepts"
+    },
+    {
+     "id": "jss_1/intermediate-science/2.2",
+     "name": "Living Matter"
+    },
+    {
+     "id": "jss_1/intermediate-science/2.3",
+     "name": "Non-Living Matter"
+    }
+   ]
+  },
+  {
+   "name": "Energy",
+   "topics": [
+    {
+     "id": "jss_1/intermediate-science/3.1",
+     "name": "Energy"
+    },
+    {
+     "id": "jss_1/intermediate-science/3.2",
+     "name": "Renewable and Non- Renewable Energy"
+    }
+   ]
+  },
+  {
+   "name": "Science Technology and Development",
+   "topics": [
+    {
+     "id": "jss_1/intermediate-science/4.1",
+     "name": "Skill Acquisition"
+    },
+    {
+     "id": "jss_1/intermediate-science/4.2",
+     "name": "Ethical issues in Science and Development"
+    },
+    {
+     "id": "jss_1/intermediate-science/4.3",
+     "name": "Familiarisation tour of the basic science and technology laboratory and workshop"
+    },
+    {
+     "id": "jss_1/intermediate-science/4.4",
+     "name": "Workshop Accidents and Safety"
+    },
+    {
+     "id": "jss_1/intermediate-science/4.5",
+     "name": "Materials: Wood, metals, ceramics, and building materials"
+    },
+    {
+     "id": "jss_1/intermediate-science/4.6",
+     "name": "Workshop Processes: Drawing practice"
+    },
+    {
+     "id": "jss_1/intermediate-science/4.7",
+     "name": "Workshop Processes: Board Practice"
+    },
+    {
+     "id": "jss_1/intermediate-science/4.8",
+     "name": "Machines and Tools: Woodwork Hand Tools"
+    },
+    {
+     "id": "jss_1/intermediate-science/4.9",
+     "name": "Machines and Tools: Metal Work Hand Tools"
+    },
+    {
+     "id": "jss_1/intermediate-science/4.10",
+     "name": "Machines and Tools: Maintenance of tools and machines"
+    }
+   ]
+  }
+ ]
+}

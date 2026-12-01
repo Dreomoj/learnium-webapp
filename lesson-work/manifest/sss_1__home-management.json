@@ -1,0 +1,201 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Home Management",
+ "slug": "home-management",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Principles of Home Management",
+   "topics": [
+    {
+     "id": "sss_1/home-management/1.1",
+     "name": "Meaning and Importance of Home Management"
+    },
+    {
+     "id": "sss_1/home-management/1.2",
+     "name": "Motivation for Home management I"
+    },
+    {
+     "id": "sss_1/home-management/1.3",
+     "name": "Motivation for Home management II"
+    },
+    {
+     "id": "sss_1/home-management/1.4",
+     "name": "Family Resources"
+    }
+   ]
+  },
+  {
+   "name": "Family Living",
+   "topics": [
+    {
+     "id": "sss_1/home-management/2.1",
+     "name": "Family life Cycle"
+    },
+    {
+     "id": "sss_1/home-management/2.2",
+     "name": "Family Needs"
+    },
+    {
+     "id": "sss_1/home-management/2.3",
+     "name": "Family Relationship sh"
+    },
+    {
+     "id": "sss_1/home-management/2.4",
+     "name": "Family Crisis"
+    },
+    {
+     "id": "sss_1/home-management/2.5",
+     "name": "Family Values"
+    },
+    {
+     "id": "sss_1/home-management/2.6",
+     "name": "Communication in the Family"
+    },
+    {
+     "id": "sss_1/home-management/2.7",
+     "name": "Decision Making"
+    },
+    {
+     "id": "sss_1/home-management/2.8",
+     "name": "Conflicts Resolution in the Family"
+    }
+   ]
+  },
+  {
+   "name": "Feeding the Family",
+   "topics": [
+    {
+     "id": "sss_1/home-management/3.1",
+     "name": "Food Nutrients"
+    },
+    {
+     "id": "sss_1/home-management/3.2",
+     "name": "Nutritional needs of family members"
+    },
+    {
+     "id": "sss_1/home-management/3.3",
+     "name": "Meal planning"
+    },
+    {
+     "id": "sss_1/home-management/3.4",
+     "name": "Cooking Equipment, Utensils and Table Ware"
+    },
+    {
+     "id": "sss_1/home-management/3.5",
+     "name": "Cooking terms and techniques/ methods"
+    }
+   ]
+  },
+  {
+   "name": "Clothing the Family",
+   "topics": [
+    {
+     "id": "sss_1/home-management/4.1",
+     "name": "Meaning Types and Functions of Clothing"
+    },
+    {
+     "id": "sss_1/home-management/4.2",
+     "name": "Household Linen"
+    },
+    {
+     "id": "sss_1/home-management/4.3",
+     "name": "Textiles I"
+    },
+    {
+     "id": "sss_1/home-management/4.4",
+     "name": "Textiles II"
+    },
+    {
+     "id": "sss_1/home-management/4.5",
+     "name": "Fabric Construction"
+    },
+    {
+     "id": "sss_1/home-management/4.6",
+     "name": "Wardrobe planning"
+    }
+   ]
+  },
+  {
+   "name": "Housing the Family",
+   "topics": [
+    {
+     "id": "sss_1/home-management/5.1",
+     "name": "Family house"
+    },
+    {
+     "id": "sss_1/home-management/5.2",
+     "name": "Choosing family house"
+    },
+    {
+     "id": "sss_1/home-management/5.3",
+     "name": "Set ting up a home"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneur S",
+   "topics": [
+    {
+     "id": "sss_1/home-management/6.1",
+     "name": "Concept of Entrepreneurship"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneur",
+   "topics": [
+    {
+     "id": "sss_1/home-management/7.1",
+     "name": "Concept of Money"
+    },
+    {
+     "id": "sss_1/home-management/7.2",
+     "name": "Business Start - up in Textiles"
+    },
+    {
+     "id": "sss_1/home-management/7.3",
+     "name": "Career Opportunities in Home Management"
+    },
+    {
+     "id": "sss_1/home-management/7.4",
+     "name": "Enterprise skills in home management"
+    },
+    {
+     "id": "sss_1/home-management/7.5",
+     "name": "Entrepreneurial Skills in Home Management"
+    },
+    {
+     "id": "sss_1/home-management/7.6",
+     "name": "Record Keeping in the Home - based Business"
+    },
+    {
+     "id": "sss_1/home-management/7.7",
+     "name": "Marketing textiles Products (Good and Services)"
+    }
+   ]
+  },
+  {
+   "name": "Consumer Education",
+   "topics": [
+    {
+     "id": "sss_1/home-management/8.1",
+     "name": "Consumer Education"
+    },
+    {
+     "id": "sss_1/home-management/8.2",
+     "name": "Rights and Responsibilities of the Consumer"
+    },
+    {
+     "id": "sss_1/home-management/8.3",
+     "name": "Consumer information"
+    },
+    {
+     "id": "sss_1/home-management/8.4",
+     "name": "Problem - Solving, Resilience and Adaptability Skills in Home Management"
+    }
+   ]
+  }
+ ]
+}

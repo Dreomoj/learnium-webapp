@@ -1,0 +1,43 @@
+{
+ "cls": "nur_3",
+ "className": "Nursery 3",
+ "subject": "Science",
+ "slug": "science",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Living Things",
+   "topics": [
+    {
+     "id": "nur_3/science/1.1",
+     "name": "Animal homes and food"
+    },
+    {
+     "id": "nur_3/science/1.2",
+     "name": "How plants grow"
+    },
+    {
+     "id": "nur_3/science/1.3",
+     "name": "Healthy foods"
+    }
+   ]
+  },
+  {
+   "name": "Our World",
+   "topics": [
+    {
+     "id": "nur_3/science/2.1",
+     "name": "Seasons in Nigeria"
+    },
+    {
+     "id": "nur_3/science/2.2",
+     "name": "Soil, water and air"
+    },
+    {
+     "id": "nur_3/science/2.3",
+     "name": "Sources of light"
+    }
+   ]
+  }
+ ]
+}

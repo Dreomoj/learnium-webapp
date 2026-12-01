@@ -1,0 +1,43 @@
+{
+ "cls": "nur_3",
+ "className": "Nursery 3",
+ "subject": "Cultural and Creative Arts",
+ "slug": "cultural-and-creative-arts",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Art and Craft",
+   "topics": [
+    {
+     "id": "nur_3/cultural-and-creative-arts/1.1",
+     "name": "Drawing people and animals"
+    },
+    {
+     "id": "nur_3/cultural-and-creative-arts/1.2",
+     "name": "Collage"
+    },
+    {
+     "id": "nur_3/cultural-and-creative-arts/1.3",
+     "name": "Modelling with clay"
+    }
+   ]
+  },
+  {
+   "name": "Culture",
+   "topics": [
+    {
+     "id": "nur_3/cultural-and-creative-arts/2.1",
+     "name": "Traditional dress and food"
+    },
+    {
+     "id": "nur_3/cultural-and-creative-arts/2.2",
+     "name": "Nigerian folk dances"
+    },
+    {
+     "id": "nur_3/cultural-and-creative-arts/2.3",
+     "name": "Role play and drama"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "cls": "nur_2",
+ "className": "Nursery 2",
+ "subject": "Writing Skill",
+ "slug": "writing-skill",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Letters",
+   "topics": [
+    {
+     "id": "nur_2/writing-skill/1.1",
+     "name": "Writing capital letters"
+    },
+    {
+     "id": "nur_2/writing-skill/1.2",
+     "name": "Writing small letters"
+    },
+    {
+     "id": "nur_2/writing-skill/1.3",
+     "name": "Writing three-letter words"
+    }
+   ]
+  },
+  {
+   "name": "Numbers",
+   "topics": [
+    {
+     "id": "nur_2/writing-skill/2.1",
+     "name": "Writing numbers 1 to 10"
+    }
+   ]
+  }
+ ]
+}

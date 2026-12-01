@@ -1,0 +1,68 @@
+{
+ "cls": "pry_5",
+ "className": "Primary 5",
+ "subject": "Cultural and Creative Arts (CCA)",
+ "slug": "cultural-and-creative-arts-cca",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Arts and Crafts",
+   "topics": [
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/1.1",
+     "name": "Technology"
+    },
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/1.2",
+     "name": "Forms of Arts"
+    },
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/1.3",
+     "name": "Still Life and Landscape Drawing"
+    },
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/1.4",
+     "name": "Mosaic"
+    },
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/1.5",
+     "name": "Sculpture"
+    },
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/1.6",
+     "name": "Beadwork"
+    },
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/1.7",
+     "name": "Calabash Decoration"
+    }
+   ]
+  },
+  {
+   "name": "Visual Arts",
+   "topics": [
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/2.1",
+     "name": "Principles of Arts"
+    },
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/2.2",
+     "name": "Card Making and Decoration"
+    }
+   ]
+  },
+  {
+   "name": "Performing Arts and Entertainment",
+   "topics": [
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/3.1",
+     "name": "Music Practice"
+    },
+    {
+     "id": "pry_5/cultural-and-creative-arts-cca/3.2",
+     "name": "Clef"
+    }
+   ]
+  }
+ ]
+}

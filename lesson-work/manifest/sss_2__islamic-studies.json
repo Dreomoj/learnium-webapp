@@ -1,0 +1,122 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Islamic Studies",
+ "slug": "islamic-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "The Qur'an",
+   "topics": [
+    {
+     "id": "sss_2/islamic-studies/1.1",
+     "name": "Recitation of the Qur'an: Surat al - Qiyamah, its meaning and translatio"
+    },
+    {
+     "id": "sss_2/islamic-studies/1.2",
+     "name": "Recitation of Qur'an: Surat al- Mudaththir"
+    },
+    {
+     "id": "sss_2/islamic-studies/1.3",
+     "name": "Tafsir of the Glorious Qur'an"
+    },
+    {
+     "id": "sss_2/islamic-studies/1.4",
+     "name": "Miracles of the Glorious Qur'an ( I'jaz al Qur'an al - Majid)"
+    }
+   ]
+  },
+  {
+   "name": "Hadith",
+   "topics": [
+    {
+     "id": "sss_2/islamic-studies/2.1",
+     "name": "Stages of documentatio n of Hadith"
+    },
+    {
+     "id": "sss_2/islamic-studies/2.2",
+     "name": "Introduction of the six collections of Hadith: Sunan Abi Dawud and Sunan"
+    },
+    {
+     "id": "sss_2/islamic-studies/2.3",
+     "name": "Reading, translation and Memorisation of Annawawi's Collections number"
+    }
+   ]
+  },
+  {
+   "name": "Tauhid",
+   "topics": [
+    {
+     "id": "sss_2/islamic-studies/3.1",
+     "name": "Consciousness of Allah (SWT) ( Taqwa) consciousness of Allah"
+    },
+    {
+     "id": "sss_2/islamic-studies/3.2",
+     "name": "Key concepts related to Tauhid"
+    },
+    {
+     "id": "sss_2/islamic-studies/3.3",
+     "name": "Impact of Spiritual Practices"
+    }
+   ]
+  },
+  {
+   "name": "Fiqh",
+   "topics": [
+    {
+     "id": "sss_2/islamic-studies/4.1",
+     "name": "General Principles of Business Contracts in Islam ( Uqud)"
+    },
+    {
+     "id": "sss_2/islamic-studies/4.2",
+     "name": "Jihad in Islam"
+    },
+    {
+     "id": "sss_2/islamic-studies/4.3",
+     "name": "Islamic Finance"
+    },
+    {
+     "id": "sss_2/islamic-studies/4.4",
+     "name": "Financial Planning in Islam"
+    },
+    {
+     "id": "sss_2/islamic-studies/4.5",
+     "name": "Islamic Moral Education ll"
+    }
+   ]
+  },
+  {
+   "name": "Tahdhib",
+   "topics": [
+    {
+     "id": "sss_2/islamic-studies/5.1",
+     "name": "Relevance of Islamic Principles in Decision Making"
+    },
+    {
+     "id": "sss_2/islamic-studies/5.2",
+     "name": "Islamic Social Responsibility"
+    },
+    {
+     "id": "sss_2/islamic-studies/5.3",
+     "name": "Community Engagement in Islam"
+    },
+    {
+     "id": "sss_2/islamic-studies/5.4",
+     "name": "Islamic Social Responsibility and Community Engagement"
+    },
+    {
+     "id": "sss_2/islamic-studies/5.5",
+     "name": "Intellectual Inquiry in Islam"
+    },
+    {
+     "id": "sss_2/islamic-studies/5.6",
+     "name": "Islamic Principle of Jadal (Argument)"
+    },
+    {
+     "id": "sss_2/islamic-studies/5.7",
+     "name": "Importance of mutual trust and cooperation ( Al- Ta'awun) among Muslims"
+    }
+   ]
+  }
+ ]
+}

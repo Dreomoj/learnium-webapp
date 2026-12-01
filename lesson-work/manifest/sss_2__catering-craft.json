@@ -1,0 +1,96 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Catering Craft",
+ "slug": "catering-craft",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Catering for career prospects",
+   "topics": [
+    {
+     "id": "sss_2/catering-craft/1.1",
+     "name": "Menu Planning and Design in Catering Services"
+    },
+    {
+     "id": "sss_2/catering-craft/1.2",
+     "name": "Beverages"
+    },
+    {
+     "id": "sss_2/catering-craft/1.3",
+     "name": "Food Commodities II"
+    }
+   ]
+  },
+  {
+   "name": "C ost, quality and usage",
+   "topics": [
+    {
+     "id": "sss_2/catering-craft/2.1",
+     "name": "Food costing and control in catering"
+    },
+    {
+     "id": "sss_2/catering-craft/2.2",
+     "name": "Basic Principles of meal Preparation"
+    }
+   ]
+  },
+  {
+   "name": "Safety precautions",
+   "topics": [
+    {
+     "id": "sss_2/catering-craft/3.1",
+     "name": "Kitchen Pest"
+    },
+    {
+     "id": "sss_2/catering-craft/3.2",
+     "name": "Methods of Cooking"
+    }
+   ]
+  },
+  {
+   "name": "Catering trends and global best practices S 2",
+   "topics": [
+    {
+     "id": "sss_2/catering-craft/4.1",
+     "name": "Nigerian and continental dishes"
+    }
+   ]
+  },
+  {
+   "name": "Catering trends and global best practices",
+   "topics": [
+    {
+     "id": "sss_2/catering-craft/5.1",
+     "name": "Standard menu structure"
+    },
+    {
+     "id": "sss_2/catering-craft/5.2",
+     "name": "Entrepreneurs hip In Catering Service"
+    }
+   ]
+  },
+  {
+   "name": "Planning and Execution of Catering and Hospitality Events",
+   "topics": [
+    {
+     "id": "sss_2/catering-craft/6.1",
+     "name": "Event Planning in Catering"
+    },
+    {
+     "id": "sss_2/catering-craft/6.2",
+     "name": "Time management in event"
+    }
+   ]
+  },
+  {
+   "name": "Event Planning in Catering",
+   "topics": [
+    {
+     "id": "sss_2/catering-craft/7.1",
+     "name": "Menu Planning for events"
+    }
+   ]
+  }
+ ]
+}

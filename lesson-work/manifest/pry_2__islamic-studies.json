@@ -1,0 +1,57 @@
+{
+ "cls": "pry_2",
+ "className": "Primary 2",
+ "subject": "Islamic Studies",
+ "slug": "islamic-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Qur'an and Tajwid",
+   "topics": [
+    {
+     "id": "pry_2/islamic-studies/1.1",
+     "name": "Arabic Vowels"
+    },
+    {
+     "id": "pry_2/islamic-studies/1.2",
+     "name": "Joining two or three Arabic letters to form words"
+    },
+    {
+     "id": "pry_2/islamic-studies/1.3",
+     "name": "Quranic Recitation (Suratain Lahab and Kafirun)"
+    }
+   ]
+  },
+  {
+   "name": "Tauhid",
+   "topics": [
+    {
+     "id": "pry_2/islamic-studies/2.1",
+     "name": "The Beautiful Names and Attributes of Allah (SWT)"
+    }
+   ]
+  },
+  {
+   "name": "Fiqh",
+   "topics": [
+    {
+     "id": "pry_2/islamic-studies/3.1",
+     "name": "Salat"
+    }
+   ]
+  },
+  {
+   "name": "Sirah",
+   "topics": [
+    {
+     "id": "pry_2/islamic-studies/4.1",
+     "name": "Biography of Prophet Muhammad (S.A.W.) from his birth to his marriage to Khadijah"
+    },
+    {
+     "id": "pry_2/islamic-studies/4.2",
+     "name": "Virtuous Conducts in Islam"
+    }
+   ]
+  }
+ ]
+}

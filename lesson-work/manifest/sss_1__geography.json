@@ -1,0 +1,95 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Geography",
+ "slug": "geography",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "GEOGRAPHY Understanding Geography and Societal Relevance",
+   "topics": [
+    {
+     "id": "sss_1/geography/1.1",
+     "name": "Concept of Geography"
+    }
+   ]
+  },
+  {
+   "name": "Understanding Geography and Societal Relevance",
+   "topics": [
+    {
+     "id": "sss_1/geography/2.1",
+     "name": "Career Opportunities in Geography"
+    }
+   ]
+  },
+  {
+   "name": "Earth Systems and Environmental Responsibility",
+   "topics": [
+    {
+     "id": "sss_1/geography/3.1",
+     "name": "Physical Features of the Immediate Environment"
+    },
+    {
+     "id": "sss_1/geography/3.2",
+     "name": "The Earth and the Solar System"
+    },
+    {
+     "id": "sss_1/geography/3.3",
+     "name": "Rotation and Revolution of the Earth"
+    },
+    {
+     "id": "sss_1/geography/3.4",
+     "name": "Latitudes and Longitudes"
+    },
+    {
+     "id": "sss_1/geography/3.5",
+     "name": "Weather and Climate"
+    }
+   ]
+  },
+  {
+   "name": "Nigeria Resources and Sustainable Development",
+   "topics": [
+    {
+     "id": "sss_1/geography/4.1",
+     "name": "Population and Settlement of Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Nigeria's Resources and Sustainable Development",
+   "topics": [
+    {
+     "id": "sss_1/geography/5.1",
+     "name": "Economic Activities in the Immediate Environment"
+    },
+    {
+     "id": "sss_1/geography/5.2",
+     "name": "Nigeria: Location, Position, Size, and Physical Setting"
+    },
+    {
+     "id": "sss_1/geography/5.3",
+     "name": "Natural Resources of Nigeria"
+    },
+    {
+     "id": "sss_1/geography/5.4",
+     "name": "Renewable & Non- Renewable Natural Resources"
+    }
+   ]
+  },
+  {
+   "name": "Fieldwork and Spatial Data Analysis",
+   "topics": [
+    {
+     "id": "sss_1/geography/6.1",
+     "name": "Basic concepts in Map Reading"
+    },
+    {
+     "id": "sss_1/geography/6.2",
+     "name": "Geospatial Technologies"
+    }
+   ]
+  }
+ ]
+}

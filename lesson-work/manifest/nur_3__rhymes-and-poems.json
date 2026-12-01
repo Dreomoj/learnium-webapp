@@ -1,0 +1,26 @@
+{
+ "cls": "nur_3",
+ "className": "Nursery 3",
+ "subject": "Rhymes and Poems",
+ "slug": "rhymes-and-poems",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Poems",
+   "topics": [
+    {
+     "id": "nur_3/rhymes-and-poems/1.1",
+     "name": "Reciting short poems"
+    },
+    {
+     "id": "nur_3/rhymes-and-poems/1.2",
+     "name": "Rhymes about our country"
+    },
+    {
+     "id": "nur_3/rhymes-and-poems/1.3",
+     "name": "Memorising a poem"
+    }
+   ]
+  }
+ ]
+}

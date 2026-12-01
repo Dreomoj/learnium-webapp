@@ -1,0 +1,43 @@
+{
+ "cls": "nur_3",
+ "className": "Nursery 3",
+ "subject": "Health Habits",
+ "slug": "health-habits",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Health",
+   "topics": [
+    {
+     "id": "nur_3/health-habits/1.1",
+     "name": "Balanced meals"
+    },
+    {
+     "id": "nur_3/health-habits/1.2",
+     "name": "Healthy sleep and exercise"
+    },
+    {
+     "id": "nur_3/health-habits/1.3",
+     "name": "Illness and when to tell an adult"
+    }
+   ]
+  },
+  {
+   "name": "Safety",
+   "topics": [
+    {
+     "id": "nur_3/health-habits/2.1",
+     "name": "Road and traffic signs"
+    },
+    {
+     "id": "nur_3/health-habits/2.2",
+     "name": "Stranger awareness and body safety"
+    },
+    {
+     "id": "nur_3/health-habits/2.3",
+     "name": "Fire and electricity safety"
+    }
+   ]
+  }
+ ]
+}

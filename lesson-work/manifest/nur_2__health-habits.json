@@ -1,0 +1,39 @@
+{
+ "cls": "nur_2",
+ "className": "Nursery 2",
+ "subject": "Health Habits",
+ "slug": "health-habits",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Personal Hygiene",
+   "topics": [
+    {
+     "id": "nur_2/health-habits/1.1",
+     "name": "Handwashing steps"
+    },
+    {
+     "id": "nur_2/health-habits/1.2",
+     "name": "Using the toilet properly"
+    },
+    {
+     "id": "nur_2/health-habits/1.3",
+     "name": "Clean food and clean water"
+    }
+   ]
+  },
+  {
+   "name": "Safety",
+   "topics": [
+    {
+     "id": "nur_2/health-habits/2.1",
+     "name": "Road safety basics"
+    },
+    {
+     "id": "nur_2/health-habits/2.2",
+     "name": "Safe and unsafe things"
+    }
+   ]
+  }
+ ]
+}

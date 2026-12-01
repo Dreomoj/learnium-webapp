@@ -15,7 +15,7 @@ const ann = ref({ to: 'Whole school', title: '', body: '' });
 function postAnn() { announcements.unshift({ id: 'n' + Date.now(), title: ann.value.title, to: ann.value.to, when: 'Just now', body: ann.value.body }); toast('Announcement sent'); compose.value = false; ann.value = { to: 'Whole school', title: '', body: '' }; tab.value = 'news'; }
 
 const staff = computed(() => ['teacher', 'schooladmin'].includes(session.state.role));
-const tab = ref('threads'); const sel = ref(threads[0]); const draft = ref(''); const compose = ref(false); const open = ref(false);
+const news = ref(null); const tab = ref('threads'); const sel = ref(threads[0]); const draft = ref(''); const compose = ref(false); const open = ref(false);
 const convo = ref([{ me: false, t: 'Good morning. Amara did very well on Greetings this week.' }, { me: true, t: 'Thank you. She is practising every morning before school.' }, { me: false, t: 'Lovely. Try the Family signs together this weekend. I added three to practise.' }]);
 const list = computed(() => (staff.value ? threads.map((t, i) => ({ ...t, who: learners[i].guardian, role: 'Guardian', about: learners[i].name })) : threads));
 const tabs = [{ key: 'threads', label: 'Conversations' }, { key: 'news', label: 'Announcements' }];
@@ -38,8 +38,9 @@ function send() { if (!draft.value.trim()) return; convo.value.push({ me: true, 
           <form class="flex items-center gap-2 border-t border-line p-3" @submit.prevent="send"><input v-model="draft" class="input" placeholder="Write a message" aria-label="Message" /><button class="icon-btn h-11 w-11 shrink-0 border-0 bg-action text-white hover:bg-brand" aria-label="Send"><Send :size="17" /></button></form>
         </div>
       </div>
-      <div v-else class="mt-4 space-y-3"><article v-for="a in announcements" :key="a.id" class="card p-5" style="background:linear-gradient(180deg,rgba(214,200,250,.3),#fff 60%)"><div class="flex items-center justify-between"><Pill tone="violet">{{ a.to }}</Pill><span class="text-[12.5px] text-soft">{{ a.when }}</span></div><h3 class="mt-3 text-[17px] font-medium tracking-[-0.02em]">{{ a.title }}</h3><p class="mt-1 text-[14px] text-mute">{{ a.body }}</p></article></div>
+      <div v-else class="mt-4 space-y-3"><article v-for="a in announcements" :key="a.id" class="card cursor-pointer p-5 transition hover:shadow-float" tabindex="0" @click="news = a" @keydown.enter="news = a" style="background:linear-gradient(180deg,rgba(214,200,250,.3),#fff 60%)"><div class="flex items-center justify-between"><Pill tone="violet">{{ a.to }}</Pill><span class="text-[12.5px] text-soft">{{ a.when }}</span></div><h3 class="mt-3 text-[17px] font-medium tracking-[-0.02em]">{{ a.title }}</h3><p class="mt-1 text-[14px] text-mute">{{ a.body }}</p></article></div>
     </div>
+    <Modal v-if="news" :title="news.title" :sub="`${news.to} · ${news.when}`" @close="news = null"><p class="text-[14.5px] leading-relaxed">{{ news.body }}</p><template #footer><Btn @click="news = null">Close</Btn></template></Modal>
     <Modal v-if="compose" title="New announcement" sub="Sent in the app and by email." @close="compose = false">
       <div class="space-y-4"><Field label="To"><select v-model="ann.to" class="input"><option>Whole school</option><option>JSS 2 Blue</option><option>All guardians</option></select></Field><Field label="Title"><input v-model="ann.title" class="input" placeholder="Live classes start Monday" /></Field><Field label="Message"><textarea v-model="ann.body" class="input" rows="4" placeholder="Keep it short and plain" /></Field></div>
       <template #footer><Btn variant="light" @click="compose = false">Cancel</Btn><Btn :disabled="!ann.title.trim()" @click="postAnn">Send</Btn></template>

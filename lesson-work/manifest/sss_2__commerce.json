@@ -1,0 +1,126 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Commerce",
+ "slug": "commerce",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "COMMERCE Fundamentals of Commerce",
+   "topics": [
+    {
+     "id": "sss_2/commerce/1.1",
+     "name": "Public Enterprises"
+    }
+   ]
+  },
+  {
+   "name": "Fundamentals of Commerce",
+   "topics": [
+    {
+     "id": "sss_2/commerce/2.1",
+     "name": "Deregulation"
+    }
+   ]
+  },
+  {
+   "name": "Fundamentals of Commerce S S",
+   "topics": [
+    {
+     "id": "sss_2/commerce/3.1",
+     "name": "Limited Liability Companies"
+    },
+    {
+     "id": "sss_2/commerce/3.2",
+     "name": "Cooperative S ocieties"
+    },
+    {
+     "id": "sss_2/commerce/3.3",
+     "name": "Corporate Governance"
+    }
+   ]
+  },
+  {
+   "name": "Institutions and s ervices that facilitate commercial activities",
+   "topics": [
+    {
+     "id": "sss_2/commerce/4.1",
+     "name": "Insurance"
+    },
+    {
+     "id": "sss_2/commerce/4.2",
+     "name": "Tourism"
+    }
+   ]
+  },
+  {
+   "name": "Institutions and s ervices that facilitate commercial activities S S",
+   "topics": [
+    {
+     "id": "sss_2/commerce/5.1",
+     "name": "Financial Institutions to: and S ervices"
+    },
+    {
+     "id": "sss_2/commerce/5.2",
+     "name": "Listing of C ompanies on the Stock Exchange"
+    },
+    {
+     "id": "sss_2/commerce/5.3",
+     "name": "Mergers and A cquisition"
+    }
+   ]
+  },
+  {
+   "name": "Digital and financial proficiency S S",
+   "topics": [
+    {
+     "id": "sss_2/commerce/6.1",
+     "name": "Trade Groups in the Capital Market"
+    }
+   ]
+  },
+  {
+   "name": "Financial and digital proficiency S S",
+   "topics": [
+    {
+     "id": "sss_2/commerce/7.1",
+     "name": "Financial Technology and I nnovation"
+    }
+   ]
+  },
+  {
+   "name": "Financial and Digital and proficienc y S S",
+   "topics": [
+    {
+     "id": "sss_2/commerce/8.1",
+     "name": "Managing Commercial Digital P latforms"
+    },
+    {
+     "id": "sss_2/commerce/8.2",
+     "name": "Ethics in Trade"
+    },
+    {
+     "id": "sss_2/commerce/8.3",
+     "name": "Ethics in Production"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurship S S",
+   "topics": [
+    {
+     "id": "sss_2/commerce/9.1",
+     "name": "Developing a Business Plan"
+    },
+    {
+     "id": "sss_2/commerce/9.2",
+     "name": "New Product Development and C ommercialis ation"
+    },
+    {
+     "id": "sss_2/commerce/9.3",
+     "name": "Digital Entre pre neur ship"
+    }
+   ]
+  }
+ ]
+}

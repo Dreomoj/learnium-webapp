@@ -1,0 +1,100 @@
+{
+ "cls": "pry_5",
+ "className": "Primary 5",
+ "subject": "Nigerian History",
+ "slug": "nigerian-history",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Political Developments in Nigeria",
+   "topics": [
+    {
+     "id": "pry_5/nigerian-history/1.1",
+     "name": "British Rule in Pupils Nigeria"
+    },
+    {
+     "id": "pry_5/nigerian-history/1.2",
+     "name": "Nationalism in Nigeria"
+    },
+    {
+     "id": "pry_5/nigerian-history/1.3",
+     "name": "Major Nationalists in Nigeria: Herbert Macaula y"
+    },
+    {
+     "id": "pry_5/nigerian-history/1.4",
+     "name": "Dr. Nnamdi Pupils Azikiwe"
+    },
+    {
+     "id": "pry_5/nigerian-history/1.5",
+     "name": "Chief Obafemi Awolowo"
+    },
+    {
+     "id": "pry_5/nigerian-history/1.6",
+     "name": "Abubakar Tafawa Balewa"
+    },
+    {
+     "id": "pry_5/nigerian-history/1.7",
+     "name": "Sir Ahmadu Bello"
+    },
+    {
+     "id": "pry_5/nigerian-history/1.8",
+     "name": "Malam Aminu Kano"
+    },
+    {
+     "id": "pry_5/nigerian-history/1.9",
+     "name": "Other Distinguished Nationals"
+    },
+    {
+     "id": "pry_5/nigerian-history/1.10",
+     "name": "Nigerian Pupils sh Independence"
+    }
+   ]
+  },
+  {
+   "name": "Religions in Nigeria",
+   "topics": [
+    {
+     "id": "pry_5/nigerian-history/2.1",
+     "name": "Traditional Religions in Nigeria"
+    },
+    {
+     "id": "pry_5/nigerian-history/2.2",
+     "name": "Islam in Nigeria"
+    },
+    {
+     "id": "pry_5/nigerian-history/2.3",
+     "name": "Christianity in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Economy, Trade and Commerce",
+   "topics": [
+    {
+     "id": "pry_5/nigerian-history/3.1",
+     "name": "Traditional Pupils sho Occupations to: in the Locality"
+    },
+    {
+     "id": "pry_5/nigerian-history/3.2",
+     "name": "Traditional Occupations in the Locality"
+    },
+    {
+     "id": "pry_5/nigerian-history/3.3",
+     "name": "Traditional Occupations of the Peoples in the State"
+    },
+    {
+     "id": "pry_5/nigerian-history/3.4",
+     "name": "Traditional Occupation s of the Hausa People"
+    },
+    {
+     "id": "pry_5/nigerian-history/3.5",
+     "name": "Traditional Occupations of the Igbo People"
+    },
+    {
+     "id": "pry_5/nigerian-history/3.6",
+     "name": "Traditional Occupations of the Yoruba People"
+    }
+   ]
+  }
+ ]
+}

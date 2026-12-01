@@ -1,0 +1,102 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Chemistry",
+ "slug": "chemistry",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "The chemical world",
+   "topics": [
+    {
+     "id": "sss_2/chemistry/1.1",
+     "name": "Chemical substances"
+    },
+    {
+     "id": "sss_2/chemistry/1.2",
+     "name": "The Periodic Table and the periodicity of elements"
+    },
+    {
+     "id": "sss_2/chemistry/1.3",
+     "name": "Mass - volume relationship"
+    },
+    {
+     "id": "sss_2/chemistry/1.4",
+     "name": "Ionic theory"
+    },
+    {
+     "id": "sss_2/chemistry/1.5",
+     "name": "Oxidation - reduction (REDOX) reactions"
+    }
+   ]
+  },
+  {
+   "name": "Chemistry and environment",
+   "topics": [
+    {
+     "id": "sss_2/chemistry/2.1",
+     "name": "Water"
+    },
+    {
+     "id": "sss_2/chemistry/2.2",
+     "name": "Air Stu"
+    },
+    {
+     "id": "sss_2/chemistry/2.3",
+     "name": "Hydrogen"
+    },
+    {
+     "id": "sss_2/chemistry/2.4",
+     "name": "Oxygen"
+    },
+    {
+     "id": "sss_2/chemistry/2.5",
+     "name": "Halogens"
+    },
+    {
+     "id": "sss_2/chemistry/2.6",
+     "name": "Nitrogen"
+    },
+    {
+     "id": "sss_2/chemistry/2.7",
+     "name": "Sulphur"
+    }
+   ]
+  },
+  {
+   "name": "The chemistry of life",
+   "topics": [
+    {
+     "id": "sss_2/chemistry/3.1",
+     "name": "Hydrocarbons (alkanes, alkenes and alkynes)"
+    },
+    {
+     "id": "sss_2/chemistry/3.2",
+     "name": "Alkanols"
+    }
+   ]
+  },
+  {
+   "name": "Chemistry and industries",
+   "topics": [
+    {
+     "id": "sss_2/chemistry/4.1",
+     "name": "Electrolysis"
+    },
+    {
+     "id": "sss_2/chemistry/4.2",
+     "name": "Renewable and non - renewable energy"
+    }
+   ]
+  },
+  {
+   "name": "Chemistry and industry",
+   "topics": [
+    {
+     "id": "sss_2/chemistry/5.1",
+     "name": "Chemistry fair and career day"
+    }
+   ]
+  }
+ ]
+}

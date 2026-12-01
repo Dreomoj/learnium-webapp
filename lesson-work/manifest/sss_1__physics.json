@@ -1,0 +1,169 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Physics",
+ "slug": "physics",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Interaction of matter, space, and time",
+   "topics": [
+    {
+     "id": "sss_1/physics/1.1",
+     "name": "Fundamental and Derived Quantities and Units"
+    },
+    {
+     "id": "sss_1/physics/1.2",
+     "name": "Position, Distance and Displacement"
+    },
+    {
+     "id": "sss_1/physics/1.3",
+     "name": "Time"
+    },
+    {
+     "id": "sss_1/physics/1.4",
+     "name": "Electric charge"
+    },
+    {
+     "id": "sss_1/physics/1.5",
+     "name": "Speed and velocity"
+    },
+    {
+     "id": "sss_1/physics/1.6",
+     "name": "Rectilinear accelera tion"
+    },
+    {
+     "id": "sss_1/physics/1.7",
+     "name": "Scalar and vector quantities"
+    },
+    {
+     "id": "sss_1/physics/1.8",
+     "name": "Fluids at rest and in motion"
+    }
+   ]
+  },
+  {
+   "name": "Th eme: Interaction of matter, space, and time",
+   "topics": [
+    {
+     "id": "sss_1/physics/2.1",
+     "name": "Motion"
+    }
+   ]
+  },
+  {
+   "name": "Energy quantization and duality of matter",
+   "topics": [
+    {
+     "id": "sss_1/physics/3.1",
+     "name": "Particulate Nature of Matter"
+    }
+   ]
+  },
+  {
+   "name": "Conservation principles",
+   "topics": [
+    {
+     "id": "sss_1/physics/4.1",
+     "name": "Work, Energy and power"
+    },
+    {
+     "id": "sss_1/physics/4.2",
+     "name": "Heat Energy"
+    }
+   ]
+  },
+  {
+   "name": "Fields at rest and in motion",
+   "topics": [
+    {
+     "id": "sss_1/physics/5.1",
+     "name": "Description and Property of Fields"
+    },
+    {
+     "id": "sss_1/physics/5.2",
+     "name": "Gravitational Field"
+    },
+    {
+     "id": "sss_1/physics/5.3",
+     "name": "Electric Field"
+    },
+    {
+     "id": "sss_1/physics/5.4",
+     "name": "Magnetic field"
+    },
+    {
+     "id": "sss_1/physics/5.5",
+     "name": "Electro - magnetic Field"
+    }
+   ]
+  },
+  {
+   "name": "Physics in technology",
+   "topics": [
+    {
+     "id": "sss_1/physics/6.1",
+     "name": "Quantities and Measurements"
+    },
+    {
+     "id": "sss_1/physics/6.2",
+     "name": "Solar energy"
+    },
+    {
+     "id": "sss_1/physics/6.3",
+     "name": "Solar harnessing devices and their uses"
+    },
+    {
+     "id": "sss_1/physics/6.4",
+     "name": "Sensors and Detectors"
+    },
+    {
+     "id": "sss_1/physics/6.5",
+     "name": "Software and Data Analysis"
+    },
+    {
+     "id": "sss_1/physics/6.6",
+     "name": "Introduction to Artificial Intelligence (AI)"
+    },
+    {
+     "id": "sss_1/physics/6.7",
+     "name": "Laboratory safety"
+    },
+    {
+     "id": "sss_1/physics/6.8",
+     "name": "Laboratory use and management"
+    },
+    {
+     "id": "sss_1/physics/6.9",
+     "name": "Care of laboratory tools"
+    }
+   ]
+  },
+  {
+   "name": "Physics in Technology S",
+   "topics": [
+    {
+     "id": "sss_1/physics/7.1",
+     "name": "Construction of simple measuring instruments to measure quantities"
+    }
+   ]
+  },
+  {
+   "name": "Interdisciplinary trends in Physics",
+   "topics": [
+    {
+     "id": "sss_1/physics/8.1",
+     "name": "Physics and Stu Biogas Production"
+    },
+    {
+     "id": "sss_1/physics/8.2",
+     "name": "Physics and environmental science"
+    },
+    {
+     "id": "sss_1/physics/8.3",
+     "name": "Physics and chemistry"
+    }
+   ]
+  }
+ ]
+}

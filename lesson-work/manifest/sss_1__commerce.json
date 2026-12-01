@@ -1,0 +1,138 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Commerce",
+ "slug": "commerce",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Fundamentals of Commerce",
+   "topics": [
+    {
+     "id": "sss_1/commerce/1.1",
+     "name": "Introduction to Commerce"
+    },
+    {
+     "id": "sss_1/commerce/1.2",
+     "name": "Career Opportunities in Commerce"
+    },
+    {
+     "id": "sss_1/commerce/1.3",
+     "name": "Business Documents"
+    },
+    {
+     "id": "sss_1/commerce/1.4",
+     "name": "Introduction to Trade"
+    },
+    {
+     "id": "sss_1/commerce/1.5",
+     "name": "Retail Trade"
+    },
+    {
+     "id": "sss_1/commerce/1.6",
+     "name": "Wholesale Trade"
+    },
+    {
+     "id": "sss_1/commerce/1.7",
+     "name": "Internation al (Foreign) Trade"
+    },
+    {
+     "id": "sss_1/commerce/1.8",
+     "name": "E-Commerce"
+    },
+    {
+     "id": "sss_1/commerce/1.9",
+     "name": "Commodity Exchange"
+    },
+    {
+     "id": "sss_1/commerce/1.10",
+     "name": "Capital"
+    },
+    {
+     "id": "sss_1/commerce/1.11",
+     "name": "Sole Proprietorship"
+    },
+    {
+     "id": "sss_1/commerce/1.12",
+     "name": "Partnership"
+    },
+    {
+     "id": "sss_1/commerce/1.13",
+     "name": "Production"
+    }
+   ]
+  },
+  {
+   "name": "Institutions and s ervices that facilitate commercial activities",
+   "topics": [
+    {
+     "id": "sss_1/commerce/2.1",
+     "name": "Business Communicatio n"
+    },
+    {
+     "id": "sss_1/commerce/2.2",
+     "name": "Warehousing"
+    },
+    {
+     "id": "sss_1/commerce/2.3",
+     "name": "Transportation"
+    }
+   ]
+  },
+  {
+   "name": "Financial and Digital Proficiency",
+   "topics": [
+    {
+     "id": "sss_1/commerce/3.1",
+     "name": "Personal sh Finance Management"
+    },
+    {
+     "id": "sss_1/commerce/3.2",
+     "name": "Entrepreneurial Finance I"
+    },
+    {
+     "id": "sss_1/commerce/3.3",
+     "name": "Entrepreneurial Finance II"
+    },
+    {
+     "id": "sss_1/commerce/3.4",
+     "name": "Financial Crime"
+    },
+    {
+     "id": "sss_1/commerce/3.5",
+     "name": "Investing in the Capital Market"
+    },
+    {
+     "id": "sss_1/commerce/3.6",
+     "name": "Financial Technology (Fintech)"
+    },
+    {
+     "id": "sss_1/commerce/3.7",
+     "name": "E-commerce and digital marketing platforms"
+    }
+   ]
+  },
+  {
+   "name": "Ethical standards and social responsibility in commercial activities",
+   "topics": [
+    {
+     "id": "sss_1/commerce/4.1",
+     "name": "Ethics in Commerce"
+    },
+    {
+     "id": "sss_1/commerce/4.2",
+     "name": "Ethical Regulations in Commerce"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurship",
+   "topics": [
+    {
+     "id": "sss_1/commerce/5.1",
+     "name": "Entrepreneurial Opportunities in Commerce"
+    }
+   ]
+  }
+ ]
+}

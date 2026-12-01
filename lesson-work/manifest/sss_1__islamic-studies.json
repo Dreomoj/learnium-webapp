@@ -1,0 +1,123 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Islamic Studies",
+ "slug": "islamic-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "The Qur'an",
+   "topics": [
+    {
+     "id": "sss_1/islamic-studies/1.1",
+     "name": "Study of the Qur'an 77: 1 - (S ūrat Al Mursalāt)"
+    },
+    {
+     "id": "sss_1/islamic-studies/1.2",
+     "name": "Study of the Qur'an 76: 1 -31 (Sūrat al - Insān)"
+    },
+    {
+     "id": "sss_1/islamic-studies/1.3",
+     "name": "Classification of Suwar of the Glorious Qur'an and its Importance in Muslim Life"
+    }
+   ]
+  },
+  {
+   "name": "Hadith",
+   "topics": [
+    {
+     "id": "sss_1/islamic-studies/2.1",
+     "name": "Introduction to Hadith Studies"
+    },
+    {
+     "id": "sss_1/islamic-studies/2.2",
+     "name": "Reading, Memorisation, Translation and Lessons of Hadith Nos. 26, 27, 28, 29, 30 and"
+    }
+   ]
+  },
+  {
+   "name": "Tauhid",
+   "topics": [
+    {
+     "id": "sss_1/islamic-studies/3.1",
+     "name": "Key concepts related to Tauhid"
+    }
+   ]
+  },
+  {
+   "name": "Fiqh",
+   "topics": [
+    {
+     "id": "sss_1/islamic-studies/4.1",
+     "name": "Marriage in shoul Islam ( Nikah)"
+    },
+    {
+     "id": "sss_1/islamic-studies/4.2",
+     "name": "The Concept of Iddah"
+    },
+    {
+     "id": "sss_1/islamic-studies/4.3",
+     "name": "Talaq"
+    },
+    {
+     "id": "sss_1/islamic-studies/4.4",
+     "name": "Islamic Brotherhood ( Ukhuwwah Islamiyyah) and Human Brotherhood ( Ukhuwwah"
+    },
+    {
+     "id": "sss_1/islamic-studies/4.5",
+     "name": "Entrepreneur ship in Islam"
+    },
+    {
+     "id": "sss_1/islamic-studies/4.6",
+     "name": "Financial Management in Islam"
+    }
+   ]
+  },
+  {
+   "name": "Islamic History",
+   "topics": [
+    {
+     "id": "sss_1/islamic-studies/5.1",
+     "name": "Islam in West Africa"
+    }
+   ]
+  },
+  {
+   "name": "Tahdhib",
+   "topics": [
+    {
+     "id": "sss_1/islamic-studies/6.1",
+     "name": "Spiritual Development in Islam ( Tazkiyah)"
+    },
+    {
+     "id": "sss_1/islamic-studies/6.2",
+     "name": "Islamic Moral Education I"
+    },
+    {
+     "id": "sss_1/islamic-studies/6.3",
+     "name": "Islamic Political System"
+    },
+    {
+     "id": "sss_1/islamic-studies/6.4",
+     "name": "Good Neighbourlin ess in Islam"
+    },
+    {
+     "id": "sss_1/islamic-studies/6.5",
+     "name": "The Position of 'Aql (faculty of reasoning) in Islām"
+    },
+    {
+     "id": "sss_1/islamic-studies/6.6",
+     "name": "Islamic civilisation"
+    },
+    {
+     "id": "sss_1/islamic-studies/6.7",
+     "name": "AI for Islamic Studies"
+    },
+    {
+     "id": "sss_1/islamic-studies/6.8",
+     "name": "Effective communication skills in Islamic Studies"
+    }
+   ]
+  }
+ ]
+}

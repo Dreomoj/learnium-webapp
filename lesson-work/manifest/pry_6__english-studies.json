@@ -1,0 +1,129 @@
+{
+ "cls": "pry_6",
+ "className": "Primary 6",
+ "subject": "English Studies",
+ "slug": "english-studies",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Reading",
+   "topics": [
+    {
+     "id": "pry_6/english-studies/1.1",
+     "name": "Phonics"
+    },
+    {
+     "id": "pry_6/english-studies/1.2",
+     "name": "Fluency engage"
+    },
+    {
+     "id": "pry_6/english-studies/1.3",
+     "name": "Comprehension"
+    },
+    {
+     "id": "pry_6/english-studies/1.4",
+     "name": "Comprehension read and obtain useful"
+    },
+    {
+     "id": "pry_6/english-studies/1.5",
+     "name": "Vocabulary find words"
+    },
+    {
+     "id": "pry_6/english-studies/1.6",
+     "name": "Vocabulary their meanings"
+    },
+    {
+     "id": "pry_6/english-studies/1.7",
+     "name": "Vocabulary Speech"
+    },
+    {
+     "id": "pry_6/english-studies/1.8",
+     "name": "Concepts of Print"
+    },
+    {
+     "id": "pry_6/english-studies/1.9",
+     "name": "Genre e.g"
+    }
+   ]
+  },
+  {
+   "name": "Writing",
+   "topics": [
+    {
+     "id": "pry_6/english-studies/2.1",
+     "name": "Writing Paragraphs: Introductory"
+    },
+    {
+     "id": "pry_6/english-studies/2.2",
+     "name": "Writing Simple Compositions that fit different"
+    },
+    {
+     "id": "pry_6/english-studies/2.3",
+     "name": "Writing e-mail and Text"
+    },
+    {
+     "id": "pry_6/english-studies/2.4",
+     "name": "Writing Biographies and Auto"
+    }
+   ]
+  },
+  {
+   "name": "Listening and Speaking",
+   "topics": [
+    {
+     "id": "pry_6/english-studies/3.1",
+     "name": "Using the Correct Intonation"
+    },
+    {
+     "id": "pry_6/english-studies/3.2",
+     "name": "Reporting incidents (Emphasis"
+    },
+    {
+     "id": "pry_6/english-studies/3.3",
+     "name": "Participating in Short Plav (Drama of First"
+    },
+    {
+     "id": "pry_6/english-studies/3.4",
+     "name": "Intonation Practice"
+    },
+    {
+     "id": "pry_6/english-studies/3.5",
+     "name": "Aural Discrimination of Vowels"
+    },
+    {
+     "id": "pry_6/english-studies/3.6",
+     "name": "Guided Speech"
+    },
+    {
+     "id": "pry_6/english-studies/3.7",
+     "name": "Pronunciation"
+    },
+    {
+     "id": "pry_6/english-studies/3.8",
+     "name": "Speaking at Interviews"
+    }
+   ]
+  },
+  {
+   "name": "Grammatical Accuracy",
+   "topics": [
+    {
+     "id": "pry_6/english-studies/4.1",
+     "name": "Finding of Words in a find words in z)"
+    },
+    {
+     "id": "pry_6/english-studies/4.2",
+     "name": "Word Formation"
+    },
+    {
+     "id": "pry_6/english-studies/4.3",
+     "name": "Review of Verb"
+    },
+    {
+     "id": "pry_6/english-studies/4.4",
+     "name": "Similes and Metaphors"
+    }
+   ]
+  }
+ ]
+}

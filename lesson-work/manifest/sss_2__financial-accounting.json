@@ -1,0 +1,116 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Financial Accounting",
+ "slug": "financial-accounting",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Accounting regulations and governance",
+   "topics": [
+    {
+     "id": "sss_2/financial-accounting/1.1",
+     "name": "Accounting Ethics"
+    },
+    {
+     "id": "sss_2/financial-accounting/1.2",
+     "name": "Corporate Governance"
+    },
+    {
+     "id": "sss_2/financial-accounting/1.3",
+     "name": "Pillars of Financial Safety Nets in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Adjustments, errors and control accounts",
+   "topics": [
+    {
+     "id": "sss_2/financial-accounting/2.1",
+     "name": "Depreciation of Non- Current Assets"
+    },
+    {
+     "id": "sss_2/financial-accounting/2.2",
+     "name": "Control Accounts"
+    },
+    {
+     "id": "sss_2/financial-accounting/2.3",
+     "name": "Single Entry Account: Incomplete Records"
+    }
+   ]
+  },
+  {
+   "name": "Adjustments, errors and control accounts S",
+   "topics": [
+    {
+     "id": "sss_2/financial-accounting/3.1",
+     "name": "Adjustments in Final Accounts"
+    },
+    {
+     "id": "sss_2/financial-accounting/3.2",
+     "name": "Correction of Errors in Accounting"
+    }
+   ]
+  },
+  {
+   "name": "Special accounts S S S 2",
+   "topics": [
+    {
+     "id": "sss_2/financial-accounting/4.1",
+     "name": "Hire Purchase Account"
+    },
+    {
+     "id": "sss_2/financial-accounting/4.2",
+     "name": "Joint Venture Account"
+    }
+   ]
+  },
+  {
+   "name": "Special accounts",
+   "topics": [
+    {
+     "id": "sss_2/financial-accounting/5.1",
+     "name": "Consignment Account"
+    }
+   ]
+  },
+  {
+   "name": "Final accounts of specific businesses",
+   "topics": [
+    {
+     "id": "sss_2/financial-accounting/6.1",
+     "name": "Formation of Company (I)"
+    },
+    {
+     "id": "sss_2/financial-accounting/6.2",
+     "name": "Formation of Company (II)"
+    },
+    {
+     "id": "sss_2/financial-accounting/6.3",
+     "name": "Manufacturing Account"
+    },
+    {
+     "id": "sss_2/financial-accounting/6.4",
+     "name": "Accounts for Clubs and Societies"
+    }
+   ]
+  },
+  {
+   "name": "Accounting in digital environment",
+   "topics": [
+    {
+     "id": "sss_2/financial-accounting/7.1",
+     "name": "Accounting Software"
+    },
+    {
+     "id": "sss_2/financial-accounting/7.2",
+     "name": "Financial Technology (FinTech)"
+    },
+    {
+     "id": "sss_2/financial-accounting/7.3",
+     "name": "Electronic Money (e-Money)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "cls": "pry_5",
+ "className": "Primary 5",
+ "subject": "Pre-vocational Studies",
+ "slug": "pre-vocational-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Concepts of Agriculture",
+   "topics": [
+    {
+     "id": "pry_5/pre-vocational-studies/1.1",
+     "name": "Growing of Crops"
+    },
+    {
+     "id": "pry_5/pre-vocational-studies/1.2",
+     "name": "Weeds, Pests and Diseases Control"
+    }
+   ]
+  },
+  {
+   "name": "Basic entrepreneurial skills",
+   "topics": [
+    {
+     "id": "pry_5/pre-vocational-studies/2.1",
+     "name": "Pests, Parasites and Diseases of Farm Animals"
+    },
+    {
+     "id": "pry_5/pre-vocational-studies/2.2",
+     "name": "Rearing of Farm Animals"
+    },
+    {
+     "id": "pry_5/pre-vocational-studies/2.3",
+     "name": "Record keeping in Agriculture"
+    },
+    {
+     "id": "pry_5/pre-vocational-studies/2.4",
+     "name": "Family Relationship"
+    },
+    {
+     "id": "pry_5/pre-vocational-studies/2.5",
+     "name": "Market Home Economics Products"
+    }
+   ]
+  },
+  {
+   "name": "Basic principles and practices in Home Economics",
+   "topics": [
+    {
+     "id": "pry_5/pre-vocational-studies/3.1",
+     "name": "Conflict Resolution in the Family"
+    },
+    {
+     "id": "pry_5/pre-vocational-studies/3.2",
+     "name": "Management of Personal and Family Resources"
+    },
+    {
+     "id": "pry_5/pre-vocational-studies/3.3",
+     "name": "Kitchen Pupi Sanitation"
+    }
+   ]
+  },
+  {
+   "name": "Safety precautions and maintenance of tools in Home Economics",
+   "topics": [
+    {
+     "id": "pry_5/pre-vocational-studies/4.1",
+     "name": "Sewing Tools and Equipment"
+    },
+    {
+     "id": "pry_5/pre-vocational-studies/4.2",
+     "name": "Cooking Tools and Equipment"
+    },
+    {
+     "id": "pry_5/pre-vocational-studies/4.3",
+     "name": "Food Safety and Cooking Methods"
+    },
+    {
+     "id": "pry_5/pre-vocational-studies/4.4",
+     "name": "Record keeping in Home Economics"
+    }
+   ]
+  }
+ ]
+}

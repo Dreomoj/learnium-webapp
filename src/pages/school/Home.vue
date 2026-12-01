@@ -10,7 +10,8 @@ import Progress from '@/components/Progress.vue';
 import DotBars from '@/components/DotBars.vue';
 import IconChip from '@/components/IconChip.vue';
 import { session } from '@/store/session';
-import { schoolStats as st, weekly, checklist, alerts, liveSessions, classes } from '@/data/mock';
+import { schoolStats as st, weekly, checklist, alerts, liveSessions, classes, learners } from '@/data/mock';
+function alertLink(a) { const l = learners.find((x) => x.name === a.who); if (l) return `/school/people/learners/${l.id}`; const c = classes.find((x) => x.name === a.klass); return c ? `/school/classes/${c.id}` : '/school/reports'; }
 const admin = computed(() => session.state.role === 'schooladmin');
 const first = session.user.value.name.replace('Mrs. ', '').split(' ')[0];
 const done = checklist.filter((c) => c.done).length;
@@ -23,10 +24,10 @@ const hello = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good 
       <template #actions><Btn variant="light" to="/school/live" :icon="Video">Live classes</Btn><Btn variant="dark" to="/school/assignments" :icon="Plus">New assignment</Btn></template>
     </PageHeader>
     <div class="grid gap-4 px-5 sm:px-8 md:grid-cols-2 xl:grid-cols-4">
-      <Stat title="Active learners" :value="st.activeLearners" :sub="`of ${st.enrolled}`" :icon="Users" tone="blue" delta="6%" />
-      <Stat title="Lessons completed" :value="st.completed.toLocaleString()" :icon="CheckCircle2" tone="green" delta="11%" />
-      <Stat title="Average streak" :value="st.avgStreak" sub="days" :icon="Flame" tone="peach" delta="0.4" />
-      <Stat title="Assignments on time" :value="st.onTime" sub="%" :icon="Clock" tone="violet" delta="2%" :up="false" />
+      <Stat to="/school/people" title="Active learners" :value="st.activeLearners" :sub="`of ${st.enrolled}`" :icon="Users" tone="blue" delta="6%" />
+      <Stat to="/school/reports" title="Lessons completed" :value="st.completed.toLocaleString()" :icon="CheckCircle2" tone="green" delta="11%" />
+      <Stat to="/school/reports" title="Average streak" :value="st.avgStreak" sub="days" :icon="Flame" tone="peach" delta="0.4" />
+      <Stat to="/school/assignments" title="Assignments on time" :value="st.onTime" sub="%" :icon="Clock" tone="violet" delta="2%" :up="false" />
 
       <Card v-if="admin" class="md:col-span-2" title="Get your school started" :icon="ListChecks" tone="violet">
         <template #action><Pill tone="blue">{{ done }} of {{ checklist.length }}</Pill></template>
@@ -40,7 +41,7 @@ const hello = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good 
 
       <Card class="md:col-span-2" title="Needs attention" :icon="Flag" tone="red">
         <template #action><Btn variant="ghost" size="sm" to="/school/reports" :icon-right="ChevronRight">Reports</Btn></template>
-        <div class="space-y-2.5"><div v-for="a in alerts" :key="a.id" class="row-card"><IconChip :icon="Flag" :tone="a.tone === 'bad' ? 'red' : 'amber'" /><div class="min-w-0 flex-1"><p class="truncate text-[14.5px] font-medium">{{ a.title }}</p><p class="text-[13px] text-mute">{{ a.klass }}</p></div><Pill :tone="a.tone">{{ a.kind }}</Pill></div></div>
+        <div class="space-y-2.5"><RouterLink v-for="a in alerts" :key="a.id" :to="alertLink(a)" class="row-card"><IconChip :icon="Flag" :tone="a.tone === 'bad' ? 'red' : 'amber'" /><div class="min-w-0 flex-1"><p class="truncate text-[14.5px] font-medium">{{ a.title }}</p><p class="text-[13px] text-mute">{{ a.klass }}</p></div><Pill :tone="a.tone">{{ a.kind }}</Pill></RouterLink></div>
       </Card>
       <Card class="md:col-span-2" title="Today's live classes" :icon="Video" tone="pink">
         <template #action><Btn variant="ghost" size="sm" to="/school/live" :icon-right="ChevronRight">All</Btn></template>

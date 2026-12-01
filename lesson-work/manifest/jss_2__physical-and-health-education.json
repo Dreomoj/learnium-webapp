@@ -1,0 +1,136 @@
+{
+ "cls": "jss_2",
+ "className": "JSS 2",
+ "subject": "Physical and Health Education",
+ "slug": "physical-and-health-education",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Public health education",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/1.1",
+     "name": "Healthy living at home, school and community"
+    },
+    {
+     "id": "jss_2/physical-and-health-education/1.2",
+     "name": "School health program"
+    },
+    {
+     "id": "jss_2/physical-and-health-education/1.3",
+     "name": "Environmental pollution"
+    }
+   ]
+  },
+  {
+   "name": "Health and wellness",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/2.1",
+     "name": "Non - Communicable diseases"
+    }
+   ]
+  },
+  {
+   "name": "Athletics",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/3.1",
+     "name": "Track and field events"
+    }
+   ]
+  },
+  {
+   "name": "Racket sports",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/4.1",
+     "name": "Table Tennis"
+    }
+   ]
+  },
+  {
+   "name": "Team sports",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/5.1",
+     "name": "Soccer"
+    }
+   ]
+  },
+  {
+   "name": "Concerns in Health and Physical Education",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/6.1",
+     "name": "Issues and challenges in Physical Education"
+    }
+   ]
+  },
+  {
+   "name": "Contemporary issues in health and physical education",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/7.1",
+     "name": "Issues and challenges in health education"
+    }
+   ]
+  },
+  {
+   "name": "Safety and emergency preparedness",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/8.1",
+     "name": "First Responders"
+    },
+    {
+     "id": "jss_2/physical-and-health-education/8.2",
+     "name": "Principles of first response"
+    },
+    {
+     "id": "jss_2/physical-and-health-education/8.3",
+     "name": "First responder safety engagement techniques in pre - hospital emergencies"
+    },
+    {
+     "id": "jss_2/physical-and-health-education/8.4",
+     "name": "Conventional and improvised first aid items in pre - hospital emergencies"
+    },
+    {
+     "id": "jss_2/physical-and-health-education/8.5",
+     "name": "First aid"
+    },
+    {
+     "id": "jss_2/physical-and-health-education/8.6",
+     "name": "Disaster at home, school and community"
+    }
+   ]
+  },
+  {
+   "name": "T heme: Safety and emergency preparedness",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/9.1",
+     "name": "Life - threatening signs and symptoms"
+    }
+   ]
+  },
+  {
+   "name": "Recreation",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/10.1",
+     "name": "Recreatio n, leisure and dance activities"
+    }
+   ]
+  },
+  {
+   "name": "Patriotic Nigerian sport heroes",
+   "topics": [
+    {
+     "id": "jss_2/physical-and-health-education/11.1",
+     "name": "Nigerian Sports Heroes"
+    }
+   ]
+  }
+ ]
+}

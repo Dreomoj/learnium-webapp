@@ -1,0 +1,189 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Citizenship and Heritage Studies",
+ "slug": "citizenship-and-heritage-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Citizens ' Rights, Duties, Responsibilities and Positive Values",
+   "topics": [
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.1",
+     "name": "Rights an d Peacebuilding"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.2",
+     "name": "Ethics, Ethical Decision - Making and Peacebuilding"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.3",
+     "name": "Gender and Peacebuilding"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.4",
+     "name": "Cultural Diversity and National Unity"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.5",
+     "name": "Preservation of Tangible and Intangible Cultural Heritage"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.6",
+     "name": "Effectiveness, Efficiency and Rule of Law in Governance"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.7",
+     "name": "Elective Offices, Electioneerin g and Balloting"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.8",
+     "name": "Electoral Malpractice sand Post - Election Issues"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.9",
+     "name": "Culture of Peace"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.10",
+     "name": "Conflict Analysis"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/1.11",
+     "name": "Conflict Resolution, Management and Peacebuilding Strategies"
+    }
+   ]
+  },
+  {
+   "name": "Relationships, Civic Engagement and Social Responsibility",
+   "topics": [
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/2.1",
+     "name": "Local Capacity, Infrastructure and African Indigenous Peace Practices"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/2.2",
+     "name": "Promoting Intr a - and Inter - faith Relationships"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/2.3",
+     "name": "Civic Participation and Sustainable Development for Peacebuilding"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/2.4",
+     "name": "Community Initiatives"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/2.5",
+     "name": "Cultural and Ethical Consideration sin Pre - hospital Emergencies"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/2.6",
+     "name": "Prevention of Atrocity Crimes"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/2.7",
+     "name": "Creative Credit and Copyright"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/2.8",
+     "name": "Human Trafficking and Anti - Trafficking Activities"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/2.9",
+     "name": "Providing Protective Assistance Services for Victims of TIP"
+    }
+   ]
+  },
+  {
+   "name": "National Security Awareness and Preparedness",
+   "topics": [
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.1",
+     "name": "Social vices: Rape"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.2",
+     "name": "Role of the Community in Crime Prevention"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.3",
+     "name": "Security Situations and Risks"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.4",
+     "name": "National Security Awareness: Subversion"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.5",
+     "name": "Pre - Disaster and Disaster Management"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.6",
+     "name": "Role of Private Sector and Government Agencies in Disaster Management"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.7",
+     "name": "Community preparedness"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.8",
+     "name": "Emergency Response Plan"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.9",
+     "name": "Responding to Asphyxia, to: Stroke and Heart A ttack"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.10",
+     "name": "Basic first aid to Shock and Dehydration Emergencies"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/3.11",
+     "name": "First Aid to Spine Injury"
+    }
+   ]
+  },
+  {
+   "name": "Contemporary Issues",
+   "topics": [
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/4.1",
+     "name": "Basic Regulatory and Ethic al Aspects of Pre - hospital Emergencies"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/4.2",
+     "name": "Cardiopulmo nary Resuscitation (CPR)"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/4.3",
+     "name": "Media and Information Literacy for Peacebuilding"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/4.4",
+     "name": "Stress Management"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/4.5",
+     "name": "Personal and Community Hygiene"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/4.6",
+     "name": "Institutional Arrangement s for Pensions"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/4.7",
+     "name": "Budgeting and Spending Priorities"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/4.8",
+     "name": "Forecasting"
+    },
+    {
+     "id": "sss_2/citizenship-and-heritage-studies/4.9",
+     "name": "Foreign Exchange Market"
+    }
+   ]
+  }
+ ]
+}

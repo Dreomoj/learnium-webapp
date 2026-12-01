@@ -1,0 +1,85 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Agriculture Science",
+ "slug": "agriculture-science",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Agricultural Science Fundamentals of Agriculture",
+   "topics": [
+    {
+     "id": "sss_1/agriculture-science/1.1",
+     "name": "Concepts of Agriculture"
+    },
+    {
+     "id": "sss_1/agriculture-science/1.2",
+     "name": "Forms of Farming"
+    },
+    {
+     "id": "sss_1/agriculture-science/1.3",
+     "name": "Agricultural Laws and Reforms"
+    }
+   ]
+  },
+  {
+   "name": "Agricultural Science Agricultural Management",
+   "topics": [
+    {
+     "id": "sss_1/agriculture-science/2.1",
+     "name": "Agricultural Agencies in Nigeria"
+    },
+    {
+     "id": "sss_1/agriculture-science/2.2",
+     "name": "Agricultural Development Programmes in Nigeria"
+    },
+    {
+     "id": "sss_1/agriculture-science/2.3",
+     "name": "Crop and Animal Farming"
+    },
+    {
+     "id": "sss_1/agriculture-science/2.4",
+     "name": "Cropping Systems"
+    },
+    {
+     "id": "sss_1/agriculture-science/2.5",
+     "name": "Soil Conservation"
+    },
+    {
+     "id": "sss_1/agriculture-science/2.6",
+     "name": "Organic Farming"
+    }
+   ]
+  },
+  {
+   "name": "Agricultural Science Simple tools and farm Machinery",
+   "topics": [
+    {
+     "id": "sss_1/agriculture-science/3.1",
+     "name": "Simple Farm Tools"
+    },
+    {
+     "id": "sss_1/agriculture-science/3.2",
+     "name": "Maintenance of Simple Farm tools"
+    }
+   ]
+  },
+  {
+   "name": "Agricultural Science Agricultural Value chain",
+   "topics": [
+    {
+     "id": "sss_1/agriculture-science/4.1",
+     "name": "Agricultural Value Chain"
+    },
+    {
+     "id": "sss_1/agriculture-science/4.2",
+     "name": "Actors and stages in Agricultural Value chain"
+    },
+    {
+     "id": "sss_1/agriculture-science/4.3",
+     "name": "Opportunities, Challenges and Solution in Agricultural Value Chain"
+    }
+   ]
+  }
+ ]
+}

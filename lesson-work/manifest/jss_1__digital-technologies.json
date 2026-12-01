@@ -1,0 +1,162 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "Digital Technologies",
+ "slug": "digital-technologies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Basics of computing",
+   "topics": [
+    {
+     "id": "jss_1/digital-technologies/1.1",
+     "name": "Historical Development of Digital Devices"
+    },
+    {
+     "id": "jss_1/digital-technologies/1.2",
+     "name": "Career opportunities in IT"
+    },
+    {
+     "id": "jss_1/digital-technologies/1.3",
+     "name": "Basic Computer Hardware Components I"
+    },
+    {
+     "id": "jss_1/digital-technologies/1.4",
+     "name": "Basic Computer Hardware Components II: Storage Units"
+    }
+   ]
+  },
+  {
+   "name": "Basic computer operations",
+   "topics": [
+    {
+     "id": "jss_1/digital-technologies/2.1",
+     "name": "MS Word"
+    },
+    {
+     "id": "jss_1/digital-technologies/2.2",
+     "name": "MS PowerPoint"
+    },
+    {
+     "id": "jss_1/digital-technologies/2.3",
+     "name": "3D Modelling with Paint 3D"
+    },
+    {
+     "id": "jss_1/digital-technologies/2.4",
+     "name": "Data Processing"
+    }
+   ]
+  },
+  {
+   "name": "Basic computer communication network",
+   "topics": [
+    {
+     "id": "jss_1/digital-technologies/3.1",
+     "name": "Basic Computer communication"
+    },
+    {
+     "id": "jss_1/digital-technologies/3.2",
+     "name": "Basic Computer Network"
+    }
+   ]
+  },
+  {
+   "name": "Basic computer communication",
+   "topics": [
+    {
+     "id": "jss_1/digital-technologies/4.1",
+     "name": "Digital Media"
+    }
+   ]
+  },
+  {
+   "name": "Basic Computer Programming",
+   "topics": [
+    {
+     "id": "jss_1/digital-technologies/5.1",
+     "name": "Coding (Programming)"
+    },
+    {
+     "id": "jss_1/digital-technologies/5.2",
+     "name": "Basi Algorithm for creating programs (Block Coding)"
+    },
+    {
+     "id": "jss_1/digital-technologies/5.3",
+     "name": "Variables in Programming"
+    },
+    {
+     "id": "jss_1/digital-technologies/5.4",
+     "name": "Control with Conditions in programming"
+    },
+    {
+     "id": "jss_1/digital-technologies/5.5",
+     "name": "Loops in Programming"
+    },
+    {
+     "id": "jss_1/digital-technologies/5.6",
+     "name": "Game Development with Visual Programming"
+    }
+   ]
+  },
+  {
+   "name": "Robotics and Artificial Intelligence",
+   "topics": [
+    {
+     "id": "jss_1/digital-technologies/6.1",
+     "name": "Basics of Robotics"
+    },
+    {
+     "id": "jss_1/digital-technologies/6.2",
+     "name": "Artificial Intelligence (AI)"
+    }
+   ]
+  },
+  {
+   "name": "Online Safety",
+   "topics": [
+    {
+     "id": "jss_1/digital-technologies/7.1",
+     "name": "Internet Communication Practices"
+    },
+    {
+     "id": "jss_1/digital-technologies/7.2",
+     "name": "Spam"
+    },
+    {
+     "id": "jss_1/digital-technologies/7.3",
+     "name": "Online Safety Rules"
+    },
+    {
+     "id": "jss_1/digital-technologies/7.4",
+     "name": "Online Privacy and Security"
+    },
+    {
+     "id": "jss_1/digital-technologies/7.5",
+     "name": "Intellectual Property"
+    },
+    {
+     "id": "jss_1/digital-technologies/7.6",
+     "name": "Introduction to Graphic Design and Canva"
+    }
+   ]
+  },
+  {
+   "name": "DIGITAL TECHNOLOGY JSSI TOnline Safety",
+   "topics": [
+    {
+     "id": "jss_1/digital-technologies/8.1",
+     "name": "Safety and Security Features on Digital Devices"
+    }
+   ]
+  },
+  {
+   "name": "Computer wate Management",
+   "topics": [
+    {
+     "id": "jss_1/digital-technologies/9.1",
+     "name": "Management of e-Waste"
+    }
+   ]
+  }
+ ]
+}

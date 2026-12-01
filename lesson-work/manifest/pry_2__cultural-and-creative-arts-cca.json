@@ -1,0 +1,96 @@
+{
+ "cls": "pry_2",
+ "className": "Primary 2",
+ "subject": "Cultural and Creative Arts (CCA)",
+ "slug": "cultural-and-creative-arts-cca",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Arts and Crafts",
+   "topics": [
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/1.1",
+     "name": "Drawing simple objects"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/1.2",
+     "name": "Colouring Tools and Materials"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/1.3",
+     "name": "Cutting Patterns"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/1.4",
+     "name": "Craft Methods and Materials"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/1.5",
+     "name": "Functional Arts"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/1.6",
+     "name": "Paper Decorations"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/1.7",
+     "name": "Basic Shapes"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/1.8",
+     "name": "Lines"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/1.9",
+     "name": "Colouring"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/1.10",
+     "name": "Print"
+    }
+   ]
+  },
+  {
+   "name": "Culture and Traditions",
+   "topics": [
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/2.1",
+     "name": "Make Up"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/2.2",
+     "name": "Cultural Ceremonies in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Performing Arts and Entertainment",
+   "topics": [
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/3.1",
+     "name": "Writing the Musical Alphabets"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/3.2",
+     "name": "Traditional Songs"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/3.3",
+     "name": "Traditional Dance"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/3.4",
+     "name": "Storytelling"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/3.5",
+     "name": "Morals and Values"
+    },
+    {
+     "id": "pry_2/cultural-and-creative-arts-cca/3.6",
+     "name": "Playing Roles"
+    }
+   ]
+  }
+ ]
+}

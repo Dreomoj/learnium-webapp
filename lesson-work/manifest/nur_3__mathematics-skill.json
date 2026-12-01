@@ -1,0 +1,47 @@
+{
+ "cls": "nur_3",
+ "className": "Nursery 3",
+ "subject": "Mathematics Skill",
+ "slug": "mathematics-skill",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Number Work",
+   "topics": [
+    {
+     "id": "nur_3/mathematics-skill/1.1",
+     "name": "Counting 1 to 50"
+    },
+    {
+     "id": "nur_3/mathematics-skill/1.2",
+     "name": "Number before and after"
+    },
+    {
+     "id": "nur_3/mathematics-skill/1.3",
+     "name": "Simple addition with objects"
+    },
+    {
+     "id": "nur_3/mathematics-skill/1.4",
+     "name": "Simple subtraction with objects"
+    }
+   ]
+  },
+  {
+   "name": "Shapes and Measures",
+   "topics": [
+    {
+     "id": "nur_3/mathematics-skill/2.1",
+     "name": "Sorting by colour, shape and size"
+    },
+    {
+     "id": "nur_3/mathematics-skill/2.2",
+     "name": "Days of the week"
+    },
+    {
+     "id": "nur_3/mathematics-skill/2.3",
+     "name": "Money: naira coins and notes"
+    }
+   ]
+  }
+ ]
+}

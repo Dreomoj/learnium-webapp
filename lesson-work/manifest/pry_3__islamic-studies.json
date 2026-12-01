@@ -1,0 +1,79 @@
+{
+ "cls": "pry_3",
+ "className": "Primary 3",
+ "subject": "Islamic Studies",
+ "slug": "islamic-studies",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Arabic Alphabet",
+   "topics": [
+    {
+     "id": "pry_3/islamic-studies/1.1",
+     "name": "Revision"
+    }
+   ]
+  },
+  {
+   "name": "Our'An and Our'Anic Text",
+   "topics": [
+    {
+     "id": "pry_3/islamic-studies/2.1",
+     "name": "Suratul Kauthar showing"
+    }
+   ]
+  },
+  {
+   "name": "Tawhid",
+   "topics": [
+    {
+     "id": "pry_3/islamic-studies/3.1",
+     "name": "Asmaulahilhusna"
+    },
+    {
+     "id": "pry_3/islamic-studies/3.2",
+     "name": "Jinn and Shaytan"
+    }
+   ]
+  },
+  {
+   "name": "Fiqh",
+   "topics": [
+    {
+     "id": "pry_3/islamic-studies/4.1",
+     "name": "Salatul-Jumuah (Friday Prayer)"
+    }
+   ]
+  },
+  {
+   "name": "Sirah",
+   "topics": [
+    {
+     "id": "pry_3/islamic-studies/5.1",
+     "name": "Life of Prophet"
+    },
+    {
+     "id": "pry_3/islamic-studies/5.2",
+     "name": "Opposition"
+    },
+    {
+     "id": "pry_3/islamic-studies/5.3",
+     "name": "Hijrah of the Prophet Muhammad"
+    },
+    {
+     "id": "pry_3/islamic-studies/5.4",
+     "name": "Opposition by the Makkah unbelievers"
+    }
+   ]
+  },
+  {
+   "name": "Tahdhib",
+   "topics": [
+    {
+     "id": "pry_3/islamic-studies/6.1",
+     "name": "Importance of human relation"
+    }
+   ]
+  }
+ ]
+}

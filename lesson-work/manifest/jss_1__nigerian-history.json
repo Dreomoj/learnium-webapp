@@ -1,0 +1,46 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "Nigerian History",
+ "slug": "nigerian-history",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Concept of History",
+   "topics": [
+    {
+     "id": "jss_1/nigerian-history/1.1",
+     "name": "Meaning of History"
+    },
+    {
+     "id": "jss_1/nigerian-history/1.2",
+     "name": "Sources of History"
+    },
+    {
+     "id": "jss_1/nigerian-history/1.3",
+     "name": "Importance of History"
+    },
+    {
+     "id": "jss_1/nigerian-history/1.4",
+     "name": "The Nok Culture"
+    },
+    {
+     "id": "jss_1/nigerian-history/1.5",
+     "name": "Ile- Ife Civilisation"
+    },
+    {
+     "id": "jss_1/nigerian-history/1.6",
+     "name": "Benin Civilisation"
+    },
+    {
+     "id": "jss_1/nigerian-history/1.7",
+     "name": "Igbo-Ukwu Civilisation"
+    },
+    {
+     "id": "jss_1/nigerian-history/1.8",
+     "name": "Major Centralised States in Pre-colonial Nigeria"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "cls": "pry_1",
+ "className": "Primary 1",
+ "subject": "Christian Religious Studies",
+ "slug": "christian-religious-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "God's Goodness",
+   "topics": [
+    {
+     "id": "pry_1/christian-religious-studies/1.1",
+     "name": "God the Creator"
+    },
+    {
+     "id": "pry_1/christian-religious-studies/1.2",
+     "name": "God the Giver of Good Things"
+    },
+    {
+     "id": "pry_1/christian-religious-studies/1.3",
+     "name": "God's Gift of His Son"
+    }
+   ]
+  },
+  {
+   "name": "God Our Father",
+   "topics": [
+    {
+     "id": "pry_1/christian-religious-studies/2.1",
+     "name": "God is Our Father"
+    },
+    {
+     "id": "pry_1/christian-religious-studies/2.2",
+     "name": "Things we must do as children of God"
+    },
+    {
+     "id": "pry_1/christian-religious-studies/2.3",
+     "name": "Things we must do as children of God (contd.)"
+    },
+    {
+     "id": "pry_1/christian-religious-studies/2.4",
+     "name": "Discovering God through Jesus"
+    }
+   ]
+  },
+  {
+   "name": "Jesus Our Saviour, Brother and Friend",
+   "topics": [
+    {
+     "id": "pry_1/christian-religious-studies/3.1",
+     "name": "Jesus Our Saviour"
+    },
+    {
+     "id": "pry_1/christian-religious-studies/3.2",
+     "name": "Jesus calls Us Brothers, Sisters and Friends"
+    },
+    {
+     "id": "pry_1/christian-religious-studies/3.3",
+     "name": "Jesus Commands Us to Love"
+    },
+    {
+     "id": "pry_1/christian-religious-studies/3.4",
+     "name": "Jesus wants us to obey and keep God's Commandments"
+    }
+   ]
+  }
+ ]
+}

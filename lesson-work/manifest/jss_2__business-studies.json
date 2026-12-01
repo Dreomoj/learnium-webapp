@@ -1,0 +1,146 @@
+{
+ "cls": "jss_2",
+ "className": "JSS 2",
+ "subject": "Business Studies",
+ "slug": "business-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Fundame ntal business concepts, principles and practices",
+   "topics": [
+    {
+     "id": "jss_2/business-studies/1.1",
+     "name": "Consumer Rights and Responsibilities"
+    },
+    {
+     "id": "jss_2/business-studies/1.2",
+     "name": "Shopping Tips Stude"
+    },
+    {
+     "id": "jss_2/business-studies/1.3",
+     "name": "Trade"
+    },
+    {
+     "id": "jss_2/business-studies/1.4",
+     "name": "Market"
+    },
+    {
+     "id": "jss_2/business-studies/1.5",
+     "name": "Consumer Market and Society"
+    },
+    {
+     "id": "jss_2/business-studies/1.6",
+     "name": "Financial Institutions"
+    },
+    {
+     "id": "jss_2/business-studies/1.7",
+     "name": "Banking Services"
+    },
+    {
+     "id": "jss_2/business-studies/1.8",
+     "name": "Deposit Insurance"
+    }
+   ]
+  },
+  {
+   "name": "Fundamental busine ss concepts, principles, practices",
+   "topics": [
+    {
+     "id": "jss_2/business-studies/2.1",
+     "name": "Distribution"
+    }
+   ]
+  },
+  {
+   "name": "Ethical values and social responsibilities in business practices",
+   "topics": [
+    {
+     "id": "jss_2/business-studies/3.1",
+     "name": "Corporate Social Responsibility"
+    }
+   ]
+  },
+  {
+   "name": "Principles and Practices of Marketing",
+   "topics": [
+    {
+     "id": "jss_2/business-studies/4.1",
+     "name": "SKILLS AND VALUES s should be Green Knowledge Collaboration as Marketing"
+    },
+    {
+     "id": "jss_2/business-studies/4.2",
+     "name": "Promotional Mix"
+    },
+    {
+     "id": "jss_2/business-studies/4.3",
+     "name": "E - commerce"
+    }
+   ]
+  },
+  {
+   "name": "Effective office practice",
+   "topics": [
+    {
+     "id": "jss_2/business-studies/5.1",
+     "name": "Office Correspondence"
+    },
+    {
+     "id": "jss_2/business-studies/5.2",
+     "name": "Office Documents"
+    },
+    {
+     "id": "jss_2/business-studies/5.3",
+     "name": "Gathering and Analysing Data"
+    }
+   ]
+  },
+  {
+   "name": "Effective office practices",
+   "topics": [
+    {
+     "id": "jss_2/business-studies/6.1",
+     "name": "Sharing, sho Storing and Disposing Information"
+    }
+   ]
+  },
+  {
+   "name": "Principles and practices of book - keeping",
+   "topics": [
+    {
+     "id": "jss_2/business-studies/7.1",
+     "name": "Ledger Entries"
+    },
+    {
+     "id": "jss_2/business-studies/7.2",
+     "name": "Petty Cash Book"
+    },
+    {
+     "id": "jss_2/business-studies/7.3",
+     "name": "Cask Book"
+    }
+   ]
+  },
+  {
+   "name": "Basic concepts of taxation",
+   "topics": [
+    {
+     "id": "jss_2/business-studies/8.1",
+     "name": "Principles of Taxation"
+    },
+    {
+     "id": "jss_2/business-studies/8.2",
+     "name": "Tax Evasion and Avoidance"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurial skills for starting and growing a business",
+   "topics": [
+    {
+     "id": "jss_2/business-studies/9.1",
+     "name": "Developing a Business Plan"
+    }
+   ]
+  }
+ ]
+}

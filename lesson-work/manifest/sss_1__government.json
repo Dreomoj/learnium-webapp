@@ -1,0 +1,191 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Government",
+ "slug": "government",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Topics",
+   "topics": [
+    {
+     "id": "sss_1/government/1.1",
+     "name": "Government"
+    }
+   ]
+  },
+  {
+   "name": "Political Concepts and Principles S",
+   "topics": [
+    {
+     "id": "sss_1/government/2.1",
+     "name": "Government as a process/ academic field of study"
+    },
+    {
+     "id": "sss_1/government/2.2",
+     "name": "Authority"
+    },
+    {
+     "id": "sss_1/government/2.3",
+     "name": "Economic system: Feudalism"
+    },
+    {
+     "id": "sss_1/government/2.4",
+     "name": "Economic system: Capitalism"
+    },
+    {
+     "id": "sss_1/government/2.5",
+     "name": "Economic system: Socialism"
+    },
+    {
+     "id": "sss_1/government/2.6",
+     "name": "Political system: Fascism"
+    },
+    {
+     "id": "sss_1/government/2.7",
+     "name": "Totalitarianism"
+    },
+    {
+     "id": "sss_1/government/2.8",
+     "name": "Types/forms/ systems of government ( Federalism)"
+    },
+    {
+     "id": "sss_1/government/2.9",
+     "name": "Types/forms/ systems of government ( Confederalism)"
+    },
+    {
+     "id": "sss_1/government/2.10",
+     "name": "Types/forms/ systems of government ( Monarchy)"
+    },
+    {
+     "id": "sss_1/government/2.11",
+     "name": "Types/forms/ systems of governme nt ( Republicanism)"
+    },
+    {
+     "id": "sss_1/government/2.12",
+     "name": "Types/forms / systems of government ( Presidential)"
+    },
+    {
+     "id": "sss_1/government/2.13",
+     "name": "Types/forms/ systems of government ( Parliamentary)"
+    },
+    {
+     "id": "sss_1/government/2.14",
+     "name": "Structure and organization of government (executive)"
+    },
+    {
+     "id": "sss_1/government/2.15",
+     "name": "Structure and organization of government (legislature)"
+    },
+    {
+     "id": "sss_1/government/2.16",
+     "name": "Separation of power"
+    },
+    {
+     "id": "sss_1/government/2.17",
+     "name": "Representative government"
+    },
+    {
+     "id": "sss_1/government/2.18",
+     "name": "Centralization and Decentralisation"
+    },
+    {
+     "id": "sss_1/government/2.19",
+     "name": "Delegated legislation"
+    },
+    {
+     "id": "sss_1/government/2.20",
+     "name": "Constitutions"
+    },
+    {
+     "id": "sss_1/government/2.21",
+     "name": "Constitutionalism"
+    },
+    {
+     "id": "sss_1/government/2.22",
+     "name": "Fundamental Human Right s"
+    },
+    {
+     "id": "sss_1/government/2.23",
+     "name": "Political Partici pation"
+    },
+    {
+     "id": "sss_1/government/2.24",
+     "name": "Citizenship"
+    },
+    {
+     "id": "sss_1/government/2.25",
+     "name": "Basic Principles of government (rule of law)"
+    },
+    {
+     "id": "sss_1/government/2.26",
+     "name": "Political culture and political socialization"
+    }
+   ]
+  },
+  {
+   "name": "Political Concepts and Principles S S S",
+   "topics": [
+    {
+     "id": "sss_1/government/3.1",
+     "name": "Power"
+    },
+    {
+     "id": "sss_1/government/3.2",
+     "name": "Sovereignty"
+    },
+    {
+     "id": "sss_1/government/3.3",
+     "name": "Democracy"
+    },
+    {
+     "id": "sss_1/government/3.4",
+     "name": "Economic system: Communism"
+    },
+    {
+     "id": "sss_1/government/3.5",
+     "name": "Political System: Oligarchy"
+    },
+    {
+     "id": "sss_1/government/3.6",
+     "name": "Types/forms/ s y stems of government ( Unitary)"
+    }
+   ]
+  },
+  {
+   "name": "Th eme: Political C oncepts and Principles S",
+   "topics": [
+    {
+     "id": "sss_1/government/4.1",
+     "name": "Legitimacy"
+    }
+   ]
+  },
+  {
+   "name": "Political Concepts and Principles S S 1",
+   "topics": [
+    {
+     "id": "sss_1/government/5.1",
+     "name": "Economic systems: Communalism"
+    }
+   ]
+  },
+  {
+   "name": "Political Parties, Pressure Groups, and Elections S 1",
+   "topics": [
+    {
+     "id": "sss_1/government/6.1",
+     "name": "Political Parties"
+    },
+    {
+     "id": "sss_1/government/6.2",
+     "name": "Party system"
+    },
+    {
+     "id": "sss_1/government/6.3",
+     "name": "Pressure group"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "cls": "pry_4",
+ "className": "Primary 4",
+ "subject": "Cultural and Creative Arts (CCA)",
+ "slug": "cultural-and-creative-arts-cca",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Arts and Crafts",
+   "topics": [
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/1.1",
+     "name": "Art"
+    },
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/1.2",
+     "name": "Nigerian Arts"
+    },
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/1.3",
+     "name": "Printing"
+    },
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/1.4",
+     "name": "Modelling"
+    },
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/1.5",
+     "name": "Crafts and Design"
+    }
+   ]
+  },
+  {
+   "name": "Art and Crafts",
+   "topics": [
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/2.1",
+     "name": "Drawing"
+    },
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/2.2",
+     "name": "Art tools and Equipment"
+    }
+   ]
+  },
+  {
+   "name": "Visual Arts",
+   "topics": [
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/3.1",
+     "name": "Elements of Arts"
+    },
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/3.2",
+     "name": "Principle of Design"
+    }
+   ]
+  },
+  {
+   "name": "Performing Arts and Entertainment",
+   "topics": [
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/4.1",
+     "name": "Musical Instruments and Sounds"
+    },
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/4.2",
+     "name": "Music"
+    },
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/4.3",
+     "name": "Introduction to Dance"
+    },
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/4.4",
+     "name": "Drama"
+    }
+   ]
+  },
+  {
+   "name": "Culture and Tradition",
+   "topics": [
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/5.1",
+     "name": "Culture"
+    },
+    {
+     "id": "pry_4/cultural-and-creative-arts-cca/5.2",
+     "name": "Cultural Values in a Child"
+    }
+   ]
+  }
+ ]
+}

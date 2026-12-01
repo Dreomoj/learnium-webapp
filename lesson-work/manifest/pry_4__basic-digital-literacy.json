@@ -1,0 +1,120 @@
+{
+ "cls": "pry_4",
+ "className": "Primary 4",
+ "subject": "Basic Digital Literacy",
+ "slug": "basic-digital-literacy",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Basics of Computing",
+   "topics": [
+    {
+     "id": "pry_4/basic-digital-literacy/1.1",
+     "name": "Digital Devices"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/1.2",
+     "name": "History of digital devices"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/1.3",
+     "name": "Parts of digital devices"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/1.4",
+     "name": "Peripheral devices"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/1.5",
+     "name": "Input Devices"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/1.6",
+     "name": "Coding with Scratch"
+    }
+   ]
+  },
+  {
+   "name": "Basic of comput ing",
+   "topics": [
+    {
+     "id": "pry_4/basic-digital-literacy/2.1",
+     "name": "Output Devices"
+    }
+   ]
+  },
+  {
+   "name": "Basics Computer Operation",
+   "topics": [
+    {
+     "id": "pry_4/basic-digital-literacy/3.1",
+     "name": "Interface Customisation"
+    }
+   ]
+  },
+  {
+   "name": "Basic computer operations",
+   "topics": [
+    {
+     "id": "pry_4/basic-digital-literacy/4.1",
+     "name": "File Management"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/4.2",
+     "name": "Digital Content Creation"
+    }
+   ]
+  },
+  {
+   "name": "Online Safety",
+   "topics": [
+    {
+     "id": "pry_4/basic-digital-literacy/5.1",
+     "name": "Safety and protection"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/5.2",
+     "name": "Safe Internet Use"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/5.3",
+     "name": "Phishing"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/5.4",
+     "name": "Cyberbullying"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/5.5",
+     "name": "Inclusivity in digital content creation"
+    }
+   ]
+  },
+  {
+   "name": "Basic Computer Programming",
+   "topics": [
+    {
+     "id": "pry_4/basic-digital-literacy/6.1",
+     "name": "Sketch with Block Coding (Using Scratch)"
+    }
+   ]
+  },
+  {
+   "name": "Robotics and Artificial Intelligence",
+   "topics": [
+    {
+     "id": "pry_4/basic-digital-literacy/7.1",
+     "name": "Robotics"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/7.2",
+     "name": "Game Development with Pictoblox"
+    },
+    {
+     "id": "pry_4/basic-digital-literacy/7.3",
+     "name": "Artificial Intelligence (AI)"
+    }
+   ]
+  }
+ ]
+}

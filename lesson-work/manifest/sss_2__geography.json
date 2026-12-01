@@ -1,0 +1,105 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Geography",
+ "slug": "geography",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Fieldwork and Spatial Data A nalysis",
+   "topics": [
+    {
+     "id": "sss_2/geography/1.1",
+     "name": "Physical and Cultural F eatures"
+    },
+    {
+     "id": "sss_2/geography/1.2",
+     "name": "Representati on of Relief F orms"
+    },
+    {
+     "id": "sss_2/geography/1.3",
+     "name": "Map Reduction and Enlargement"
+    }
+   ]
+  },
+  {
+   "name": "Nigeria ' s Resources and Sustainable Development",
+   "topics": [
+    {
+     "id": "sss_2/geography/2.1",
+     "name": "Relief and Drainage of Nigeria"
+    },
+    {
+     "id": "sss_2/geography/2.2",
+     "name": "Climate and Vegetation of Nigeria"
+    },
+    {
+     "id": "sss_2/geography/2.3",
+     "name": "Crude Oil and Natural Gas Resources of Nigeria"
+    },
+    {
+     "id": "sss_2/geography/2.4",
+     "name": "Agricultural Resources of Nigeria"
+    },
+    {
+     "id": "sss_2/geography/2.5",
+     "name": "Solid Mineral Resources of Nigeria: Tin, Coal, Gold, Limestone, Iron Ore"
+    },
+    {
+     "id": "sss_2/geography/2.6",
+     "name": "Forest Resources of Nigeria"
+    },
+    {
+     "id": "sss_2/geography/2.7",
+     "name": "Water Resources in Nigeria: Rivers, Lakes"
+    }
+   ]
+  },
+  {
+   "name": "Earth Systems and Environmental Responsibility",
+   "topics": [
+    {
+     "id": "sss_2/geography/3.1",
+     "name": "Components of the Earth"
+    },
+    {
+     "id": "sss_2/geography/3.2",
+     "name": "Rocks"
+    },
+    {
+     "id": "sss_2/geography/3.3",
+     "name": "Mountains"
+    },
+    {
+     "id": "sss_2/geography/3.4",
+     "name": "Lowlands"
+    },
+    {
+     "id": "sss_2/geography/3.5",
+     "name": "Earth ' s External Processes and Landform Development (River Action)"
+    },
+    {
+     "id": "sss_2/geography/3.6",
+     "name": "Earth ' s External Processes and Landform Development (Wind Activities)"
+    },
+    {
+     "id": "sss_2/geography/3.7",
+     "name": "Earth ' s External Processes and Landform Development (Wave Action)"
+    }
+   ]
+  },
+  {
+   "name": "Map Skills and Geospatial Technologies",
+   "topics": [
+    {
+     "id": "sss_2/geography/4.1",
+     "name": "Components of Geographic Information Systems ( GIS)"
+    },
+    {
+     "id": "sss_2/geography/4.2",
+     "name": "Remote Sensing"
+    }
+   ]
+  }
+ ]
+}

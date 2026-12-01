@@ -1,0 +1,133 @@
+{
+ "cls": "pry_5",
+ "className": "Primary 5",
+ "subject": "Mathematics",
+ "slug": "mathematics",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Numbers an d Numeration Prima ry 5",
+   "topics": [
+    {
+     "id": "pry_5/mathematics/1.1",
+     "name": "Whole Numbers"
+    }
+   ]
+  },
+  {
+   "name": "Numbers and Numeration",
+   "topics": [
+    {
+     "id": "pry_5/mathematics/2.1",
+     "name": "Whole Numbers"
+    },
+    {
+     "id": "pry_5/mathematics/2.2",
+     "name": "Fractions"
+    }
+   ]
+  },
+  {
+   "name": "Basic Operations",
+   "topics": [
+    {
+     "id": "pry_5/mathematics/3.1",
+     "name": "Addition and Subtraction"
+    },
+    {
+     "id": "pry_5/mathematics/3.2",
+     "name": "Multiplication"
+    },
+    {
+     "id": "pry_5/mathematics/3.3",
+     "name": "Mathematical symbols such as: <"
+    }
+   ]
+  },
+  {
+   "name": "Basic Operation",
+   "topics": [
+    {
+     "id": "pry_5/mathematics/4.1",
+     "name": "Division"
+    }
+   ]
+  },
+  {
+   "name": "Algebraic Processes",
+   "topics": [
+    {
+     "id": "pry_5/mathematics/5.1",
+     "name": "Open sentences"
+    }
+   ]
+  },
+  {
+   "name": "Measurement a nd Geometry",
+   "topics": [
+    {
+     "id": "pry_5/mathematics/6.1",
+     "name": "Circle"
+    },
+    {
+     "id": "pry_5/mathematics/6.2",
+     "name": "Length 1"
+    },
+    {
+     "id": "pry_5/mathematics/6.3",
+     "name": "Length 2"
+    },
+    {
+     "id": "pry_5/mathematics/6.4",
+     "name": "Weight"
+    },
+    {
+     "id": "pry_5/mathematics/6.5",
+     "name": "Time and Speed"
+    },
+    {
+     "id": "pry_5/mathematics/6.6",
+     "name": "Temperature"
+    },
+    {
+     "id": "pry_5/mathematics/6.7",
+     "name": "Structure of Earth"
+    },
+    {
+     "id": "pry_5/mathematics/6.8",
+     "name": "Volume"
+    },
+    {
+     "id": "pry_5/mathematics/6.9",
+     "name": "Plane Shapes"
+    },
+    {
+     "id": "pry_5/mathematics/6.10",
+     "name": "Area"
+    }
+   ]
+  },
+  {
+   "name": "Mensuration a nd Geometry",
+   "topics": [
+    {
+     "id": "pry_5/mathematics/7.1",
+     "name": "Capacity"
+    },
+    {
+     "id": "pry_5/mathematics/7.2",
+     "name": "Money"
+    }
+   ]
+  },
+  {
+   "name": "Everyday Statistics",
+   "topics": [
+    {
+     "id": "pry_5/mathematics/8.1",
+     "name": "Basic Statistics"
+    }
+   ]
+  }
+ ]
+}

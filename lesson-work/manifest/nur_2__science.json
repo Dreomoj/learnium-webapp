@@ -1,0 +1,39 @@
+{
+ "cls": "nur_2",
+ "className": "Nursery 2",
+ "subject": "Science",
+ "slug": "science",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Living Things",
+   "topics": [
+    {
+     "id": "nur_2/science/1.1",
+     "name": "Pets and farm animals"
+    },
+    {
+     "id": "nur_2/science/1.2",
+     "name": "Parts of a plant"
+    },
+    {
+     "id": "nur_2/science/1.3",
+     "name": "Fruits and vegetables"
+    }
+   ]
+  },
+  {
+   "name": "Our World",
+   "topics": [
+    {
+     "id": "nur_2/science/2.1",
+     "name": "Weather: sunny, rainy, windy"
+    },
+    {
+     "id": "nur_2/science/2.2",
+     "name": "Things that float and sink"
+    }
+   ]
+  }
+ ]
+}

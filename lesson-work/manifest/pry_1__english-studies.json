@@ -1,0 +1,121 @@
+{
+ "cls": "pry_1",
+ "className": "Primary 1",
+ "subject": "English Studies",
+ "slug": "english-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Pre-Reading Skills",
+   "topics": [
+    {
+     "id": "pry_1/english-studies/1.1",
+     "name": "Phonemic awareness (Identifying sounds)"
+    },
+    {
+     "id": "pry_1/english-studies/1.2",
+     "name": "Phonemic Awareness (Songs and Rhymes)"
+    },
+    {
+     "id": "pry_1/english-studies/1.3",
+     "name": "Phonological awareness"
+    },
+    {
+     "id": "pry_1/english-studies/1.4",
+     "name": "Phonological Awareness (Sounds of animals)"
+    },
+    {
+     "id": "pry_1/english-studies/1.5",
+     "name": "Sound clusters"
+    },
+    {
+     "id": "pry_1/english-studies/1.6",
+     "name": "Phonological Awareness (Syllable and word structure)"
+    },
+    {
+     "id": "pry_1/english-studies/1.7",
+     "name": "Concept of Print"
+    },
+    {
+     "id": "pry_1/english-studies/1.8",
+     "name": "Guided Reading"
+    },
+    {
+     "id": "pry_1/english-studies/1.9",
+     "name": "Comprehension"
+    }
+   ]
+  },
+  {
+   "name": "Reading",
+   "topics": [
+    {
+     "id": "pry_1/english-studies/2.1",
+     "name": "Identification of common Objects"
+    },
+    {
+     "id": "pry_1/english-studies/2.2",
+     "name": "Common signs and symbols"
+    }
+   ]
+  },
+  {
+   "name": "Listening and Speaking",
+   "topics": [
+    {
+     "id": "pry_1/english-studies/3.1",
+     "name": "Songs and Rhymes"
+    },
+    {
+     "id": "pry_1/english-studies/3.2",
+     "name": "Simple Commands"
+    },
+    {
+     "id": "pry_1/english-studies/3.3",
+     "name": "Making Polite Requests"
+    },
+    {
+     "id": "pry_1/english-studies/3.4",
+     "name": "Introduction of self and others"
+    },
+    {
+     "id": "pry_1/english-studies/3.5",
+     "name": "Common Greetings"
+    },
+    {
+     "id": "pry_1/english-studies/3.6",
+     "name": "Retelling Stories"
+    },
+    {
+     "id": "pry_1/english-studies/3.7",
+     "name": "Introducing Simple Verbs"
+    },
+    {
+     "id": "pry_1/english-studies/3.8",
+     "name": "Introducing Nouns and Pronouns"
+    },
+    {
+     "id": "pry_1/english-studies/3.9",
+     "name": "Indicating Singular/Plural forms"
+    },
+    {
+     "id": "pry_1/english-studies/3.10",
+     "name": "Use of Articles \"A\" and \"An\""
+    }
+   ]
+  },
+  {
+   "name": "Writing",
+   "topics": [
+    {
+     "id": "pry_1/english-studies/4.1",
+     "name": "Writing of Letters (A - Z)"
+    },
+    {
+     "id": "pry_1/english-studies/4.2",
+     "name": "Handwriting"
+    }
+   ]
+  }
+ ]
+}

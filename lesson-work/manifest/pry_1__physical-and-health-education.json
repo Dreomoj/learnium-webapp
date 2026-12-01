@@ -1,0 +1,75 @@
+{
+ "cls": "pry_1",
+ "className": "Primary 1",
+ "subject": "Physical and Health Education",
+ "slug": "physical-and-health-education",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Motor Skills Development",
+   "topics": [
+    {
+     "id": "pry_1/physical-and-health-education/1.1",
+     "name": "Moving Our Body Parts 1"
+    },
+    {
+     "id": "pry_1/physical-and-health-education/1.2",
+     "name": "Moving Our Body Parts 2"
+    }
+   ]
+  },
+  {
+   "name": "Athletics",
+   "topics": [
+    {
+     "id": "pry_1/physical-and-health-education/2.1",
+     "name": "Running (50 metres dash)"
+    }
+   ]
+  },
+  {
+   "name": "Aquatic Sports",
+   "topics": [
+    {
+     "id": "pry_1/physical-and-health-education/3.1",
+     "name": "Swimming"
+    }
+   ]
+  },
+  {
+   "name": "Games",
+   "topics": [
+    {
+     "id": "pry_1/physical-and-health-education/4.1",
+     "name": "Local Games"
+    }
+   ]
+  },
+  {
+   "name": "Health and Wellness",
+   "topics": [
+    {
+     "id": "pry_1/physical-and-health-education/5.1",
+     "name": "Toilet Hygiene"
+    },
+    {
+     "id": "pry_1/physical-and-health-education/5.2",
+     "name": "Health and Hygiene"
+    }
+   ]
+  },
+  {
+   "name": "Safety and Emergency Preparedness",
+   "topics": [
+    {
+     "id": "pry_1/physical-and-health-education/6.1",
+     "name": "First aid"
+    },
+    {
+     "id": "pry_1/physical-and-health-education/6.2",
+     "name": "Road Signs and Symbols"
+    }
+   ]
+  }
+ ]
+}

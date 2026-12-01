@@ -1,0 +1,145 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Economics",
+ "slug": "economics",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Principles of Economics",
+   "topics": [
+    {
+     "id": "sss_2/economics/1.1",
+     "name": "Basic Economic Tools"
+    },
+    {
+     "id": "sss_2/economics/1.2",
+     "name": "Economic Systems"
+    },
+    {
+     "id": "sss_2/economics/1.3",
+     "name": "Comparative Economic Systems"
+    },
+    {
+     "id": "sss_2/economics/1.4",
+     "name": "Production"
+    }
+   ]
+  },
+  {
+   "name": "Principles Economics",
+   "topics": [
+    {
+     "id": "sss_2/economics/2.1",
+     "name": "Theory of Cost and Revenue"
+    }
+   ]
+  },
+  {
+   "name": "Government Economic policies/reforms",
+   "topics": [
+    {
+     "id": "sss_2/economics/3.1",
+     "name": "Government Policy"
+    },
+    {
+     "id": "sss_2/economics/3.2",
+     "name": "Budget a nd National Income"
+    },
+    {
+     "id": "sss_2/economics/3.3",
+     "name": "National Income"
+    },
+    {
+     "id": "sss_2/economics/3.4",
+     "name": "Contemporary Economic Reforms"
+    }
+   ]
+  },
+  {
+   "name": "Financial institutions",
+   "topics": [
+    {
+     "id": "sss_2/economics/4.1",
+     "name": "Money"
+    },
+    {
+     "id": "sss_2/economics/4.2",
+     "name": "Savings"
+    },
+    {
+     "id": "sss_2/economics/4.3",
+     "name": "Inflation & Deflation"
+    },
+    {
+     "id": "sss_2/economics/4.4",
+     "name": "Financial Institutions"
+    },
+    {
+     "id": "sss_2/economics/4.5",
+     "name": "Insura n ce"
+    },
+    {
+     "id": "sss_2/economics/4.6",
+     "name": "Fin anci al s Regulatory Agencies"
+    }
+   ]
+  },
+  {
+   "name": "Introduction to macro - economic issues",
+   "topics": [
+    {
+     "id": "sss_2/economics/5.1",
+     "name": "Unemplo yme nt sable"
+    },
+    {
+     "id": "sss_2/economics/5.2",
+     "name": "International Trade"
+    },
+    {
+     "id": "sss_2/economics/5.3",
+     "name": "Bal ance of Payment"
+    }
+   ]
+  },
+  {
+   "name": "Introduction to macro - economic issues S",
+   "topics": [
+    {
+     "id": "sss_2/economics/6.1",
+     "name": "Industry sho"
+    }
+   ]
+  },
+  {
+   "name": "Theory of demand and supply",
+   "topics": [
+    {
+     "id": "sss_2/economics/7.1",
+     "name": "Demand and Supply"
+    }
+   ]
+  },
+  {
+   "name": "Theory of supply and demand",
+   "topics": [
+    {
+     "id": "sss_2/economics/8.1",
+     "name": "Market S Structure"
+    },
+    {
+     "id": "sss_2/economics/8.2",
+     "name": "Capital Market"
+    },
+    {
+     "id": "sss_2/economics/8.3",
+     "name": "Consumer Behavior"
+    },
+    {
+     "id": "sss_2/economics/8.4",
+     "name": "Application of ICT Too ls in Analyzing Data"
+    }
+   ]
+  }
+ ]
+}

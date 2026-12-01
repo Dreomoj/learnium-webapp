@@ -1,0 +1,142 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Visual Arts",
+ "slug": "visual-arts",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Fundamentals of Visual Arts S",
+   "topics": [
+    {
+     "id": "sss_1/visual-arts/1.1",
+     "name": "Introduction to Visual Arts"
+    },
+    {
+     "id": "sss_1/visual-arts/1.2",
+     "name": "Introduction to Different Artforms"
+    }
+   ]
+  },
+  {
+   "name": "Fundamentals of Visual Arts",
+   "topics": [
+    {
+     "id": "sss_1/visual-arts/2.1",
+     "name": "Elements and Principles of Art and Design"
+    },
+    {
+     "id": "sss_1/visual-arts/2.2",
+     "name": "Introduction to Drawing"
+    },
+    {
+     "id": "sss_1/visual-arts/2.3",
+     "name": "Manual Art Portfolio"
+    },
+    {
+     "id": "sss_1/visual-arts/2.4",
+     "name": "Traditional Nigerian Motifs and Contemporary Symbols in Art and Design Concepts"
+    }
+   ]
+  },
+  {
+   "name": "Materials and tools",
+   "topics": [
+    {
+     "id": "sss_1/visual-arts/3.1",
+     "name": "Art Materials, Tools and Equipment"
+    },
+    {
+     "id": "sss_1/visual-arts/3.2",
+     "name": "Safety in the Art Studio"
+    }
+   ]
+  },
+  {
+   "name": "Improvisation",
+   "topics": [
+    {
+     "id": "sss_1/visual-arts/4.1",
+     "name": "Improvisation Techniques"
+    }
+   ]
+  },
+  {
+   "name": "Terminologies and Techniques",
+   "topics": [
+    {
+     "id": "sss_1/visual-arts/5.1",
+     "name": "Visual Art Terminologies"
+    },
+    {
+     "id": "sss_1/visual-arts/5.2",
+     "name": "Art Techniques"
+    }
+   ]
+  },
+  {
+   "name": "Artistic principles",
+   "topics": [
+    {
+     "id": "sss_1/visual-arts/6.1",
+     "name": "Introduction to Principles of Perspectives"
+    },
+    {
+     "id": "sss_1/visual-arts/6.2",
+     "name": "Introduction to Colour and Colour Relationships"
+    }
+   ]
+  },
+  {
+   "name": "Figurative and non - figurative art",
+   "topics": [
+    {
+     "id": "sss_1/visual-arts/7.1",
+     "name": "Nature/Life Study"
+    },
+    {
+     "id": "sss_1/visual-arts/7.2",
+     "name": "Abstract Art"
+    }
+   ]
+  },
+  {
+   "name": "Indigenous and global art",
+   "topics": [
+    {
+     "id": "sss_1/visual-arts/8.1",
+     "name": "Indigenous Nigerian Artforms"
+    },
+    {
+     "id": "sss_1/visual-arts/8.2",
+     "name": "Global Artforms"
+    },
+    {
+     "id": "sss_1/visual-arts/8.3",
+     "name": "Museum and Gallery"
+    },
+    {
+     "id": "sss_1/visual-arts/8.4",
+     "name": "Famous Traditional Nigerian and Foreign Artists"
+    },
+    {
+     "id": "sss_1/visual-arts/8.5",
+     "name": "Famous Contemporary Nigerian and Foreign Artists"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurship",
+   "topics": [
+    {
+     "id": "sss_1/visual-arts/9.1",
+     "name": "Careers in visual Arts"
+    },
+    {
+     "id": "sss_1/visual-arts/9.2",
+     "name": "Entrepreneurship Skills and Process"
+    }
+   ]
+  }
+ ]
+}

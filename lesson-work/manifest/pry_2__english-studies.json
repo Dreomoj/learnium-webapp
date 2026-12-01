@@ -1,0 +1,83 @@
+{
+ "cls": "pry_2",
+ "className": "Primary 2",
+ "subject": "English Studies",
+ "slug": "english-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Reading",
+   "topics": [
+    {
+     "id": "pry_2/english-studies/1.1",
+     "name": "Fluency"
+    },
+    {
+     "id": "pry_2/english-studies/1.2",
+     "name": "Comprehension"
+    },
+    {
+     "id": "pry_2/english-studies/1.3",
+     "name": "Reading Comprehension (Informational texts)"
+    },
+    {
+     "id": "pry_2/english-studies/1.4",
+     "name": "Vocabulary Development"
+    },
+    {
+     "id": "pry_2/english-studies/1.5",
+     "name": "Registers"
+    }
+   ]
+  },
+  {
+   "name": "Listening and Speaking",
+   "topics": [
+    {
+     "id": "pry_2/english-studies/2.1",
+     "name": "Oral Comprehension"
+    },
+    {
+     "id": "pry_2/english-studies/2.2",
+     "name": "Introducing Individuals"
+    },
+    {
+     "id": "pry_2/english-studies/2.3",
+     "name": "Vowel Sound: Aural Discrimination"
+    },
+    {
+     "id": "pry_2/english-studies/2.4",
+     "name": "Introducing Adjectives and Adverbs"
+    },
+    {
+     "id": "pry_2/english-studies/2.5",
+     "name": "Use of Regular and Irregular Plurals of nouns"
+    },
+    {
+     "id": "pry_2/english-studies/2.6",
+     "name": "Simple Present and Past Tense of Common Verbs"
+    },
+    {
+     "id": "pry_2/english-studies/2.7",
+     "name": "Correct Use of Apostrophe in Possessives"
+    },
+    {
+     "id": "pry_2/english-studies/2.8",
+     "name": "Using the Present and Past Continuous Tenses"
+    },
+    {
+     "id": "pry_2/english-studies/2.9",
+     "name": "Sentence Formation"
+    },
+    {
+     "id": "pry_2/english-studies/2.10",
+     "name": "Punctuation Marks"
+    },
+    {
+     "id": "pry_2/english-studies/2.11",
+     "name": "Handwriting"
+    }
+   ]
+  }
+ ]
+}

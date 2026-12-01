@@ -1,0 +1,124 @@
+{
+ "cls": "pry_4",
+ "className": "Primary 4",
+ "subject": "Islamic Studies",
+ "slug": "islamic-studies",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Qur'An and Qur'Anic Text",
+   "topics": [
+    {
+     "id": "pry_4/islamic-studies/1.1",
+     "name": "Revision of Suratul"
+    },
+    {
+     "id": "pry_4/islamic-studies/1.2",
+     "name": "Our'an Suratul-Fil"
+    },
+    {
+     "id": "pry_4/islamic-studies/1.3",
+     "name": "Suratul Humazah"
+    },
+    {
+     "id": "pry_4/islamic-studies/1.4",
+     "name": "SuratulDuna. Duha under"
+    },
+    {
+     "id": "pry_4/islamic-studies/1.5",
+     "name": "Reading of the Arabic text of Surah al-Ikhlas"
+    }
+   ]
+  },
+  {
+   "name": "Hadith",
+   "topics": [
+    {
+     "id": "pry_4/islamic-studies/2.1",
+     "name": "Definition"
+    },
+    {
+     "id": "pry_4/islamic-studies/2.2",
+     "name": "Hadith No. 5"
+    },
+    {
+     "id": "pry_4/islamic-studies/2.3",
+     "name": "Hadith No. 11"
+    },
+    {
+     "id": "pry_4/islamic-studies/2.4",
+     "name": "Hadith No. 18 of An-Nawawi"
+    }
+   ]
+  },
+  {
+   "name": "Tawhid",
+   "topics": [
+    {
+     "id": "pry_4/islamic-studies/3.1",
+     "name": "Definition of Shirk"
+    },
+    {
+     "id": "pry_4/islamic-studies/3.2",
+     "name": "Belief in Angels and their"
+    },
+    {
+     "id": "pry_4/islamic-studies/3.3",
+     "name": "The Glorious"
+    },
+    {
+     "id": "pry_4/islamic-studies/3.4",
+     "name": "Asmaaullahil who withhold the Husna 2135"
+    }
+   ]
+  },
+  {
+   "name": "Fiqh",
+   "topics": [
+    {
+     "id": "pry_4/islamic-studies/4.1",
+     "name": "Fara'id"
+    }
+   ]
+  },
+  {
+   "name": "Fioh",
+   "topics": [
+    {
+     "id": "pry_4/islamic-studies/5.1",
+     "name": "Fara'id, mat for Sunan and demonstration"
+    },
+    {
+     "id": "pry_4/islamic-studies/5.2",
+     "name": "Tayammum"
+    },
+    {
+     "id": "pry_4/islamic-studies/5.3",
+     "name": "As-Sawn (Fasting)"
+    }
+   ]
+  },
+  {
+   "name": "Sirah",
+   "topics": [
+    {
+     "id": "pry_4/islamic-studies/6.1",
+     "name": "Islam"
+    }
+   ]
+  },
+  {
+   "name": "Tahdhib",
+   "topics": [
+    {
+     "id": "pry_4/islamic-studies/7.1",
+     "name": "Islamic rules"
+    },
+    {
+     "id": "pry_4/islamic-studies/7.2",
+     "name": "Islamic Rules of Conduct: Brotherhood"
+    }
+   ]
+  }
+ ]
+}

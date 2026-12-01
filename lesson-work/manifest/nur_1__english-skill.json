@@ -1,0 +1,47 @@
+{
+ "cls": "nur_1",
+ "className": "Nursery 1",
+ "subject": "English Skill",
+ "slug": "english-skill",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Listening and Speaking",
+   "topics": [
+    {
+     "id": "nur_1/english-skill/1.1",
+     "name": "Greetings and polite words"
+    },
+    {
+     "id": "nur_1/english-skill/1.2",
+     "name": "Naming familiar objects"
+    },
+    {
+     "id": "nur_1/english-skill/1.3",
+     "name": "Following simple instructions"
+    },
+    {
+     "id": "nur_1/english-skill/1.4",
+     "name": "Songs and action rhymes"
+    }
+   ]
+  },
+  {
+   "name": "Letter Recognition",
+   "topics": [
+    {
+     "id": "nur_1/english-skill/2.1",
+     "name": "Letters A to M, sounds and shapes"
+    },
+    {
+     "id": "nur_1/english-skill/2.2",
+     "name": "Letters N to Z, sounds and shapes"
+    },
+    {
+     "id": "nur_1/english-skill/2.3",
+     "name": "Matching letters"
+    }
+   ]
+  }
+ ]
+}

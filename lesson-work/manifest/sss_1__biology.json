@@ -1,0 +1,109 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Biology",
+ "slug": "biology",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Biology and Scientific Enquiry",
+   "topics": [
+    {
+     "id": "sss_1/biology/1.1",
+     "name": "Laboratory Safety Rules"
+    },
+    {
+     "id": "sss_1/biology/1.2",
+     "name": "Safety Procedures in the laboratory"
+    },
+    {
+     "id": "sss_1/biology/1.3",
+     "name": "Laboratory Equipment"
+    },
+    {
+     "id": "sss_1/biology/1.4",
+     "name": "Introduction to ICT in Biology"
+    },
+    {
+     "id": "sss_1/biology/1.5",
+     "name": "Biology as a scientific discipline"
+    }
+   ]
+  },
+  {
+   "name": "Organization of Life and Biochemical Processes",
+   "topics": [
+    {
+     "id": "sss_1/biology/2.1",
+     "name": "Characteristics of Living to: Things"
+    },
+    {
+     "id": "sss_1/biology/2.2",
+     "name": "Classification of Living Organisms"
+    },
+    {
+     "id": "sss_1/biology/2.3",
+     "name": "Cell Structure and Functions"
+    }
+   ]
+  },
+  {
+   "name": "Society and Environmental Biology",
+   "topics": [
+    {
+     "id": "sss_1/biology/3.1",
+     "name": "Basic Ecological Concepts"
+    },
+    {
+     "id": "sss_1/biology/3.2",
+     "name": "Feeding Relationships Among Organisms"
+    },
+    {
+     "id": "sss_1/biology/3.3",
+     "name": "Basic Agricultural Practices"
+    },
+    {
+     "id": "sss_1/biology/3.4",
+     "name": "Organic Manure Production"
+    },
+    {
+     "id": "sss_1/biology/3.5",
+     "name": "Pollution"
+    },
+    {
+     "id": "sss_1/biology/3.6",
+     "name": "Conservation"
+    },
+    {
+     "id": "sss_1/biology/3.7",
+     "name": "Misconceptions in Biology"
+    },
+    {
+     "id": "sss_1/biology/3.8",
+     "name": "Introduc tion to Bioethics"
+    },
+    {
+     "id": "sss_1/biology/3.9",
+     "name": "Applications of Biology in Society"
+    },
+    {
+     "id": "sss_1/biology/3.10",
+     "name": "Scientific Collaboration and Communication"
+    }
+   ]
+  },
+  {
+   "name": "Health and Diseases",
+   "topics": [
+    {
+     "id": "sss_1/biology/4.1",
+     "name": "Micro - organisms Around us"
+    },
+    {
+     "id": "sss_1/biology/4.2",
+     "name": "Common Diseases and Mode of Transmission"
+    }
+   ]
+  }
+ ]
+}

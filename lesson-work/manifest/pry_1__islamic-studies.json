@@ -1,0 +1,58 @@
+{
+ "cls": "pry_1",
+ "className": "Primary 1",
+ "subject": "Islamic Studies",
+ "slug": "islamic-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Qur'an and Tajwid",
+   "topics": [
+    {
+     "id": "pry_1/islamic-studies/1.1",
+     "name": "Arabic Alphabets"
+    },
+    {
+     "id": "pry_1/islamic-studies/1.2",
+     "name": "Qur'anic Recitation of selected suwar"
+    }
+   ]
+  },
+  {
+   "name": "Tauhid",
+   "topics": [
+    {
+     "id": "pry_1/islamic-studies/2.1",
+     "name": "Iman (Faith)"
+    }
+   ]
+  },
+  {
+   "name": "Fiqh",
+   "topics": [
+    {
+     "id": "pry_1/islamic-studies/3.1",
+     "name": "Purification: al-Wudu (Ablution)"
+    }
+   ]
+  },
+  {
+   "name": "Sirah",
+   "topics": [
+    {
+     "id": "pry_1/islamic-studies/4.1",
+     "name": "Prophets of Allah"
+    }
+   ]
+  },
+  {
+   "name": "Tahdhib",
+   "topics": [
+    {
+     "id": "pry_1/islamic-studies/5.1",
+     "name": "Moral conduct (Obedience to Allah)"
+    }
+   ]
+  }
+ ]
+}

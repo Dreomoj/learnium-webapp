@@ -1,0 +1,126 @@
+{
+ "cls": "pry_5",
+ "className": "Primary 5",
+ "subject": "Physical and Health Education",
+ "slug": "physical-and-health-education",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Motor skills development",
+   "topics": [
+    {
+     "id": "pry_5/physical-and-health-education/1.1",
+     "name": "Rhythmic Activities"
+    },
+    {
+     "id": "pry_5/physical-and-health-education/1.2",
+     "name": "Physical Fitness Components"
+    }
+   ]
+  },
+  {
+   "name": "Team sports",
+   "topics": [
+    {
+     "id": "pry_5/physical-and-health-education/2.1",
+     "name": "Volleyball"
+    },
+    {
+     "id": "pry_5/physical-and-health-education/2.2",
+     "name": "Basketball"
+    },
+    {
+     "id": "pry_5/physical-and-health-education/2.3",
+     "name": "Soccer"
+    },
+    {
+     "id": "pry_5/physical-and-health-education/2.4",
+     "name": "Hockey"
+    },
+    {
+     "id": "pry_5/physical-and-health-education/2.5",
+     "name": "Handball"
+    }
+   ]
+  },
+  {
+   "name": "Racket sports",
+   "topics": [
+    {
+     "id": "pry_5/physical-and-health-education/3.1",
+     "name": "Tennis"
+    }
+   ]
+  },
+  {
+   "name": "Athletics",
+   "topics": [
+    {
+     "id": "pry_5/physical-and-health-education/4.1",
+     "name": "Long jump"
+    }
+   ]
+  },
+  {
+   "name": "Nutrition education",
+   "topics": [
+    {
+     "id": "pry_5/physical-and-health-education/5.1",
+     "name": "Nutrition"
+    },
+    {
+     "id": "pry_5/physical-and-health-education/5.2",
+     "name": "Nutrition and Physical Fitness"
+    },
+    {
+     "id": "pry_5/physical-and-health-education/5.3",
+     "name": "Plants with health benefits"
+    }
+   ]
+  },
+  {
+   "name": "Health and wellness",
+   "topics": [
+    {
+     "id": "pry_5/physical-and-health-education/6.1",
+     "name": "Communicable and non - communicable Diseases"
+    }
+   ]
+  },
+  {
+   "name": "Drug education",
+   "topics": [
+    {
+     "id": "pry_5/physical-and-health-education/7.1",
+     "name": "Drug and alcohol abuse"
+    }
+   ]
+  },
+  {
+   "name": "Safety and emergency preparedness",
+   "topics": [
+    {
+     "id": "pry_5/physical-and-health-education/8.1",
+     "name": "Common pre - hospital health emergencies and their first aid care"
+    },
+    {
+     "id": "pry_5/physical-and-health-education/8.2",
+     "name": "Burns and scalds"
+    },
+    {
+     "id": "pry_5/physical-and-health-education/8.3",
+     "name": "Safety education and accident prevention"
+    }
+   ]
+  },
+  {
+   "name": "Recreation",
+   "topics": [
+    {
+     "id": "pry_5/physical-and-health-education/9.1",
+     "name": "Recreation, leisure and dance"
+    }
+   ]
+  }
+ ]
+}

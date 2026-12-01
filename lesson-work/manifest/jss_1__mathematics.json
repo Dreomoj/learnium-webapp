@@ -1,0 +1,31 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "Mathematics",
+ "slug": "mathematics",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "BASIC OPERATIONS",
+   "topics": [
+    {
+     "id": "jss_1/mathematics/1.1",
+     "name": "Estimation"
+    },
+    {
+     "id": "jss_1/mathematics/1.2",
+     "name": "Approximation"
+    }
+   ]
+  },
+  {
+   "name": "MENSURATION AND GEOMETRY",
+   "topics": [
+    {
+     "id": "jss_1/mathematics/2.1",
+     "name": "Angles"
+    }
+   ]
+  }
+ ]
+}

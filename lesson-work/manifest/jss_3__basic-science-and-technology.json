@@ -1,0 +1,201 @@
+{
+ "cls": "jss_3",
+ "className": "JSS 3",
+ "subject": "Basic Science and Technology",
+ "slug": "basic-science-and-technology",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Basic Science",
+   "topics": [
+    {
+     "id": "jss_3/basic-science-and-technology/1.1",
+     "name": "Familv Traits"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.2",
+     "name": "Environmental Hazards I definition of soil"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.3",
+     "name": "Environmental Hazards II practices that"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.4",
+     "name": "Environmental Hazards III"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.5",
+     "name": "Drug and substance abuse"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.6",
+     "name": "Living things"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.7",
+     "name": "? name the sources of these"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.8",
+     "name": "Light Energy refraction"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.9",
+     "name": "Magnetism"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.10",
+     "name": "Electrical Energy"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.11",
+     "name": "Skill Acquisition"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/1.12",
+     "name": "Ethical issues in Science"
+    }
+   ]
+  },
+  {
+   "name": "Basic Technology",
+   "topics": [
+    {
+     "id": "jss_3/basic-science-and-technology/2.1",
+     "name": "Displays samples of (i) Timber seasoned and fresh"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.2",
+     "name": "(b) Metals"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.3",
+     "name": "(c) Clay, Ceramics"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.4",
+     "name": "(d) Plastics"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.5",
+     "name": "Isometric Drawing Drawings"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.6",
+     "name": "Orthographic Proiection"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.7",
+     "name": "One-point Perspective Drawing"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.8",
+     "name": "Drawing of Plans"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.9",
+     "name": "Woodwork Projects"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.10",
+     "name": "Metalwork Projects various objects"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.11",
+     "name": "Meaning of soldering"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/2.12",
+     "name": "Rotary Motion one way: e.g"
+    }
+   ]
+  },
+  {
+   "name": "Physical and Health Education",
+   "topics": [
+    {
+     "id": "jss_3/basic-science-and-technology/3.1",
+     "name": "Physical fitness and body benefits derived"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/3.2",
+     "name": "Track and Field grip"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/3.3",
+     "name": "Ball Games"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/3.4",
+     "name": "Group/ Combined Events"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/3.5",
+     "name": "Nigerian Nigerian sports Sports heroes"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/3.6",
+     "name": "Contact Games ra"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/3.7",
+     "name": "Non-Contact Games"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/3.8",
+     "name": "Personal, School"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/3.9",
+     "name": "Personal, School and Community"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/3.10",
+     "name": "Pathogens, diseases"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/3.11",
+     "name": "Family Health"
+    }
+   ]
+  },
+  {
+   "name": "Information Technology",
+   "topics": [
+    {
+     "id": "jss_3/basic-science-and-technology/4.1",
+     "name": "Computer carrier"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/4.2",
+     "name": "Combuter Viruses"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/4.3",
+     "name": "Internet"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/4.4",
+     "name": "Digital Divide"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/4.5",
+     "name": "Database"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/4.6",
+     "name": "Spreadsheet Packages"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/4.7",
+     "name": "Worksheets worksheet"
+    },
+    {
+     "id": "jss_3/basic-science-and-technology/4.8",
+     "name": "Graphs Line graphs"
+    }
+   ]
+  }
+ ]
+}

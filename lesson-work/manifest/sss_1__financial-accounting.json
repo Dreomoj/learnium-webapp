@@ -1,0 +1,107 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Financial Accounting",
+ "slug": "financial-accounting",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Accounting r egulations and governance",
+   "topics": [
+    {
+     "id": "sss_1/financial-accounting/1.1",
+     "name": "Double Entry System of Accounting"
+    }
+   ]
+  },
+  {
+   "name": "Accounting r egulations and governance S S S",
+   "topics": [
+    {
+     "id": "sss_1/financial-accounting/2.1",
+     "name": "Assets, Liabilities and Equity"
+    },
+    {
+     "id": "sss_1/financial-accounting/2.2",
+     "name": "Accounting Standards"
+    }
+   ]
+  },
+  {
+   "name": "Accounting r egulations and governance S",
+   "topics": [
+    {
+     "id": "sss_1/financial-accounting/3.1",
+     "name": "Accounting Concepts"
+    }
+   ]
+  },
+  {
+   "name": "Journal, ledger and cash account s S S S",
+   "topics": [
+    {
+     "id": "sss_1/financial-accounting/4.1",
+     "name": "Business Documents"
+    }
+   ]
+  },
+  {
+   "name": "Journal, ledger and cash accounts S",
+   "topics": [
+    {
+     "id": "sss_1/financial-accounting/5.1",
+     "name": "Books of Prime Entry"
+    },
+    {
+     "id": "sss_1/financial-accounting/5.2",
+     "name": "The Ledger"
+    },
+    {
+     "id": "sss_1/financial-accounting/5.3",
+     "name": "The Cash Book S ( I)"
+    },
+    {
+     "id": "sss_1/financial-accounting/5.4",
+     "name": "The Cash Book ( II)"
+    },
+    {
+     "id": "sss_1/financial-accounting/5.5",
+     "name": "Petty Cash Book"
+    },
+    {
+     "id": "sss_1/financial-accounting/5.6",
+     "name": "Bank Reconciliation Statement"
+    },
+    {
+     "id": "sss_1/financial-accounting/5.7",
+     "name": "The Trial Balance"
+    }
+   ]
+  },
+  {
+   "name": "Final accounts and special accounts S",
+   "topics": [
+    {
+     "id": "sss_1/financial-accounting/6.1",
+     "name": "Trading Account of a Sole Trader"
+    },
+    {
+     "id": "sss_1/financial-accounting/6.2",
+     "name": "Income Statement"
+    },
+    {
+     "id": "sss_1/financial-accounting/6.3",
+     "name": "Adjustments in Income Statement"
+    },
+    {
+     "id": "sss_1/financial-accounting/6.4",
+     "name": "Statement of Financial Position"
+    },
+    {
+     "id": "sss_1/financial-accounting/6.5",
+     "name": "Partnership Account"
+    }
+   ]
+  }
+ ]
+}

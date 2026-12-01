@@ -1,0 +1,47 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Food and Nutrition",
+ "slug": "food-and-nutrition",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Food Nutrients for Healthy Living",
+   "topics": [
+    {
+     "id": "sss_1/food-and-nutrition/1.1",
+     "name": "Introduction to Foods and Nutrition"
+    },
+    {
+     "id": "sss_1/food-and-nutrition/1.2",
+     "name": "Concept of Food Nutrients"
+    },
+    {
+     "id": "sss_1/food-and-nutrition/1.3",
+     "name": "Local Nigerian Foods and Their Nutritive Values"
+    },
+    {
+     "id": "sss_1/food-and-nutrition/1.4",
+     "name": "Adequate Diet"
+    }
+   ]
+  },
+  {
+   "name": "Culinary Skills Development",
+   "topics": [
+    {
+     "id": "sss_1/food-and-nutrition/2.1",
+     "name": "Kitchen Tools/ Utensils, and Equipment"
+    },
+    {
+     "id": "sss_1/food-and-nutrition/2.2",
+     "name": "Food Preparation"
+    },
+    {
+     "id": "sss_1/food-and-nutrition/2.3",
+     "name": "Cooking Methods and Serving for Local Dishes"
+    }
+   ]
+  }
+ ]
+}

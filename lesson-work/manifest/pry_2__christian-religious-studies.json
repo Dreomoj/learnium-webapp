@@ -1,0 +1,96 @@
+{
+ "cls": "pry_2",
+ "className": "Primary 2",
+ "subject": "Christian Religious Studies",
+ "slug": "christian-religious-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Talking to God Through Jesus Christ",
+   "topics": [
+    {
+     "id": "pry_2/christian-religious-studies/1.1",
+     "name": "Jesus the Man of Prayer"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/1.2",
+     "name": "Jesus' Teachings on Prayer"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/1.3",
+     "name": "Types of Prayer"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/1.4",
+     "name": "Forms of Prayer"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/1.5",
+     "name": "Prayer Positions"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/1.6",
+     "name": "The Power of Prayer"
+    }
+   ]
+  },
+  {
+   "name": "The Life of Jesus Christ",
+   "topics": [
+    {
+     "id": "pry_2/christian-religious-studies/2.1",
+     "name": "The Early Life of Jesus"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/2.2",
+     "name": "Jesus' Preparation for His Ministry"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/2.3",
+     "name": "The Power of Jesus Christ"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/2.4",
+     "name": "The power of Jesus Christ over evil spirits, diseases and death"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/2.5",
+     "name": "The power of Jesus Christ to forgive sin"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/2.6",
+     "name": "Jesus' teaching on the Kingdom of God"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/2.7",
+     "name": "Jesus' teaching on preparation for the Kingdom"
+    }
+   ]
+  },
+  {
+   "name": "Story of Salvation",
+   "topics": [
+    {
+     "id": "pry_2/christian-religious-studies/3.1",
+     "name": "The Fall of Man"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/3.2",
+     "name": "God's Plan for Salvation: Abraham"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/3.3",
+     "name": "God's Plan for Salvation: Jacob"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/3.4",
+     "name": "God's Plan for Salvation: Joseph"
+    },
+    {
+     "id": "pry_2/christian-religious-studies/3.5",
+     "name": "God's Plan for Salvation: Moses"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "cls": "pry_4",
+ "className": "Primary 4",
+ "subject": "Mathematics",
+ "slug": "mathematics",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "NUMBER NUMERATION",
+   "topics": [
+    {
+     "id": "pry_4/mathematics/1.1",
+     "name": "Whole Numbers"
+    },
+    {
+     "id": "pry_4/mathematics/1.2",
+     "name": "Whole Numbers (Contd.)"
+    },
+    {
+     "id": "pry_4/mathematics/1.3",
+     "name": "Fractions"
+    }
+   ]
+  },
+  {
+   "name": "BASIC OPERATIONS",
+   "topics": [
+    {
+     "id": "pry_4/mathematics/2.1",
+     "name": "Addition and Subtraction"
+    },
+    {
+     "id": "pry_4/mathematics/2.2",
+     "name": "Addition and Subtraction Contd"
+    },
+    {
+     "id": "pry_4/mathematics/2.3",
+     "name": "Addition and Subtraction (Contd.)"
+    },
+    {
+     "id": "pry_4/mathematics/2.4",
+     "name": "Multiplication (1)"
+    },
+    {
+     "id": "pry_4/mathematics/2.5",
+     "name": "Multiplication (2)"
+    },
+    {
+     "id": "pry_4/mathematics/2.6",
+     "name": "Division"
+    },
+    {
+     "id": "pry_4/mathematics/2.7",
+     "name": "Estimation"
+    },
+    {
+     "id": "pry_4/mathematics/2.8",
+     "name": "Open sentence"
+    }
+   ]
+  },
+  {
+   "name": "MENSURATION",
+   "topics": [
+    {
+     "id": "pry_4/mathematics/3.1",
+     "name": "Money (1)"
+    },
+    {
+     "id": "pry_4/mathematics/3.2",
+     "name": "Length"
+    },
+    {
+     "id": "pry_4/mathematics/3.3",
+     "name": "Weight"
+    },
+    {
+     "id": "pry_4/mathematics/3.4",
+     "name": "Time"
+    },
+    {
+     "id": "pry_4/mathematics/3.5",
+     "name": "Area"
+    },
+    {
+     "id": "pry_4/mathematics/3.6",
+     "name": "Capacity"
+    }
+   ]
+  },
+  {
+   "name": "GEOMETRY",
+   "topics": [
+    {
+     "id": "pry_4/mathematics/4.1",
+     "name": "Plane shapes"
+    },
+    {
+     "id": "pry_4/mathematics/4.2",
+     "name": "Three dimensional shapes"
+    }
+   ]
+  },
+  {
+   "name": "EVERYDAY STATISTICS",
+   "topics": [
+    {
+     "id": "pry_4/mathematics/5.1",
+     "name": "Bar graph"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "cls": "pry_3",
+ "className": "Primary 3",
+ "subject": "Basic Science and Technology",
+ "slug": "basic-science-and-technology",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Basic Science",
+   "topics": [
+    {
+     "id": "pry_3/basic-science-and-technology/1.1",
+     "name": "Measurement of length and mass"
+    },
+    {
+     "id": "pry_3/basic-science-and-technology/1.2",
+     "name": "Measurement of Time instruments"
+    },
+    {
+     "id": "pry_3/basic-science-and-technology/1.3",
+     "name": "Air in motion"
+    },
+    {
+     "id": "pry_3/basic-science-and-technology/1.4",
+     "name": "Quality and Uses"
+    },
+    {
+     "id": "pry_3/basic-science-and-technology/1.5",
+     "name": "Plants"
+    }
+   ]
+  },
+  {
+   "name": "Basic Technology",
+   "topics": [
+    {
+     "id": "pry_3/basic-science-and-technology/2.1",
+     "name": "Forms of Technology"
+    },
+    {
+     "id": "pry_3/basic-science-and-technology/2.2",
+     "name": "Forms of Energy"
+    }
+   ]
+  },
+  {
+   "name": "Physical and Health Education",
+   "topics": [
+    {
+     "id": "pry_3/basic-science-and-technology/3.1",
+     "name": "Moving Our Body Parts"
+    },
+    {
+     "id": "pry_3/basic-science-and-technology/3.2",
+     "name": "Ball Games"
+    },
+    {
+     "id": "pry_3/basic-science-and-technology/3.3",
+     "name": "Swimming -crawl/free style"
+    },
+    {
+     "id": "pry_3/basic-science-and-technology/3.4",
+     "name": "Health and Hygiene meaning of noise pollution"
+    }
+   ]
+  },
+  {
+   "name": "Information Technology",
+   "topics": [
+    {
+     "id": "pry_3/basic-science-and-technology/4.1",
+     "name": "History of Computers"
+    },
+    {
+     "id": "pry_3/basic-science-and-technology/4.2",
+     "name": "The system unit"
+    },
+    {
+     "id": "pry_3/basic-science-and-technology/4.3",
+     "name": "Storage"
+    }
+   ]
+  }
+ ]
+}

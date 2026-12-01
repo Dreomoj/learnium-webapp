@@ -1,0 +1,89 @@
+{
+ "cls": "jss_3",
+ "className": "JSS 3",
+ "subject": "Business Studies",
+ "slug": "business-studies",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Effective Office Practice",
+   "topics": [
+    {
+     "id": "jss_3/business-studies/1.1",
+     "name": "Office procedure Meaning"
+    },
+    {
+     "id": "jss_3/business-studies/1.2",
+     "name": "Office Equipment Meaning"
+    }
+   ]
+  },
+  {
+   "name": "Commerce - The Heart of Business",
+   "topics": [
+    {
+     "id": "jss_3/business-studies/2.1",
+     "name": "Advertising"
+    },
+    {
+     "id": "jss_3/business-studies/2.2",
+     "name": "Transportation"
+    },
+    {
+     "id": "jss_3/business-studies/2.3",
+     "name": "Communication"
+    },
+    {
+     "id": "jss_3/business-studies/2.4",
+     "name": "Setting Simple Business Goals"
+    },
+    {
+     "id": "jss_3/business-studies/2.5",
+     "name": "Simple Single"
+    },
+    {
+     "id": "jss_3/business-studies/2.6",
+     "name": "Consumer Protection"
+    }
+   ]
+  },
+  {
+   "name": "Book-Keeping and Business Success",
+   "topics": [
+    {
+     "id": "jss_3/business-studies/3.1",
+     "name": "Personal Finance"
+    },
+    {
+     "id": "jss_3/business-studies/3.2",
+     "name": "Forms of Trial Balance"
+    },
+    {
+     "id": "jss_3/business-studies/3.3",
+     "name": "Trial Balance TO' Meaning"
+    },
+    {
+     "id": "jss_3/business-studies/3.4",
+     "name": "Trading, Profit"
+    },
+    {
+     "id": "jss_3/business-studies/3.5",
+     "name": "Balance Sheet"
+    }
+   ]
+  },
+  {
+   "name": "Keyboarding As A Communication Tool",
+   "topics": [
+    {
+     "id": "jss_3/business-studies/4.1",
+     "name": "Business"
+    },
+    {
+     "id": "jss_3/business-studies/4.2",
+     "name": "Simple Tabulation"
+    }
+   ]
+  }
+ ]
+}

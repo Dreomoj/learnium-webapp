@@ -1,0 +1,66 @@
+{
+ "cls": "jss_2",
+ "className": "JSS 2",
+ "subject": "Mathematics",
+ "slug": "mathematics",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Numbers and Numeration",
+   "topics": [
+    {
+     "id": "jss_2/mathematics/1.1",
+     "name": "Fractions"
+    }
+   ]
+  },
+  {
+   "name": "Basic Operations",
+   "topics": [
+    {
+     "id": "jss_2/mathematics/2.1",
+     "name": "Transactions"
+    }
+   ]
+  },
+  {
+   "name": "Algebraic Processes",
+   "topics": [
+    {
+     "id": "jss_2/mathematics/3.1",
+     "name": "Simple equations solve problems on simple"
+    },
+    {
+     "id": "jss_2/mathematics/3.2",
+     "name": "Graphs"
+    }
+   ]
+  },
+  {
+   "name": "Mensuration and Geometry",
+   "topics": [
+    {
+     "id": "jss_2/mathematics/4.1",
+     "name": "Plane figures/ Shapes"
+    },
+    {
+     "id": "jss_2/mathematics/4.2",
+     "name": "Angles i. Sum of angles"
+    },
+    {
+     "id": "jss_2/mathematics/4.3",
+     "name": "Bearing"
+    }
+   ]
+  },
+  {
+   "name": "Everyday Statistics",
+   "topics": [
+    {
+     "id": "jss_2/mathematics/5.1",
+     "name": "1 Data i. Ordered presentation"
+    }
+   ]
+  }
+ ]
+}

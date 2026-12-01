@@ -1,0 +1,97 @@
+{
+ "cls": "pry_3",
+ "className": "Primary 3",
+ "subject": "English Studies",
+ "slug": "english-studies",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Reading",
+   "topics": [
+    {
+     "id": "pry_3/english-studies/1.1",
+     "name": "Phonemic Awareness"
+    },
+    {
+     "id": "pry_3/english-studies/1.2",
+     "name": "Phonics"
+    },
+    {
+     "id": "pry_3/english-studies/1.3",
+     "name": "Fluency stories and poems"
+    },
+    {
+     "id": "pry_3/english-studies/1.4",
+     "name": "Comprehension"
+    },
+    {
+     "id": "pry_3/english-studies/1.5",
+     "name": "Vocabulary"
+    },
+    {
+     "id": "pry_3/english-studies/1.6",
+     "name": "Concepts"
+    }
+   ]
+  },
+  {
+   "name": "Writing",
+   "topics": [
+    {
+     "id": "pry_3/english-studies/2.1",
+     "name": "Use of Capital Letters, Punctuation Marks"
+    },
+    {
+     "id": "pry_3/english-studies/2.2",
+     "name": "Handwriting highlighting"
+    },
+    {
+     "id": "pry_3/english-studies/2.3",
+     "name": "Writing Answers to Questions on Simple"
+    }
+   ]
+  },
+  {
+   "name": "Listening and Speaking",
+   "topics": [
+    {
+     "id": "pry_3/english-studies/3.1",
+     "name": "Pronunciation of Consonants and and the sounds"
+    },
+    {
+     "id": "pry_3/english-studies/3.2",
+     "name": "Making Simple"
+    },
+    {
+     "id": "pry_3/english-studies/3.3",
+     "name": "Simple Dialogues"
+    },
+    {
+     "id": "pry_3/english-studies/3.4",
+     "name": "Oral Comprehension"
+    },
+    {
+     "id": "pry_3/english-studies/3.5",
+     "name": "Pronunciation of vowels and diphthongs"
+    }
+   ]
+  },
+  {
+   "name": "Grammatical Accuracy",
+   "topics": [
+    {
+     "id": "pry_3/english-studies/4.1",
+     "name": "Use of Regular"
+    },
+    {
+     "id": "pry_3/english-studies/4.2",
+     "name": "Using Past Continuous"
+    },
+    {
+     "id": "pry_3/english-studies/4.3",
+     "name": "Present Perfect with \"since"
+    }
+   ]
+  }
+ ]
+}

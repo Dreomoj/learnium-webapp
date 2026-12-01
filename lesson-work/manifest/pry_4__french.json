@@ -1,0 +1,18 @@
+{
+ "cls": "pry_4",
+ "className": "Primary 4",
+ "subject": "French",
+ "slug": "french",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "2: Environnement Immédiat",
+   "topics": [
+    {
+     "id": "pry_4/french/1.1",
+     "name": "ENSEIGNANT 1. Présenter Les"
+    }
+   ]
+  }
+ ]
+}

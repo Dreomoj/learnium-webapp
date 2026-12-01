@@ -1,0 +1,39 @@
+{
+ "cls": "nur_1",
+ "className": "Nursery 1",
+ "subject": "Writing Skill",
+ "slug": "writing-skill",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Pre-Writing",
+   "topics": [
+    {
+     "id": "nur_1/writing-skill/1.1",
+     "name": "Holding a pencil"
+    },
+    {
+     "id": "nur_1/writing-skill/1.2",
+     "name": "Lines and curves"
+    },
+    {
+     "id": "nur_1/writing-skill/1.3",
+     "name": "Patterns"
+    }
+   ]
+  },
+  {
+   "name": "Letters",
+   "topics": [
+    {
+     "id": "nur_1/writing-skill/2.1",
+     "name": "Tracing letters"
+    },
+    {
+     "id": "nur_1/writing-skill/2.2",
+     "name": "Writing my first name"
+    }
+   ]
+  }
+ ]
+}

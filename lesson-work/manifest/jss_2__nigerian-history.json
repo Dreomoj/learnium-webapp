@@ -1,0 +1,48 @@
+{
+ "cls": "jss_2",
+ "className": "JSS 2",
+ "subject": "Nigerian History",
+ "slug": "nigerian-history",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Major Early Civilisations of the Nigerian Peoples",
+   "topics": [
+    {
+     "id": "jss_2/nigerian-history/1.1",
+     "name": "Hausa Culture"
+    }
+   ]
+  },
+  {
+   "name": "Political Developments in Nigeria",
+   "topics": [
+    {
+     "id": "jss_2/nigerian-history/2.1",
+     "name": "Non - Centralised States in Pre - Colonial Nigeria"
+    },
+    {
+     "id": "jss_2/nigerian-history/2.2",
+     "name": "Inter - relationships between States in Pre - colonial Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Geography and Environment",
+   "topics": [
+    {
+     "id": "jss_2/nigerian-history/3.1",
+     "name": "Ghana Empire"
+    },
+    {
+     "id": "jss_2/nigerian-history/3.2",
+     "name": "Mali Empire"
+    },
+    {
+     "id": "jss_2/nigerian-history/3.3",
+     "name": "Songhai Empire"
+    }
+   ]
+  }
+ ]
+}

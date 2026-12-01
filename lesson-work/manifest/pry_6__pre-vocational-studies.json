@@ -1,0 +1,34 @@
+{
+ "cls": "pry_6",
+ "className": "Primary 6",
+ "subject": "Pre-vocational Studies",
+ "slug": "pre-vocational-studies",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Home Economics",
+   "topics": [
+    {
+     "id": "pry_6/pre-vocational-studies/1.1",
+     "name": "Cleaning their"
+    },
+    {
+     "id": "pry_6/pre-vocational-studies/1.2",
+     "name": "Stitches: Types"
+    },
+    {
+     "id": "pry_6/pre-vocational-studies/1.3",
+     "name": "Clothing Construction Process"
+    },
+    {
+     "id": "pry_6/pre-vocational-studies/1.4",
+     "name": "Meal Planning for Healthy"
+    },
+    {
+     "id": "pry_6/pre-vocational-studies/1.5",
+     "name": "Kitchen: Definition"
+    }
+   ]
+  }
+ ]
+}

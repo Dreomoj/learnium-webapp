@@ -1,0 +1,39 @@
+{
+ "cls": "nur_1",
+ "className": "Nursery 1",
+ "subject": "Cultural and Creative Arts",
+ "slug": "cultural-and-creative-arts",
+ "source": "framework",
+ "themes": [
+  {
+   "name": "Art and Craft",
+   "topics": [
+    {
+     "id": "nur_1/cultural-and-creative-arts/1.1",
+     "name": "Colours"
+    },
+    {
+     "id": "nur_1/cultural-and-creative-arts/1.2",
+     "name": "Finger painting"
+    },
+    {
+     "id": "nur_1/cultural-and-creative-arts/1.3",
+     "name": "Clay and playdough"
+    }
+   ]
+  },
+  {
+   "name": "Music and Movement",
+   "topics": [
+    {
+     "id": "nur_1/cultural-and-creative-arts/2.1",
+     "name": "Clapping and rhythm"
+    },
+    {
+     "id": "nur_1/cultural-and-creative-arts/2.2",
+     "name": "Action songs"
+    }
+   ]
+  }
+ ]
+}

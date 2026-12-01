@@ -1,0 +1,91 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Literature-in-English",
+ "slug": "literature-in-english",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Non - African Drama",
+   "topics": [
+    {
+     "id": "sss_2/literature-in-english/1.1",
+     "name": "Robert Bolt's A Man For All Seasons"
+    },
+    {
+     "id": "sss_2/literature-in-english/1.2",
+     "name": "Purple Hibiscus"
+    },
+    {
+     "id": "sss_2/literature-in-english/1.3",
+     "name": "'Songs of Sorrow' by Kofi Awoonor"
+    },
+    {
+     "id": "sss_2/literature-in-english/1.4",
+     "name": "'The Executioner' s Dream' by Kwesi Brew"
+    }
+   ]
+  },
+  {
+   "name": "African Poe try",
+   "topics": [
+    {
+     "id": "sss_2/literature-in-english/2.1",
+     "name": "'Once Upon sa Time' by to: Gabriel Okara"
+    }
+   ]
+  },
+  {
+   "name": "African Drama",
+   "topics": [
+    {
+     "id": "sss_2/literature-in-english/3.1",
+     "name": "Queen Amina by Ahmed Yerima"
+    }
+   ]
+  },
+  {
+   "name": "African Prose",
+   "topics": [
+    {
+     "id": "sss_2/literature-in-english/4.1",
+     "name": "Dreams of Trespass: Tales of a Harem Girlhood by Fate ma Mernissi"
+    }
+   ]
+  },
+  {
+   "name": "Non - African Poetry",
+   "topics": [
+    {
+     "id": "sss_2/literature-in-english/5.1",
+     "name": "'The World is Too Much With Us' by William Wordsworth"
+    },
+    {
+     "id": "sss_2/literature-in-english/5.2",
+     "name": "' She Walks in Beauty ' by Lord Byron"
+    },
+    {
+     "id": "sss_2/literature-in-english/5.3",
+     "name": "' The Road Not Taken ' by Robert Frost"
+    }
+   ]
+  },
+  {
+   "name": "Oral Literature",
+   "topics": [
+    {
+     "id": "sss_2/literature-in-english/6.1",
+     "name": "Introduction to Oral literature"
+    },
+    {
+     "id": "sss_2/literature-in-english/6.2",
+     "name": "Types of Oral Literature"
+    },
+    {
+     "id": "sss_2/literature-in-english/6.3",
+     "name": "Performance Stud of Oral to: Literature"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "cls": "pry_4",
+ "className": "Primary 4",
+ "subject": "Physical and Health Education",
+ "slug": "physical-and-health-education",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Motor skills development",
+   "topics": [
+    {
+     "id": "pry_4/physical-and-health-education/1.1",
+     "name": "Moving our body parts I"
+    },
+    {
+     "id": "pry_4/physical-and-health-education/1.2",
+     "name": "Moving our body parts II"
+    }
+   ]
+  },
+  {
+   "name": "Health and wellness",
+   "topics": [
+    {
+     "id": "pry_4/physical-and-health-education/2.1",
+     "name": "Personal health"
+    }
+   ]
+  },
+  {
+   "name": "Athletics",
+   "topics": [
+    {
+     "id": "pry_4/physical-and-health-education/3.1",
+     "name": "Relay races"
+    },
+    {
+     "id": "pry_4/physical-and-health-education/3.2",
+     "name": "Middle distance races"
+    },
+    {
+     "id": "pry_4/physical-and-health-education/3.3",
+     "name": "Long distance races"
+    }
+   ]
+  },
+  {
+   "name": "Racket sports",
+   "topics": [
+    {
+     "id": "pry_4/physical-and-health-education/4.1",
+     "name": "Tennis"
+    },
+    {
+     "id": "pry_4/physical-and-health-education/4.2",
+     "name": "Table tennis"
+    }
+   ]
+  }
+ ]
+}

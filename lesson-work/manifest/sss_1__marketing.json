@@ -1,0 +1,82 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Marketing",
+ "slug": "marketing",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Principles and practices of marketing",
+   "topics": [
+    {
+     "id": "sss_1/marketing/1.1",
+     "name": "Marketing Mix"
+    },
+    {
+     "id": "sss_1/marketing/1.2",
+     "name": "Marketing Concepts"
+    },
+    {
+     "id": "sss_1/marketing/1.3",
+     "name": "Classification of Products and Markets"
+    },
+    {
+     "id": "sss_1/marketing/1.4",
+     "name": "Marketing Environment"
+    },
+    {
+     "id": "sss_1/marketing/1.5",
+     "name": "Merchandising"
+    }
+   ]
+  },
+  {
+   "name": "Ethical issues in marketing",
+   "topics": [
+    {
+     "id": "sss_1/marketing/2.1",
+     "name": "Ethical shoul Principles and Values in Marketing"
+    }
+   ]
+  },
+  {
+   "name": "Platforms for digital marketing",
+   "topics": [
+    {
+     "id": "sss_1/marketing/3.1",
+     "name": "Creating Social Media Platforms for Marketing"
+    }
+   ]
+  },
+  {
+   "name": "Marketing communication",
+   "topics": [
+    {
+     "id": "sss_1/marketing/4.1",
+     "name": "Fundamentals of Content Creation"
+    },
+    {
+     "id": "sss_1/marketing/4.2",
+     "name": "Creating Contents"
+    }
+   ]
+  },
+  {
+   "name": "Entrepreneurs hip",
+   "topics": [
+    {
+     "id": "sss_1/marketing/5.1",
+     "name": "Entrepreneurial Awareness"
+    },
+    {
+     "id": "sss_1/marketing/5.2",
+     "name": "Business Ideas and Opportunities in Marketing"
+    },
+    {
+     "id": "sss_1/marketing/5.3",
+     "name": "Innovation and New Product Development"
+    }
+   ]
+  }
+ ]
+}

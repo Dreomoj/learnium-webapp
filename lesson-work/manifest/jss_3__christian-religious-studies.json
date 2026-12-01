@@ -1,0 +1,43 @@
+{
+ "cls": "jss_3",
+ "className": "JSS 3",
+ "subject": "Christian Religious Studies",
+ "slug": "christian-religious-studies",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "The Life and Teachings of Paul",
+   "topics": [
+    {
+     "id": "jss_3/christian-religious-studies/1.1",
+     "name": "Some Teachings"
+    },
+    {
+     "id": "jss_3/christian-religious-studies/1.2",
+     "name": "Paul's Trials"
+    }
+   ]
+  },
+  {
+   "name": "The Christian Church Today",
+   "topics": [
+    {
+     "id": "jss_3/christian-religious-studies/2.1",
+     "name": "The Growth"
+    },
+    {
+     "id": "jss_3/christian-religious-studies/2.2",
+     "name": "Unity Among"
+    },
+    {
+     "id": "jss_3/christian-religious-studies/2.3",
+     "name": "Christians Living"
+    },
+    {
+     "id": "jss_3/christian-religious-studies/2.4",
+     "name": "Peaceful COexistence"
+    }
+   ]
+  }
+ ]
+}

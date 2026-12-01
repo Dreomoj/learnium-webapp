@@ -1,0 +1,91 @@
+{
+ "cls": "pry_2",
+ "className": "Primary 2",
+ "subject": "Physical and Health Education",
+ "slug": "physical-and-health-education",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Motor Skills Development",
+   "topics": [
+    {
+     "id": "pry_2/physical-and-health-education/1.1",
+     "name": "Fundamental movements"
+    },
+    {
+     "id": "pry_2/physical-and-health-education/1.2",
+     "name": "Gymnastics"
+    }
+   ]
+  },
+  {
+   "name": "Athletics",
+   "topics": [
+    {
+     "id": "pry_2/physical-and-health-education/2.1",
+     "name": "Running (75metre dash)"
+    },
+    {
+     "id": "pry_2/physical-and-health-education/2.2",
+     "name": "Long Jump"
+    }
+   ]
+  },
+  {
+   "name": "Team Sports",
+   "topics": [
+    {
+     "id": "pry_2/physical-and-health-education/3.1",
+     "name": "Basketball"
+    },
+    {
+     "id": "pry_2/physical-and-health-education/3.2",
+     "name": "Handball"
+    }
+   ]
+  },
+  {
+   "name": "Aquatic Sports",
+   "topics": [
+    {
+     "id": "pry_2/physical-and-health-education/4.1",
+     "name": "Swimming"
+    }
+   ]
+  },
+  {
+   "name": "Health and Wellness",
+   "topics": [
+    {
+     "id": "pry_2/physical-and-health-education/5.1",
+     "name": "Health intelligence"
+    }
+   ]
+  },
+  {
+   "name": "Safety and Emergency Preparedness",
+   "topics": [
+    {
+     "id": "pry_2/physical-and-health-education/6.1",
+     "name": "First aid"
+    },
+    {
+     "id": "pry_2/physical-and-health-education/6.2",
+     "name": "Safety habits at school and home"
+    },
+    {
+     "id": "pry_2/physical-and-health-education/6.3",
+     "name": "Common pre-hospital health emergencies"
+    },
+    {
+     "id": "pry_2/physical-and-health-education/6.4",
+     "name": "Communication response to pre-hospital health emergencies"
+    },
+    {
+     "id": "pry_2/physical-and-health-education/6.5",
+     "name": "Nutrition for a growing mind"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Nigerian History",
+ "slug": "nigerian-history",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Pre - colonial external contacts",
+   "topics": [
+    {
+     "id": "sss_2/nigerian-history/1.1",
+     "name": "The Advent of Islam in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Pre - colonial external c ontacts S S S",
+   "topics": [
+    {
+     "id": "sss_2/nigerian-history/2.1",
+     "name": "The advent of Christianity in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Technology and emerging issues in world history",
+   "topics": [
+    {
+     "id": "sss_2/nigerian-history/3.1",
+     "name": "The Industrial Revolution"
+    },
+    {
+     "id": "sss_2/nigerian-history/3.2",
+     "name": "World War I (WWI)"
+    },
+    {
+     "id": "sss_2/nigerian-history/3.3",
+     "name": "World War II (WWII)"
+    },
+    {
+     "id": "sss_2/nigerian-history/3.4",
+     "name": "Modern"
+    },
+    {
+     "id": "sss_2/nigerian-history/3.5",
+     "name": "Nationalism in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Colonialism, nationalism and pan - Africanism",
+   "topics": [
+    {
+     "id": "sss_2/nigerian-history/4.1",
+     "name": "Colonialism in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Colonialism, nationalism and pan - Africanism in Africa",
+   "topics": [
+    {
+     "id": "sss_2/nigerian-history/5.1",
+     "name": "Colonia lis m in Africa"
+    },
+    {
+     "id": "sss_2/nigerian-history/5.2",
+     "name": "Nationalism and Pan - Africanism in Africa"
+    }
+   ]
+  }
+ ]
+}

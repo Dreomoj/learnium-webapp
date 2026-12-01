@@ -1,0 +1,18 @@
+{
+ "cls": "pry_6",
+ "className": "Primary 6",
+ "subject": "French",
+ "slug": "french",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "1 Identité/Identification",
+   "topics": [
+    {
+     "id": "pry_6/french/1.1",
+     "name": "L'apprenant Identifier devrait être les objets capable de"
+    }
+   ]
+  }
+ ]
+}

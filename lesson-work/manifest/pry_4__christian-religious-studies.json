@@ -1,0 +1,63 @@
+{
+ "cls": "pry_4",
+ "className": "Primary 4",
+ "subject": "Christian Religious Studies",
+ "slug": "christian-religious-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "God's plan for us",
+   "topics": [
+    {
+     "id": "pry_4/christian-religious-studies/1.1",
+     "name": "God Speaks to Us"
+    },
+    {
+     "id": "pry_4/christian-religious-studies/1.2",
+     "name": "We are Children of One Father"
+    },
+    {
+     "id": "pry_4/christian-religious-studies/1.3",
+     "name": "God calls us for a purpose"
+    },
+    {
+     "id": "pry_4/christian-religious-studies/1.4",
+     "name": "God Gives His Law to Us"
+    },
+    {
+     "id": "pry_4/christian-religious-studies/1.5",
+     "name": "God Reveals Himself to Us"
+    }
+   ]
+  },
+  {
+   "name": "Jesus, the way to the Father",
+   "topics": [
+    {
+     "id": "pry_4/christian-religious-studies/2.1",
+     "name": "Jesus' Power to Forgive Sins"
+    },
+    {
+     "id": "pry_4/christian-religious-studies/2.2",
+     "name": "Jesus Loves all People"
+    },
+    {
+     "id": "pry_4/christian-religious-studies/2.3",
+     "name": "Jesus Prayed to the Father"
+    },
+    {
+     "id": "pry_4/christian-religious-studies/2.4",
+     "name": "Jesus Gives His Life for Us on the Cross"
+    },
+    {
+     "id": "pry_4/christian-religious-studies/2.5",
+     "name": "Jesus Gives Us a New Life"
+    },
+    {
+     "id": "pry_4/christian-religious-studies/2.6",
+     "name": "The Holy Spirit Our Guide"
+    }
+   ]
+  }
+ ]
+}

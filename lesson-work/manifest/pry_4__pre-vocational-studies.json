@@ -1,0 +1,87 @@
+{
+ "cls": "pry_4",
+ "className": "Primary 4",
+ "subject": "Pre-vocational Studies",
+ "slug": "pre-vocational-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Concept of Agriculture",
+   "topics": [
+    {
+     "id": "pry_4/pre-vocational-studies/1.1",
+     "name": "Meaning, importance and scope of Agriculture"
+    },
+    {
+     "id": "pry_4/pre-vocational-studies/1.2",
+     "name": "Soil Classification and Enrichment"
+    }
+   ]
+  },
+  {
+   "name": "Basic entrepreneurial skills",
+   "topics": [
+    {
+     "id": "pry_4/pre-vocational-studies/2.1",
+     "name": "Vocational Skills in Agriculture"
+    }
+   ]
+  },
+  {
+   "name": "Safety precautions and maintenance of Agricultural tools/equipment",
+   "topics": [
+    {
+     "id": "pry_4/pre-vocational-studies/3.1",
+     "name": "Agricultural T ools and Equipment"
+    },
+    {
+     "id": "pry_4/pre-vocational-studies/3.2",
+     "name": "Safety Measures in Handling Agricultural T ools/Equipment"
+    }
+   ]
+  },
+  {
+   "name": "Basic principles and practices in Home Economics",
+   "topics": [
+    {
+     "id": "pry_4/pre-vocational-studies/4.1",
+     "name": "Concept of Home Economics"
+    },
+    {
+     "id": "pry_4/pre-vocational-studies/4.2",
+     "name": "Personal Grooming and Use of Basic Cosmetics"
+    },
+    {
+     "id": "pry_4/pre-vocational-studies/4.3",
+     "name": "Care of Personal Clothing"
+    },
+    {
+     "id": "pry_4/pre-vocational-studies/4.4",
+     "name": "Food Classification and Functions"
+    }
+   ]
+  },
+  {
+   "name": "Basic entrepreneurial skills in Home Economics",
+   "topics": [
+    {
+     "id": "pry_4/pre-vocational-studies/5.1",
+     "name": "Job/Career Opportunities in Home Economics"
+    }
+   ]
+  },
+  {
+   "name": "Safety precautions and maintenance of tools in Home Economics",
+   "topics": [
+    {
+     "id": "pry_4/pre-vocational-studies/6.1",
+     "name": "Home Economics T ools and Equipment"
+    },
+    {
+     "id": "pry_4/pre-vocational-studies/6.2",
+     "name": "Safety in Handling Home Economics T ools and Equipment"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "cls": "jss_3",
+ "className": "JSS 3",
+ "subject": "Mathematics",
+ "slug": "mathematics",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "Numbers and Numeration",
+   "topics": [
+    {
+     "id": "jss_3/mathematics/1.1",
+     "name": "Whole numbers"
+    }
+   ]
+  },
+  {
+   "name": "Basic Operations",
+   "topics": [
+    {
+     "id": "jss_3/mathematics/2.1",
+     "name": "Addition of numbers in base 2"
+    }
+   ]
+  },
+  {
+   "name": "Mensuration and Geometry",
+   "topics": [
+    {
+     "id": "jss_3/mathematics/3.1",
+     "name": "Similar Shapes triangles rectangles"
+    },
+    {
+     "id": "jss_3/mathematics/3.2",
+     "name": "Area of plane figures"
+    }
+   ]
+  },
+  {
+   "name": "Everyday Statistics",
+   "topics": [
+    {
+     "id": "jss_3/mathematics/4.1",
+     "name": "Measure of central"
+    }
+   ]
+  }
+ ]
+}

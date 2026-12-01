@@ -1,0 +1,63 @@
+{
+ "cls": "pry_5",
+ "className": "Primary 5",
+ "subject": "Christian Religious Studies",
+ "slug": "christian-religious-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "God's plan for us",
+   "topics": [
+    {
+     "id": "pry_5/christian-religious-studies/1.1",
+     "name": "God creates and wants us to be creative"
+    },
+    {
+     "id": "pry_5/christian-religious-studies/1.2",
+     "name": "God saves us from danger"
+    },
+    {
+     "id": "pry_5/christian-religious-studies/1.3",
+     "name": "God supplies our needs"
+    },
+    {
+     "id": "pry_5/christian-religious-studies/1.4",
+     "name": "God wants us to work"
+    },
+    {
+     "id": "pry_5/christian-religious-studies/1.5",
+     "name": "God Shows Us Mercy"
+    },
+    {
+     "id": "pry_5/christian-religious-studies/1.6",
+     "name": "God saves His people"
+    }
+   ]
+  },
+  {
+   "name": "The Holy Spirit working in us",
+   "topics": [
+    {
+     "id": "pry_5/christian-religious-studies/2.1",
+     "name": "The Pentecost"
+    },
+    {
+     "id": "pry_5/christian-religious-studies/2.2",
+     "name": "The Holy Spirit inspires us"
+    },
+    {
+     "id": "pry_5/christian-religious-studies/2.3",
+     "name": "The Holy Spirit Leads us to the Truth"
+    },
+    {
+     "id": "pry_5/christian-religious-studies/2.4",
+     "name": "The Holy Spirit makes us love one another"
+    },
+    {
+     "id": "pry_5/christian-religious-studies/2.5",
+     "name": "Rewards for walking in the Holy Spirit"
+    }
+   ]
+  }
+ ]
+}

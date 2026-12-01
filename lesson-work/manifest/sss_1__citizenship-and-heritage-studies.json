@@ -1,0 +1,180 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Citizenship and Heritage Studies",
+ "slug": "citizenship-and-heritage-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Citizens ' Ri ghts, Duties, Responsibilities and Positive Values",
+   "topics": [
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/1.1",
+     "name": "Citizenship and civic participation"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/1.2",
+     "name": "Digital Citizenship"
+    }
+   ]
+  },
+  {
+   "name": "Nigerian Heritage and Cultural Practices",
+   "topics": [
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/2.1",
+     "name": "Cultural Heritage"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/2.2",
+     "name": "Major ethnic groups and their cultural practices"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/2.3",
+     "name": "Traditional Institutions and Leadership Systems"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/2.4",
+     "name": "National Identity"
+    }
+   ]
+  },
+  {
+   "name": "Democracy, Good Governance and National Development",
+   "topics": [
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/3.1",
+     "name": "Leadership and Followership"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/3.2",
+     "name": "Democracy and democratic values"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/3.3",
+     "name": "Political participation"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/3.4",
+     "name": "Elections"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/3.5",
+     "name": "Good Governance"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/3.6",
+     "name": "Government shou policies explain the meaning, process, and types of gover"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/3.7",
+     "name": "Legislature"
+    }
+   ]
+  },
+  {
+   "name": "Relationships, Civic Engagement and Social Responsibility",
+   "topics": [
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/4.1",
+     "name": "Interfaith Relationships"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/4.2",
+     "name": "Online (Cyber) Relationship and Communication"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/4.3",
+     "name": "Social Media Networking"
+    }
+   ]
+  },
+  {
+   "name": "Law and Order",
+   "topics": [
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/5.1",
+     "name": "Introduction to law and orderliness"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/5.2",
+     "name": "Fundamental human rights"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/5.3",
+     "name": "Social vices: Bullying, Gangsterism and Examination malpractices"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/5.4",
+     "name": "Social vices: Drug and substance abuse"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/5.5",
+     "name": "Traffic regulations"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/5.6",
+     "name": "Peace, cooperation and peaceful coexistence"
+    }
+   ]
+  },
+  {
+   "name": "National Security Awareness and Preparedness",
+   "topics": [
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/6.1",
+     "name": "Security and national development"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/6.2",
+     "name": "Crime and insecurity"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/6.3",
+     "name": "National Security Threats: Espionage"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/6.4",
+     "name": "National Security Threats: Sabotage"
+    }
+   ]
+  },
+  {
+   "name": "Contemporary Issues",
+   "topics": [
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/7.1",
+     "name": "Causes and Effects of Disasters"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/7.2",
+     "name": "Climate Change"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/7.3",
+     "name": "Concept of Savings"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/7.4",
+     "name": "Concept of Pension"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/7.5",
+     "name": "Cashless Stu economy"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/7.6",
+     "name": "Digital currency"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/7.7",
+     "name": "Non - Interest Finance"
+    },
+    {
+     "id": "sss_1/citizenship-and-heritage-studies/7.8",
+     "name": "Trafficking in Persons (TIP)"
+    }
+   ]
+  }
+ ]
+}

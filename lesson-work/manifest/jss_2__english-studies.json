@@ -1,0 +1,124 @@
+{
+ "cls": "jss_2",
+ "className": "JSS 2",
+ "subject": "English Studies",
+ "slug": "english-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Listening and Speaking",
+   "topics": [
+    {
+     "id": "jss_2/english-studies/1.1",
+     "name": "Debate"
+    },
+    {
+     "id": "jss_2/english-studies/1.2",
+     "name": "Oral Comprehensi on"
+    },
+    {
+     "id": "jss_2/english-studies/1.3",
+     "name": "Oral Summary"
+    }
+   ]
+  },
+  {
+   "name": "Reading",
+   "topics": [
+    {
+     "id": "jss_2/english-studies/2.1",
+     "name": "Reading with Fluency"
+    },
+    {
+     "id": "jss_2/english-studies/2.2",
+     "name": "Reading to Understand the Writer's Purpose"
+    },
+    {
+     "id": "jss_2/english-studies/2.3",
+     "name": "Reading to Identify the Meanings of Words in Various Contexts"
+    },
+    {
+     "id": "jss_2/english-studies/2.4",
+     "name": "Critical Reading"
+    },
+    {
+     "id": "jss_2/english-studies/2.5",
+     "name": "Reading for Summary"
+    }
+   ]
+  },
+  {
+   "name": "Grammatical Accuracy",
+   "topics": [
+    {
+     "id": "jss_2/english-studies/3.1",
+     "name": "Parts of Speech: Noun, Pronoun, Verb and Adjective"
+    },
+    {
+     "id": "jss_2/english-studies/3.2",
+     "name": "Parts of Speech: Adverbs, Conjun ctions, Prepositions and interjections"
+    },
+    {
+     "id": "jss_2/english-studies/3.3",
+     "name": "Direct and Indirect Speeches"
+    },
+    {
+     "id": "jss_2/english-studies/3.4",
+     "name": "Sentence Types (function): Declarative, Interrogative, Imperative (command) and"
+    },
+    {
+     "id": "jss_2/english-studies/3.5",
+     "name": "Structural Sentence Types (simple, compound and complex)"
+    }
+   ]
+  },
+  {
+   "name": "Grammatical Accuracy J",
+   "topics": [
+    {
+     "id": "jss_2/english-studies/4.1",
+     "name": "Tenses"
+    }
+   ]
+  },
+  {
+   "name": "Writing J",
+   "topics": [
+    {
+     "id": "jss_2/english-studies/5.1",
+     "name": "Composition Writing: Expository and Argumentative Essays"
+    }
+   ]
+  },
+  {
+   "name": "Writing",
+   "topics": [
+    {
+     "id": "jss_2/english-studies/6.1",
+     "name": "Letter Writing: Informal and Formal"
+    }
+   ]
+  },
+  {
+   "name": "Literature",
+   "topics": [
+    {
+     "id": "jss_2/english-studies/7.1",
+     "name": "Reading class - appropriate plays"
+    },
+    {
+     "id": "jss_2/english-studies/7.2",
+     "name": "Reading and Appreciating class - appropriate plays"
+    },
+    {
+     "id": "jss_2/english-studies/7.3",
+     "name": "Skit - making"
+    },
+    {
+     "id": "jss_2/english-studies/7.4",
+     "name": "Writing dialogues"
+    }
+   ]
+  }
+ ]
+}

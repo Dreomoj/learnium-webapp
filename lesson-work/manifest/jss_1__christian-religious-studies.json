@@ -1,0 +1,89 @@
+{
+ "cls": "jss_1",
+ "className": "JSS 1",
+ "subject": "Christian Religious Studies",
+ "slug": "christian-religious-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "God and His Creation",
+   "topics": [
+    {
+     "id": "jss_1/christian-religious-studies/1.1",
+     "name": "Who is God?"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/1.2",
+     "name": "God's Creation"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/1.3",
+     "name": "Disobedience"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/1.4",
+     "name": "Reconciliation"
+    }
+   ]
+  },
+  {
+   "name": "Relationship with God and Man",
+   "topics": [
+    {
+     "id": "jss_1/christian-religious-studies/2.1",
+     "name": "Relationships in the Family"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/2.2",
+     "name": "Relationship in School"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/2.3",
+     "name": "Relationship in Community and Church"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/2.4",
+     "name": "Relationship with God"
+    }
+   ]
+  },
+  {
+   "name": "God's Call",
+   "topics": [
+    {
+     "id": "jss_1/christian-religious-studies/3.1",
+     "name": "Call to Obedience"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/3.2",
+     "name": "Call to Freedom"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/3.3",
+     "name": "Call to Service"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/3.4",
+     "name": "Call to Repentance"
+    }
+   ]
+  },
+  {
+   "name": "The Early life of Jesus",
+   "topics": [
+    {
+     "id": "jss_1/christian-religious-studies/4.1",
+     "name": "The Birth of Jesus"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/4.2",
+     "name": "The Presentation of Jesus in the Temple"
+    },
+    {
+     "id": "jss_1/christian-religious-studies/4.3",
+     "name": "Jesus and His Family"
+    }
+   ]
+  }
+ ]
+}

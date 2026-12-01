@@ -1,0 +1,93 @@
+{
+ "cls": "jss_2",
+ "className": "JSS 2",
+ "subject": "Christian Religious Studies",
+ "slug": "christian-religious-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "The Ministry of Jesus Christ",
+   "topics": [
+    {
+     "id": "jss_2/christian-religious-studies/1.1",
+     "name": "The baptism of Jesus Christ"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/1.2",
+     "name": "The temptation of Jesus Christ"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/1.3",
+     "name": "Call of the disciples"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/1.4",
+     "name": "Mission of the disciples"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/1.5",
+     "name": "Sermon on the Mount (the Beatitudes)"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/1.6",
+     "name": "Jesus' teaching in parables"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/1.7",
+     "name": "The miracles of Jesus"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/1.8",
+     "name": "Jesus subjects Himself to civil and religious laws"
+    }
+   ]
+  },
+  {
+   "name": "The Passion, Death and Resurrection of Jesus",
+   "topics": [
+    {
+     "id": "jss_2/christian-religious-studies/2.1",
+     "name": "The Passion of Christ"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/2.2",
+     "name": "The death and burial of Christ"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/2.3",
+     "name": "The Ascension of Christ"
+    }
+   ]
+  },
+  {
+   "name": "The Passion, Death and Resurrection of Jesus Christ",
+   "topics": [
+    {
+     "id": "jss_2/christian-religious-studies/3.1",
+     "name": "The resurrection and appearances of Jesus"
+    }
+   ]
+  },
+  {
+   "name": "The Beginning of the Church",
+   "topics": [
+    {
+     "id": "jss_2/christian-religious-studies/4.1",
+     "name": "The promise of the Holy Spirit"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/4.2",
+     "name": "Fellowship in the early church"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/4.3",
+     "name": "Opposition to the Gospel Message"
+    },
+    {
+     "id": "jss_2/christian-religious-studies/4.4",
+     "name": "The ministry of Peter"
+    }
+   ]
+  }
+ ]
+}

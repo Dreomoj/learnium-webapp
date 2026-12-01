@@ -1,0 +1,48 @@
+{
+ "cls": "jss_3",
+ "className": "JSS 3",
+ "subject": "Nigerian History",
+ "slug": "nigerian-history",
+ "source": "previous",
+ "themes": [
+  {
+   "name": "External Contacts and Trade",
+   "topics": [
+    {
+     "id": "jss_3/nigerian-history/1.1",
+     "name": "Origin and Organisation"
+    },
+    {
+     "id": "jss_3/nigerian-history/1.2",
+     "name": "Early European contacts"
+    }
+   ]
+  },
+  {
+   "name": "Political Developments in Nigeria",
+   "topics": [
+    {
+     "id": "jss_3/nigerian-history/2.1",
+     "name": "British Colonisation of Nigerian"
+    },
+    {
+     "id": "jss_3/nigerian-history/2.2",
+     "name": "The Independence Movement"
+    }
+   ]
+  },
+  {
+   "name": "Political Development in Nigeria",
+   "topics": [
+    {
+     "id": "jss_3/nigerian-history/3.1",
+     "name": "The Evolution of the Nigerian"
+    },
+    {
+     "id": "jss_3/nigerian-history/3.2",
+     "name": "The Amalgamation of Nigeria"
+    }
+   ]
+  }
+ ]
+}

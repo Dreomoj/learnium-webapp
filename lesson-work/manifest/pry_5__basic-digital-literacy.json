@@ -1,0 +1,119 @@
+{
+ "cls": "pry_5",
+ "className": "Primary 5",
+ "subject": "Basic Digital Literacy",
+ "slug": "basic-digital-literacy",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Basics of Computing",
+   "topics": [
+    {
+     "id": "pry_5/basic-digital-literacy/1.1",
+     "name": "Digital Content Creation (A vatar)"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/1.2",
+     "name": "Web Browsers"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/1.3",
+     "name": "Search Engines"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/1.4",
+     "name": "Search Filters"
+    }
+   ]
+  },
+  {
+   "name": "Basic Computer Operation",
+   "topics": [
+    {
+     "id": "pry_5/basic-digital-literacy/2.1",
+     "name": "Information Storage"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/2.2",
+     "name": "Interconnecti on of Digital Devices"
+    }
+   ]
+  },
+  {
+   "name": "Basic Computer Operation Prima ry 5",
+   "topics": [
+    {
+     "id": "pry_5/basic-digital-literacy/3.1",
+     "name": "Wireless Technologies"
+    }
+   ]
+  },
+  {
+   "name": "Online Safety",
+   "topics": [
+    {
+     "id": "pry_5/basic-digital-literacy/4.1",
+     "name": "Strong Passwords"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/4.2",
+     "name": "OBJECTIVES KNOWLEDGE AND AND VALUES SKILLS"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/4.3",
+     "name": "Phishing P upils should be able Knowledge Leadership as pupils to: Meaning and types"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/4.4",
+     "name": "Cyber Predators"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/4.5",
+     "name": "Cyber Bullying"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/4.6",
+     "name": "Prevention of Cyber Threats"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/4.7",
+     "name": "Digital Communicati on Etiquette"
+    }
+   ]
+  },
+  {
+   "name": "Basic Computer Programming",
+   "topics": [
+    {
+     "id": "pry_5/basic-digital-literacy/5.1",
+     "name": "Coding"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/5.2",
+     "name": "Basic computer languages: HTML"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/5.3",
+     "name": "Sketching with Scratch"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/5.4",
+     "name": "Game Development"
+    }
+   ]
+  },
+  {
+   "name": "Robotics and Artificial Intelligence",
+   "topics": [
+    {
+     "id": "pry_5/basic-digital-literacy/6.1",
+     "name": "Robotics"
+    },
+    {
+     "id": "pry_5/basic-digital-literacy/6.2",
+     "name": "Artificial Intelligence (AI)"
+    }
+   ]
+  }
+ ]
+}

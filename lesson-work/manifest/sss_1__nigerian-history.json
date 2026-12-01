@@ -1,0 +1,69 @@
+{
+ "cls": "sss_1",
+ "className": "SS 1",
+ "subject": "Nigerian History",
+ "slug": "nigerian-history",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "Environment and agricultural production in Nigeria",
+   "topics": [
+    {
+     "id": "sss_1/nigerian-history/1.1",
+     "name": "Ecology and Agricultural Production in Nigeria"
+    }
+   ]
+  },
+  {
+   "name": "Origins of Nigerian Peoples",
+   "topics": [
+    {
+     "id": "sss_1/nigerian-history/2.1",
+     "name": "Origin of the Hausa People"
+    },
+    {
+     "id": "sss_1/nigerian-history/2.2",
+     "name": "Origin of the Yoruba People"
+    },
+    {
+     "id": "sss_1/nigerian-history/2.3",
+     "name": "Origin of the Igbo People"
+    }
+   ]
+  },
+  {
+   "name": "State formation",
+   "topics": [
+    {
+     "id": "sss_1/nigerian-history/3.1",
+     "name": "Kanem - Borno Empire"
+    },
+    {
+     "id": "sss_1/nigerian-history/3.2",
+     "name": "Benin Kingdom"
+    },
+    {
+     "id": "sss_1/nigerian-history/3.3",
+     "name": "Oyo Empire"
+    },
+    {
+     "id": "sss_1/nigerian-history/3.4",
+     "name": "Z azzau (Zaria) Kingdom"
+    }
+   ]
+  },
+  {
+   "name": "Pre - colonial external contacts",
+   "topics": [
+    {
+     "id": "sss_1/nigerian-history/4.1",
+     "name": "The Trans - Saharan Trade"
+    },
+    {
+     "id": "sss_1/nigerian-history/4.2",
+     "name": "The Trans - Atlantic Slave Trade"
+    }
+   ]
+  }
+ ]
+}

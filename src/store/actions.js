@@ -1,9 +1,30 @@
 import { audit } from '@/data/mock';
 import { session } from '@/store/session';
 
-// Record something in the audit log (shown on the audit pages)
-export function record(action, target = '', space) {
-  audit.unshift({ id: 'au' + Date.now(), who: session.user.value?.name || 'You', action, target, when: 'Just now', ip: '102.89.34.10', tenant: space || 'Greenfield Academy' });
+// Record something in the audit log (shown on the audit pages).
+// Pass an undo function to make the entry revertable from the log.
+export function record(action, target = '', space, undo) {
+  const entry = { id: 'au' + Date.now() + Math.random().toString(36).slice(2, 6), who: session.user.value?.name || 'You', action, target, when: 'Just now', ip: '102.89.34.10', tenant: space || 'Greenfield Academy' };
+  if (typeof undo === 'function') { entry.undo = undo; entry.reverted = false; }
+  audit.unshift(entry);
+  return audit[0];
+}
+
+// Remember the current values of some fields and return a function that puts them back
+export function snap(obj, ...keys) {
+  const old = {}; keys.forEach((k) => { old[k] = obj[k]; });
+  return () => keys.forEach((k) => { obj[k] = old[k]; });
+}
+
+export const canRevert = (e) => !!e && typeof e.undo === 'function' && !e.reverted;
+
+// Undo an action from the log. Returns { ok, message }.
+export function revert(entry, reason = '') {
+  if (!canRevert(entry)) return { ok: false, message: entry?.reverted ? 'This action was already reverted.' : 'This action cannot be reverted.' };
+  try { entry.undo(); } catch { return { ok: false, message: 'Could not revert. The item may have changed or been removed.' }; }
+  entry.reverted = true; entry.revertedBy = session.user.value?.name || 'You'; entry.revertedWhen = 'Just now'; entry.revertReason = reason;
+  record(`Reverted: ${entry.action}`, entry.target, entry.tenant);
+  return { ok: true, message: 'Action reverted' };
 }
 
 export function download(name, content, mime = 'text/plain') {

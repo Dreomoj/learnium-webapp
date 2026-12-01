@@ -1,0 +1,148 @@
+{
+ "cls": "sss_2",
+ "className": "SS 2",
+ "subject": "Christian Religious Studies",
+ "slug": "christian-religious-studies",
+ "source": "revised",
+ "themes": [
+  {
+   "name": "God ' s Love and Human Dignity",
+   "topics": [
+    {
+     "id": "sss_2/christian-religious-studies/1.1",
+     "name": "God the creator"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/1.2",
+     "name": "God the controller of the universe"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/1.3",
+     "name": "God ' s Covenant with Abraham"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/1.4",
+     "name": "God ' s Covenant with Israel"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/1.5",
+     "name": "The New Covenant"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/1.6",
+     "name": "The Supremacy of God"
+    }
+   ]
+  },
+  {
+   "name": "Faith and Life",
+   "topics": [
+    {
+     "id": "sss_2/christian-religious-studies/2.1",
+     "name": "Friendship"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/2.2",
+     "name": "The wisdom of Solomon"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/2.3",
+     "name": "Greed (Ahab and Gehazi)"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/2.4",
+     "name": "Co nce rns for Stude one ' s nation"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/2.5",
+     "name": "God guides His people"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/2.6",
+     "name": "God ' s providence"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/2.7",
+     "name": "God ' s protection of His people"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/2.8",
+     "name": "Faith in God"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/2.9",
+     "name": "God ' s love for His people"
+    }
+   ]
+  },
+  {
+   "name": "T heme: Faith and Life",
+   "topics": [
+    {
+     "id": "sss_2/christian-religious-studies/3.1",
+     "name": "Unwise decisions of Solomon and Rehoboam"
+    }
+   ]
+  },
+  {
+   "name": "The Holy Spirit and the Reformed Life",
+   "topics": [
+    {
+     "id": "sss_2/christian-religious-studies/4.1",
+     "name": "Submission to the will of God"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/4.2",
+     "name": "Religious reformation in Israel"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/4.3",
+     "name": "Christian religion and social justice"
+    }
+   ]
+  },
+  {
+   "name": "Christians in the Communit y S",
+   "topics": [
+    {
+     "id": "sss_2/christian-religious-studies/5.1",
+     "name": "Responsible parenthood"
+    }
+   ]
+  },
+  {
+   "name": "Christians in the Community",
+   "topics": [
+    {
+     "id": "sss_2/christian-religious-studies/6.1",
+     "name": "Obedience and Disobedience"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/6.2",
+     "name": "Joseph as a leader"
+    }
+   ]
+  },
+  {
+   "name": "Christian Leadership and Discipleship",
+   "topics": [
+    {
+     "id": "sss_2/christian-religious-studies/7.1",
+     "name": "Moses as a leader"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/7.2",
+     "name": "Joshua as a leader"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/7.3",
+     "name": "Deborah as a leader"
+    },
+    {
+     "id": "sss_2/christian-religious-studies/7.4",
+     "name": "Digital tools for evangelism"
+    }
+   ]
+  }
+ ]
+}
